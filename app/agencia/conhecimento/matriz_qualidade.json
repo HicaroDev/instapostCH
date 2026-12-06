@@ -1,0 +1,70 @@
+{
+  "versao": 1,
+  "escopo": "global da agência",
+  "origem": "Matriz proposta pelo ChatGPT (Telegram 7167). Não é aprovação humana.",
+  "criterios": [
+    {
+      "nome": "Direção de arte e impacto visual",
+      "pontos": 20
+    },
+    {
+      "nome": "Originalidade criativa",
+      "pontos": 15
+    },
+    {
+      "nome": "Identidade da marca",
+      "pontos": 15
+    },
+    {
+      "nome": "Estratégia de comunicação",
+      "pontos": 15
+    },
+    {
+      "nome": "Composição e tipografia",
+      "pontos": 10
+    },
+    {
+      "nome": "Copywriting",
+      "pontos": 10
+    },
+    {
+      "nome": "Adequação ao formato",
+      "pontos": 10
+    },
+    {
+      "nome": "Qualidade técnica",
+      "pontos": 5
+    }
+  ],
+  "faixas": [
+    {
+      "de": 90,
+      "ate": 100,
+      "acao": "excelente"
+    },
+    {
+      "de": 80,
+      "ate": 89,
+      "acao": "elegível para aprovação humana"
+    },
+    {
+      "de": 70,
+      "ate": 79,
+      "acao": "corrigir e reavaliar"
+    },
+    {
+      "de": 50,
+      "ate": 69,
+      "acao": "reformular a direção criativa"
+    },
+    {
+      "de": 0,
+      "ate": 49,
+      "acao": "descartar a proposta"
+    }
+  ],
+  "regras": [
+    "A nota não substitui requisitos técnicos obrigatórios nem aprovação humana.",
+    "Não atribuir notas automaticamente com base apenas em contraste, espaçamento ou ausência de sobreposição."
+  ]
+}
