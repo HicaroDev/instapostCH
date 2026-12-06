@@ -46,6 +46,22 @@ class Benchmark003(unittest.TestCase):
 class Briefing003(unittest.TestCase):
     """Não depende de ativo real: roda em qualquer clone."""
 
+    def test_referencias_por_finalidade_vem_do_manifesto(self):
+        import referencias as rf
+        manifesto = json.loads((RAIZ / 'ativos' / 'manifest.json').read_text(encoding='utf-8'))
+        conhecidos = {x['caminho'] for x in manifesto['ativos']}
+        for finalidade in rf.CANDIDATOS:
+            cands = rf.selecionar(finalidade)
+            self.assertTrue(cands, finalidade)
+            for c in cands:
+                self.assertIn(c['caminho'], conhecidos, finalidade)
+                self.assertIsNotNone(c['sha256'], finalidade)
+
+    def test_finalidade_desconhecida_e_recusada(self):
+        import referencias as rf
+        with self.assertRaises(ValueError):
+            rf.selecionar('qualquer_coisa')
+
     def test_briefing_nao_usa_i001_como_base_obrigatoria(self):
         briefing = json.loads((RAIZ / 'app' / 'agencia' / 'briefing_003.json').read_text(encoding='utf-8'))
         for letra, d in briefing['direcoes'].items():
