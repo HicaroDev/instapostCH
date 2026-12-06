@@ -34,3 +34,9 @@ Fonte: avaliações do Hícaro e do ChatGPT (Telegram 7187 a 7212) e testes do a
 - Gemini escreve bem o texto pedido, mas inventa textos secundários se não for proibido.
 - Pro e Nano Banana 2 produzem qualidade diferente por tipo de peça; não há modelo melhor em tudo.
 - Publicação exige autorização do Hícaro. Nada publicado até aqui.
+
+## Decisão do Hícaro (06/12/2026, Telegram 7243)
+- Não usar Nano Banana 2 nem Pro por padrão. Modelo padrão de geração: gemini-2.5-flash-image (US$ 0,039 por imagem).
+- Motivo: na comparação com a Q2, o Hícaro considerou as duas versões equivalentes.
+- Ressalva técnica: o modelo 2.5 está descontinuado (encerramento previsto em 15/03/2027). Revisar antes desta data.
+- Ressalva de acabamento: a cor de destaque apareceu em "o?" no título da Q2 (2.5). Verificar em cada arte.
