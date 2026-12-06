@@ -90,7 +90,7 @@
           "uso": "personagem em cena com engrenagens"
         },
         {
-          "caminho": "modelos/ Bomdia modelo01.png",
+          "caminho": "modelos/Bomdia modelo01.png",
           "origem": "repo",
           "uso": "referência de elementos gráficos com personagem (REF)"
         }
