@@ -33,6 +33,8 @@ class GateStory(unittest.TestCase):
         self.arquivo = self.pasta / 'S01.png'
         self.arquivo.write_bytes(b'png-de-teste')
         self.m.APROVACOES = self.aprov
+        # Isolamento: o log real de publicação não pode receber linhas de teste.
+        self.m.LOG = self.tmp / 'log.txt'
 
     def _aprovar(self, **extra):
         dados = {'status': 'APROVADO', 'aprovado_por': 'humano',
@@ -93,6 +95,8 @@ class GateVideo(unittest.TestCase):
         self.aprov = self.tmp / 'aprovacoes'
         self.aprov.mkdir()
         self.m.APROVACOES = self.aprov
+        # Isolamento: o log real de publicação não pode receber linhas de teste.
+        self.m.LOG = self.tmp / 'log.txt'
         self.video = self.tmp / 'V01.mp4'
         self.video.write_bytes(b'mp4-de-teste')
 

@@ -1,0 +1,414 @@
+{
+  "gerado_em": "2026-12-06T14:30:20",
+  "observacao": "Hashes dos ativos essenciais. As imagens não estão no repositório.",
+  "ativos": [
+    {
+      "caminho": "app/pacotes/imagens/I001/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 1498140,
+      "sha256": "675388b22eb1f1c8786879958518279fa346bf5bda27e6ba3b8bc9d354159914",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I001/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 184500,
+      "sha256": "ad81da58cff60340db354aeb17cb656c3464fbf145e6ce3903df02ee653daf3a",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I002/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 1835245,
+      "sha256": "6ea5b0e4e14829d29aa014dc255bb78e2c5dcf478722be7d2f2179daf59c6cbe",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I002/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 248431,
+      "sha256": "6a667d00d36c98122f9950e23a1cd47ae67139a03b0fb3740e78e1aea725ef5f",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I003/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 2008899,
+      "sha256": "355593042944017df08651e9d7c4c36f594cc4586f5eb7077cdf61a9cc69c259",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I003/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 229347,
+      "sha256": "156f6e2c5e56ec871badcae280db6109f7291e01a4a981cdff73280e06b15cde",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I004/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 2012824,
+      "sha256": "46089a288fd41029dc1664eb5e25f02be8663ea7d811566676bfec562c84ffdc",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I004/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 232580,
+      "sha256": "20abb4a468b2d2a243e9e4db2629fbcf61eed902fe9116a1e1e29e1161d54686",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I005/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 1915030,
+      "sha256": "0a6d2dcf8af65455b0cd8ae01eb8542c364e258de8ac61efce86741821a1eaf3",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I005/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 226005,
+      "sha256": "10ec267ad6a4c03bd1fbccd5043faeaf28013a118b29a60e1af23099d61031e8",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I006/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 2213130,
+      "sha256": "724f9674c7358ccf802b0956c81a3acdaff69dadf85e200beddbd78a4629d6fd",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I006/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 304812,
+      "sha256": "64905c4b380613bfc685e6d6a1f544408dca31487ac53105f98b5935014c26bb",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I007/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 2164816,
+      "sha256": "a005e0bd34648468293e374ebe4cfe6ee640088c16b9e7752f814f33c4ad1de6",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I007/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 293419,
+      "sha256": "ef826cd9b4dce009f8735aaf4ad61e1413d8388620b7a9f2a1775c62173ef03f",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I008/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 1767454,
+      "sha256": "6fa8cb7a29c183eebb48c89847fe45204d7f62836e7df801d707c3efcb2d7371",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I008/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 233299,
+      "sha256": "d32a34978799d4a1adf0b5ee8a8e0665de703dcc470d4953703cace3b98fcfed",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I009/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 1958523,
+      "sha256": "6104c44e461ca873eb2927c2bab6a1eb15dfe1d3c26dd89b91319ad45367cdac",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I009/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 221948,
+      "sha256": "f913fdd2f26c904e0663daa152bd7f8c24fc93b98e37dbe849c6e75ece96a8b0",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I010/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 1842178,
+      "sha256": "dd802dcfc2db7318c09b5a597108aa5ca7749eb754e6a38de3ba2f385699651f",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I010/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 193311,
+      "sha256": "46a46f46926bab66c12e4077fda38ad32b0c6a4f9fee95503a148865235fe315",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I011/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 2124572,
+      "sha256": "589df7c4156d522fda039adc7b8ab0c1789c16d74835ef78c94cdf735a00e1a8",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I011/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 240639,
+      "sha256": "1e0d9526d9473df5aa5fe47c1c2bb1d8f267df5b102dfa71abb952b28bfa9fbd",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I012/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 1779496,
+      "sha256": "3be7aacbca2b21813884e4716c1275ec5e6f21bef336d8b9f8b76ceb208c84d3",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I012/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 215483,
+      "sha256": "cad8fee699fd065b796a97b6f930920d15b300085471453b6bc0a5e3185dfa5a",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I013/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 2138627,
+      "sha256": "03b95309c2e24282d946d30cd755faef7a8800462606eb4cb2b75e313b9d233b",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I013/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 298327,
+      "sha256": "48dd7eb29e19cf500195a4b2fcf7271d339f65c39eb2f836d5d750bb72d62ef3",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I014/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 1869096,
+      "sha256": "3cde7e2c01f030432870c8ea597d997fb6a3a8349df7eab604e859123defc113",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I014/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 203214,
+      "sha256": "c70b3df2bf24f5cff9dbd3ae3dc59e1d1c139f33d00546da6b48c93b235b9c6c",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I015/art_raw.png",
+      "papel": "original aprovado (base do personagem; BASE_NEX)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 2203345,
+      "sha256": "f7b4378cda24da9443766756ab4efb11e9af0d4a07a4afda42a90c0eb2e65966",
+      "dimensoes": [
+        864,
+        1184
+      ]
+    },
+    {
+      "caminho": "app/pacotes/imagens/I015/art.jpg",
+      "papel": "original aprovado (referência em gerar-stories.mjs)",
+      "presente": true,
+      "versionado_no_git": false,
+      "bytes": 281199,
+      "sha256": "e2c27e16dcfda5d1034e2a59017aabafb145c82e5e526f55fd04735e1f30c430",
+      "dimensoes": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/MODELO-G1-R01-A-bom-dia.png",
+      "papel": "modelo aprovado 03/12/2026",
+      "presente": true,
+      "versionado_no_git": true,
+      "bytes": 615037,
+      "sha256": "7285055083e03836ff0a41d305948452a1e4f5128d201b4c4bca9448705f1500",
+      "dimensoes": [
+        768,
+        1376
+      ]
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/MODELO-G2-R05-A-hora-da-pausa.png",
+      "papel": "modelo aprovado 03/12/2026",
+      "presente": true,
+      "versionado_no_git": true,
+      "bytes": 1336459,
+      "sha256": "f39908c2368fbc48f8984413cf0e44c9b04502a87c647b7b95eb5733c1669327",
+      "dimensoes": [
+        768,
+        1376
+      ]
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/MODELO-G3-R09-A-fim-de-tarde.png",
+      "papel": "modelo aprovado 03/12/2026",
+      "presente": true,
+      "versionado_no_git": true,
+      "bytes": 1079362,
+      "sha256": "6ed3a97d30088949b4969724a588a9b5fe5ce099443ef32f86e007cbda8afd73",
+      "dimensoes": [
+        768,
+        1376
+      ]
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/MODELO-G4-R13-A-dicas.png",
+      "papel": "modelo aprovado 03/12/2026",
+      "presente": true,
+      "versionado_no_git": true,
+      "bytes": 1250429,
+      "sha256": "46cde0a82352548adbdbaa3d657966074c65b381dec246cdce12f3dd9e13ce42",
+      "dimensoes": [
+        768,
+        1376
+      ]
+    }
+  ]
+}

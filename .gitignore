@@ -14,7 +14,9 @@ __pycache__/
 node_modules/
 
 # Saídas geradas, mídia pesada e dados de execução
-app/pacotes/
+app/pacotes/*
+!app/pacotes/aprovacoes/
+!app/pacotes/aprovacoes/**
 NEX/11-piloto-automatico/
 app/hyperframes-*/renders/
 app/hyperframes-*/_frames*/

@@ -411,7 +411,7 @@
         "tarefa": "Compor um quadro de cena com faixas e um sujeito central.",
         "aprovado_quando": "Faixas simétricas e foco central sem colisão."
       },
-      "aplicabilidade_nex": "NEX: sim, aprovado como direção de cena.",
+      "aplicabilidade_nex": "NEX: sim, como candidata a direção de cena. Sem aprovação visual registrada: REV-VIS-113233 não aprovou o conceito C.",
       "aplicar_quando": "Peça de pausa, reflexão ou narrativa.",
       "evitar_quando": "Peça que exige muita informação."
     },
@@ -831,7 +831,7 @@
         "inspeção visual da sessão (multimodal)"
       ],
       "exemplos": [
-        "Reprovação do conceito B da NEX por emenda visual que a medição não captou."
+        "REV-VIS-113007 (05/12/2026) reprovou visualmente a execução por palavra isolada no título (conceito A, \"é\") e no conceito C (\"boa\"), falhas que a medição inicial não captou; a regra R-G-006 foi criada a partir disso."
       ],
       "criterios_qualidade": [
         "Três níveis registrados.",

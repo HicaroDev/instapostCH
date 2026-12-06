@@ -1,6 +1,6 @@
 # 002 — Dossiê visual: índice
 
-Índice dos arquivos incluídos no dossiê visual. Os PDFs com as imagens **não estão no repositório**: contêm material que não é público e serão enviados ao Hícaro pelo Telegram (canal privado).
+Índice dos arquivos incluídos no dossiê visual. Os PDFs com as imagens **não estão no repositório**: contêm material que não é público e foram entregues ao Hícaro por armazenamento privado.
 
 Regras de status: só entra como APROVADO o que tem evidência de aprovação citada no projeto. Data = data de modificação do arquivo. Caminhos são relativos à raiz do projeto.
 
@@ -115,7 +115,7 @@ Regras de status: só entra como APROVADO o que tem evidência de aprovação ci
 | MOD-G2 | `NEX/01-modelos-artes/MODELO-G2-R05-A-hora-da-pausa.png` | 03/12/2026 | APROVADO | Aprovado em 03/12/2026 (idem). |
 | MOD-G3 | `NEX/01-modelos-artes/MODELO-G3-R09-A-fim-de-tarde.png` | 03/12/2026 | APROVADO | Aprovado em 03/12/2026 (idem). Planejamento usa com P3, que não foi aprovada. |
 | MOD-G4 | `NEX/01-modelos-artes/MODELO-G4-R13-A-dicas.png` | 03/12/2026 | APROVADO | Aprovado em 03/12/2026 (idem). |
-| MOD-U1 | `NEX/01-modelos-artes/MODELOS-UNICA-IMAGEM-2026-12-04.png` | 04/12/2026 | APROVADO | Versão 2 (04/12): quatro modelos numa imagem. Não há registro separado de aprovação desta versão. |
+| MOD-U1 | `NEX/01-modelos-artes/MODELOS-UNICA-IMAGEM-2026-12-04.png` | 04/12/2026 | GERADO (sem decisão registrada) | Versão combinada (04/12): quatro modelos numa imagem. Não há registro de aprovação desta versão; a aprovação registrada (03/12) vale para os modelos individuais G1 a G4. |
 
 ### 03 Em revisão
 

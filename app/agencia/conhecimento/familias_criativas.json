@@ -1,0 +1,363 @@
+{
+  "versao": 1,
+  "escopo": "global da agência; não contém identidade de cliente",
+  "familias": [
+    {
+      "id": "fotografia_cinematografica",
+      "nome": "Fotografia cinematográfica",
+      "tags": [
+        "pausa",
+        "reflexao",
+        "atmosfera",
+        "narrativa_visual",
+        "impacto_emocional"
+      ],
+      "principios": [
+        "Enquadramento que dá peso ao sujeito",
+        "Luz dirigida com uma fonte principal",
+        "Faixas ou área escura para respiro",
+        "Texto em área limpa, sem competir com o sujeito"
+      ],
+      "aplicacoes": [
+        "Peças de pausa e reflexão",
+        "Abertura de Reels com cena",
+        "Capa de carrossel de tom sério"
+      ],
+      "limitacoes": [
+        "Sem foto de pessoa real sem autorização",
+        "Imagem nova exige referência aprovada e estimativa de custo antes de gerar"
+      ],
+      "ferramentas": [
+        "Pillow (faixas, máscara, tratamento tonal)",
+        "Referências de I001 a I015 e modelos G1 a G4 (uso como referência de luz e ambiente)"
+      ],
+      "criterios_qualidade": [
+        "Um ponto focal claro",
+        "Contraste controlado, sem estourar brancos",
+        "Texto legível sobre a área limpa",
+        "Luz coerente com o cenário"
+      ],
+      "exemplos": [
+        {
+          "caminho": "app/pacotes/imagens/I006/art_raw.png",
+          "origem": "local",
+          "uso": "cena de torre e amanhecer, base de luz"
+        },
+        {
+          "caminho": "NEX/11-piloto-automatico/20261205-201720-05deee/conceitos/C-tentativa-1.png",
+          "origem": "local",
+          "uso": "conceito C com faixas (PASS)"
+        }
+      ]
+    },
+    {
+      "id": "narrativa_personagem_3d",
+      "nome": "Narrativa com personagem 3D",
+      "tags": [
+        "personagem",
+        "narrativa_visual",
+        "tecnologia",
+        "humor",
+        "explicacao"
+      ],
+      "principios": [
+        "Identidade do personagem preservada por referência, nunca redesenhada",
+        "Personagem como agente da cena: aponta, observa, decide",
+        "Cena simples com um objeto de contexto"
+      ],
+      "aplicacoes": [
+        "Peças da NEX com a personagem em cena",
+        "Diorama de conceito com o personagem",
+        "Reels com o personagem como narrador visual"
+      ],
+      "limitacoes": [
+        "Sem geração de personagem sem a imagem aprovada como referência",
+        "Personagem não pode ter marca diferente da registrada (decisão pendente)"
+      ],
+      "ferramentas": [
+        "Composição Pillow com máscara do personagem",
+        "Gemini e FLUX.2 klein com referência (scripts existentes, uso autorizado)"
+      ],
+      "criterios_qualidade": [
+        "Olhos em arco, disco lateral e orbe no peito preservados",
+        "Sombra de contato coerente",
+        "Escala que não compete com o texto"
+      ],
+      "exemplos": [
+        {
+          "caminho": "app/pacotes/imagens/I002/art_raw.png",
+          "origem": "local",
+          "uso": "personagem em cena com engrenagens"
+        },
+        {
+          "caminho": "modelos/ Bomdia modelo01.png",
+          "origem": "repo",
+          "uso": "referência de elementos gráficos com personagem (REF)"
+        }
+      ]
+    },
+    {
+      "id": "design_editorial",
+      "nome": "Design editorial",
+      "tags": [
+        "educativo",
+        "processo",
+        "lista",
+        "guia",
+        "clareza"
+      ],
+      "principios": [
+        "Grade com colunas e margens fixas",
+        "Hierarquia: kicker, título, apoio, CTA",
+        "Pausa visual com espaço vazio"
+      ],
+      "aplicacoes": [
+        "Carrosséis educativos",
+        "Dicas em série",
+        "Stories de processo"
+      ],
+      "limitacoes": [
+        "Excesso de texto reduz legibilidade no feed",
+        "Não copiar layout de referência de outra agência"
+      ],
+      "ferramentas": [
+        "Pillow (grade e tipografia)",
+        "Bahnschrift (provisória) e Consola para rótulos"
+      ],
+      "criterios_qualidade": [
+        "Kicker numerado constante",
+        "Título sem órfão",
+        "Mesma hierarquia em todos os quadros"
+      ],
+      "exemplos": [
+        {
+          "caminho": "NEX/11-piloto-automatico/20261205-formatos-01/formatos/carrossel-01.png",
+          "origem": "local",
+          "uso": "carrossel de cinco quadros"
+        },
+        {
+          "caminho": "modelos/Elegante de ouro.png",
+          "origem": "repo",
+          "uso": "grade premium (só como estilo)"
+        }
+      ]
+    },
+    {
+      "id": "scrapbook",
+      "nome": "Scrapbook",
+      "tags": [
+        "memoria",
+        "afeto",
+        "colagem",
+        "momentos",
+        "pessoal"
+      ],
+      "principios": [
+        "Papel envelhecido, fita e molduras vazias",
+        "Textos manuscritos ou tipografia de caderno",
+        "Aspecto manual sem parecer infantil"
+      ],
+      "aplicacoes": [
+        "Peças de memória e momentos",
+        "Séries de viagem ou bastidor"
+      ],
+      "limitacoes": [
+        "Condicional: só para modelos G3 e G4 aprovados",
+        "Não usar no universo tecnológico",
+        "Protótipos ainda sem aprovação"
+      ],
+      "ferramentas": [
+        "Pillow (camadas e sombras)",
+        "Fotos autorizadas (nenhuma no projeto)"
+      ],
+      "criterios_qualidade": [
+        "Texto legível sobre o papel",
+        "Recortes com sombra coerente",
+        "Paleta da família, não da marca tecnológica"
+      ],
+      "exemplos": [
+        {
+          "caminho": "modelos/prototipos/story_scrapbook_ref14_A_v3_texto.png",
+          "origem": "repo",
+          "uso": "protótipo, sem aprovação"
+        },
+        {
+          "caminho": "modelos/padroes/scrapbook.md",
+          "origem": "repo",
+          "uso": "padrão e regras"
+        }
+      ]
+    },
+    {
+      "id": "comunicacao_impacto",
+      "nome": "Comunicação de impacto",
+      "tags": [
+        "impacto",
+        "humor",
+        "provocacao",
+        "frase_forte",
+        "chamada"
+      ],
+      "principios": [
+        "Uma frase, um contraste",
+        "Afirmação curta que provoca a releitura",
+        "Humor leve, nunca ridicularizando o público"
+      ],
+      "aplicacoes": [
+        "Post de provocação",
+        "Story de chamada para comentário"
+      ],
+      "limitacoes": [
+        "Sem promessa de resultado",
+        "Sem foto de pessoa pública (ver REF com personalidade reconhecível)",
+        "Tom que não pode virar sarcasmo"
+      ],
+      "ferramentas": [
+        "Pillow (texto grande e faixa de contraste)"
+      ],
+      "criterios_qualidade": [
+        "Contraste alto entre frase e fundo",
+        "Frase em até três linhas",
+        "CTA com ação concreta"
+      ],
+      "exemplos": [
+        {
+          "caminho": "modelos/modelo ousadia .png",
+          "origem": "repo",
+          "uso": "referência de contraste e frase"
+        }
+      ]
+    },
+    {
+      "id": "infografia_tecnologica",
+      "nome": "Infografia tecnológica",
+      "tags": [
+        "processo",
+        "dados",
+        "tecnologia",
+        "fluxo",
+        "explicacao"
+      ],
+      "principios": [
+        "Nós e setas com ordem de leitura",
+        "Rótulos curtos em fonte técnica",
+        "Grade de fundo discreta"
+      ],
+      "aplicacoes": [
+        "Processos em etapas",
+        "Comparações simples",
+        "Rotas e fluxos"
+      ],
+      "limitacoes": [
+        "Sem número sem fonte",
+        "Máximo de cinco nós para leitura no feed"
+      ],
+      "ferramentas": [
+        "Pillow (desenho de nós e setas)",
+        "Consola (rótulos)"
+      ],
+      "criterios_qualidade": [
+        "Ordem clara",
+        "Rótulos legíveis",
+        "Nenhum dado sem fonte"
+      ],
+      "exemplos": [
+        {
+          "caminho": "NEX/11-piloto-automatico/20261205-201818-d4ca16/conceitos/B-tentativa-1.png",
+          "origem": "local",
+          "uso": "diagrama de três nós (PASS, não escolhido)"
+        },
+        {
+          "caminho": "modelos/modelo de esporte e tragetos.png",
+          "origem": "repo",
+          "uso": "traçado de rota luminoso"
+        }
+      ]
+    },
+    {
+      "id": "fotografia_contextual",
+      "nome": "Fotografia contextual",
+      "tags": [
+        "cotidiano",
+        "bom_dia",
+        "contexto",
+        "rotina",
+        "acolhedor"
+      ],
+      "principios": [
+        "Cena real do cotidiano que o público reconhece",
+        "Texto em área de respiro",
+        "Luz natural quando possível"
+      ],
+      "aplicacoes": [
+        "Bom dia e rotina",
+        "Hora da pausa no escritório"
+      ],
+      "limitacoes": [
+        "Somente fotos autorizadas (nenhuma própria no projeto)",
+        "Tradução obrigatória de textos em inglês nas referências"
+      ],
+      "ferramentas": [
+        "Pillow (texto e caixa translúcida)",
+        "Fotos autorizadas (a obter)"
+      ],
+      "criterios_qualidade": [
+        "Cena reconhecível em um relance",
+        "Texto sem sobrepor rosto ou objeto principal"
+      ],
+      "exemplos": [
+        {
+          "caminho": "modelos/bom dia 02.png",
+          "origem": "repo",
+          "uso": "neblina e caixa translúcida"
+        },
+        {
+          "caminho": "modelos/esse de hora da pausa seria legal.png",
+          "origem": "repo",
+          "uso": "teclado e hora"
+        }
+      ]
+    },
+    {
+      "id": "storytelling_audiovisual",
+      "nome": "Storytelling audiovisual",
+      "tags": [
+        "video",
+        "reels",
+        "sequencia",
+        "ritmo",
+        "narrativa"
+      ],
+      "principios": [
+        "Gancho nos três primeiros segundos",
+        "Uma ideia por cena",
+        "CTA na última cena"
+      ],
+      "aplicacoes": [
+        "Reels de 12 segundos",
+        "Stories em sequência"
+      ],
+      "limitacoes": [
+        "Sem áudio no motor atual",
+        "Textos dos Reels não gravados por rodada"
+      ],
+      "ferramentas": [
+        "formatos.reel (Pillow + imageio/libx264)",
+        "Hyperframes (projetos R001 e R006 como referência técnica)"
+      ],
+      "criterios_qualidade": [
+        "Título legível em 3 s",
+        "Corpo em 6 s",
+        "CTA em 9 s",
+        "MP4 com 288 quadros"
+      ],
+      "exemplos": [
+        {
+          "caminho": "NEX/11-piloto-automatico/20261205-formatos-01/formatos/reel.mp4",
+          "origem": "local",
+          "uso": "reel de 12 s"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "missao": "003",
+  "cliente": "NEX",
+  "origem_das_decisoes": "Escritas na sessão do Claude Code em 2026-12-06. Não houve chamada a modelo de texto: o Ollama local não estava em execução e nenhum fornecedor pago foi usado. Decisões registradas para revisão humana.",
+  "briefing": "Como a inteligência artificial pode liberar tempo para o trabalho que exige julgamento humano?",
+  "direcoes": {
+    "A": {
+      "nome": "Cinematográfica",
+      "objetivo": "Despertar reflexão com uma cena: a IA como ferramenta silenciosa que devolve tempo.",
+      "publico": "Profissionais ocupados que sentem o peso da rotina e querem decidir mais.",
+      "conceito": "Amanhecer. A personagem pequena diante de uma cidade que começa o dia: o tempo ainda é do usuário.",
+      "linguagem": "Cinematográfica: faixas de cena, sombra alta, luz de amanhecer em azul e laranja.",
+      "narrativa": "Pergunta implícita: o que você faz com o tempo que sobra?",
+      "composicao": "Personagem pequena na base esquerda; título no terço superior, na sombra alta.",
+      "enquadramento": "Plano geral com céu livre para o texto.",
+      "iluminacao": "Sol baixo de amanhecer, sem flash e sem brilho artificial.",
+      "tipografia": "Segoe UI Bold para título, Segoe UI para apoio, laranja de destaque.",
+      "referencias_por_finalidade": {
+        "identidade_do_personagem": "app/pacotes/imagens/I006/art_raw.png (personagem pequena, proporção preservada)",
+        "ambiente_e_iluminacao": "app/pacotes/imagens/I006/art_raw.png (amanhecer)",
+        "direcao_de_arte": "tratamento cinematográfico já existente (faixas de 70 px)"
+      },
+      "texto": {
+        "titulo": "A máquina cuida do repetitivo. Você decide o que importa.",
+        "subtitulo": "Tempo liberado pela IA é tempo para julgar, não para fazer mais do mesmo.",
+        "cta": "Que decisão você devolveria à sua semana?"
+      },
+      "familias_criativas": [
+        "fotografia_cinematografica",
+        "storytelling_audiovisual"
+      ]
+    },
+    "B": {
+      "nome": "Editorial educativa",
+      "objetivo": "Explicar, em três etapas, onde a IA entra e onde o julgamento humano permanece.",
+      "publico": "Quem quer entender o processo antes de confiar na ferramenta.",
+      "conceito": "Processo em três passos numerados, com a decisão final destacada.",
+      "linguagem": "Editorial: grade de colunas, kicker, hierarquia por tamanho, sem personagem.",
+      "narrativa": "Sequência lógica: triar, rascunhar, julgar.",
+      "composicao": "Grade de quatro colunas; passos empilhados com filetes.",
+      "enquadramento": "Peça tipográfica, sem cena fotográfica.",
+      "iluminacao": "Não se aplica: fundo chapado azul-marinho.",
+      "tipografia": "Consola para kicker e numeração; Segoe UI Bold para títulos de passo.",
+      "referencias_por_finalidade": {
+        "identidade_do_personagem": "não usada: a peça não depende de personagem",
+        "ambiente_e_iluminacao": "não usada",
+        "direcao_de_arte": "paleta P4 (fundo #0B1F33, laranja e ciano de apoio)"
+      },
+      "texto": {
+        "kicker": "PROCESSO · 3 ETAPAS",
+        "titulo": "A IA acelera a etapa. O critério continua seu.",
+        "passos": [
+          "Triar: a IA organiza, resume e separa o que é urgente.",
+          "Rascunhar: a IA propõe opções, sem decidir por você.",
+          "Julgar: você escolhe, corrige e assume a resposta."
+        ],
+        "subtitulo": "A automação cuida da repetição. A decisão final pede julgamento humano."
+      },
+      "familias_criativas": [
+        "design_editorial",
+        "infografia_tecnologica"
+      ]
+    },
+    "C": {
+      "nome": "Conceitual",
+      "objetivo": "Mostrar o tempo liberado como uma metáfora visual, sem personagem.",
+      "publico": "Quem responde melhor a uma imagem abstrata que a uma cena.",
+      "conceito": "Régua de 24 blocos de tempo. Os apagados são tarefas que a IA absorve; os acesos são o que sobra para julgar.",
+      "linguagem": "Gráfica e abstrata: barras verticais, dois estados, uma única cor de destaque.",
+      "narrativa": "A própria régua conta a história: a proporção acesa é o tempo que volta para a pessoa.",
+      "composicao": "Barras no terço inferior; título e apoio no terço superior.",
+      "enquadramento": "Vista frontal da régua, sem perspectiva.",
+      "iluminacao": "Não se aplica: fundo escuro, destaque por cor.",
+      "tipografia": "Consola para kicker e CTA; Segoe UI Bold para título.",
+      "referencias_por_finalidade": {
+        "identidade_do_personagem": "não usada: a metáfora não depende de personagem",
+        "ambiente_e_iluminacao": "não usada",
+        "direcao_de_arte": "paleta P4 (ciano de destaque sobre azul profundo)"
+      },
+      "blocos_acesos": [
+        2,
+        5,
+        9,
+        12,
+        15,
+        19,
+        22
+      ],
+      "texto": {
+        "kicker": "TEMPO LIBERADO",
+        "titulo": "Tempo liberado é espaço para pensar.",
+        "subtitulo": "Cada bloco é uma tarefa. A IA apaga o repetitivo; o que sobra aceso é o que pede julgamento.",
+        "cta": "Qual decisão você faria com essas horas?"
+      },
+      "familias_criativas": [],
+      "observacao_familias": "Nenhuma das oito famílias cobre metáfora abstrata. Direção conceitual fora do repertório atual; registrar como lacuna."
+    }
+  }
+}

@@ -70,7 +70,10 @@ class Copywriter(unittest.TestCase):
 
 class Identidade(unittest.TestCase):
     def test_asset_aprovado_existe_e_tem_proporcao_original(self):
-        self.assertTrue(ag.BASE_NEX.exists())
+        self.assertTrue(
+            ag.BASE_NEX.exists(),
+            'ativo essencial ausente: restaurar app/pacotes/imagens/I001/art_raw.png do armazenamento privado '
+            'e conferir com: python -I ativos/verificar.py')
         with Image.open(ag.BASE_NEX) as im:
             self.assertAlmostEqual(im.size[0] / im.size[1], ag.PROPORCAO_NEX, places=3)
 

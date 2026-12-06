@@ -67,6 +67,19 @@ class Estilos(unittest.TestCase):
 
 
 class Formatos(unittest.TestCase):
+    """Usa a base sintética (tests/fixtures.py): não depende do original aprovado,
+    que não está no repositório. As verificações de geometria são as mesmas."""
+
+    def setUp(self):
+        import agencia as ag
+        from fixtures import base_sintetica
+        self._base_original = ag.BASE_NEX
+        ag.BASE_NEX = base_sintetica()
+
+    def tearDown(self):
+        import agencia as ag
+        ag.BASE_NEX = self._base_original
+
     def test_reel_tem_288_quadros_e_12_segundos(self):
         import formatos
         import tempfile
