@@ -1,0 +1,170 @@
+{
+  "versao": 1,
+  "observacao": "Textos alternativos por layout. Novos textos entram aqui, sem editar código.",
+  "layouts": {
+    "lateral": [
+      {
+        "titulo": [
+          "A IA executa.",
+          "Você decide."
+        ],
+        "subtitulo": "Automação com critério, não no piloto automático.",
+        "cta": "Qual tarefa você entregaria à IA hoje?"
+      },
+      {
+        "titulo": [
+          "Tarefa repetida?",
+          "Deixe a máquina cuidar."
+        ],
+        "subtitulo": "Você ganha tempo e mantém o controle.",
+        "cta": "Qual rotina você passaria adiante?"
+      },
+      {
+        "titulo": [
+          "Sua rotina,",
+          "mais leve."
+        ],
+        "subtitulo": "Automação para quem quer foco no que importa.",
+        "cta": "O que você faria com o tempo livre?"
+      },
+      {
+        "titulo": [
+          "Menos atalho manual.",
+          "Mais método."
+        ],
+        "subtitulo": "Automação que organiza o caminho.",
+        "cta": "Qual processo você colocaria em ordem primeiro?"
+      },
+      {
+        "titulo": [
+          "Tarefa automática,",
+          "olhar humano."
+        ],
+        "subtitulo": "A IA prepara. Você revisa e publica.",
+        "cta": "Em que momento você ainda revisa tudo à mão?"
+      },
+      {
+        "titulo": [
+          "Sem copiar e colar.",
+          "Com critério."
+        ],
+        "subtitulo": "A IA cuida da repetição, você cuida da intenção.",
+        "cta": "Qual etapa você automatizaria hoje?"
+      },
+      {
+        "titulo": [
+          "Menos cliques.",
+          "Mais sentido."
+        ],
+        "subtitulo": "Tecnologia que trabalha para a sua rotina.",
+        "cta": "Qual tarefa ainda toma seu tempo?"
+      }
+    ],
+    "centro": [
+      {
+        "titulo": [
+          "Repetir é com a máquina."
+        ],
+        "subtitulo": "Pensar continua sendo com você.",
+        "cta": "Qual tarefa do seu dia você automatizaria?"
+      },
+      {
+        "titulo": [
+          "O rascunho é da IA."
+        ],
+        "subtitulo": "A decisão final é sua.",
+        "cta": "Qual rascunho você deixaria para a máquina?"
+      },
+      {
+        "titulo": [
+          "Tempo de volta,",
+          "decisão mantida."
+        ],
+        "subtitulo": "Automatize a rotina e preserve o julgamento.",
+        "cta": "Qual parte do seu trabalho sairia da lista?"
+      },
+      {
+        "titulo": [
+          "Mais tempo",
+          "para pensar."
+        ],
+        "subtitulo": "Deixe a rotina com o sistema.",
+        "cta": "O que você pensaria primeiro com esse tempo?"
+      },
+      {
+        "titulo": [
+          "Rotina no automático.",
+          "Decisão no manual."
+        ],
+        "subtitulo": "Você define o critério. A IA executa.",
+        "cta": "Qual decisão você não delegaria?"
+      },
+      {
+        "titulo": [
+          "Rascunho pronto.",
+          "Ajuste final é seu."
+        ],
+        "subtitulo": "Ganhe tempo sem perder a visão.",
+        "cta": "O que você revisaria primeiro?"
+      },
+      {
+        "titulo": [
+          "A máquina organiza.",
+          "Você escolhe."
+        ],
+        "subtitulo": "Automação com intenção clara.",
+        "cta": "Qual organização você delegaria?"
+      }
+    ],
+    "tipografico": [
+      {
+        "titulo": [
+          "Menos tarefa manual.",
+          "Mais estratégia."
+        ],
+        "subtitulo": "Automação para quem ainda decide.",
+        "cta": "Salve este post para lembrar."
+      },
+      {
+        "titulo": [
+          "Sua rotina, mais leve.",
+          "Seu critério, intacto."
+        ],
+        "subtitulo": "Menos clique repetido, mais decisão.",
+        "cta": "Compartilhe com quem automatiza demais."
+      },
+      {
+        "titulo": [
+          "Automatize o trabalho.",
+          "Não o julgamento."
+        ],
+        "subtitulo": "A máquina executa. A pessoa escolhe.",
+        "cta": "Salve para a próxima revisão da semana."
+      },
+      {
+        "titulo": [
+          "Menos ruído no dia.",
+          "Mais foco no que importa."
+        ],
+        "subtitulo": "A automação cuida do repetitivo.",
+        "cta": "O que você tiraria da sua lista?"
+      },
+      {
+        "titulo": [
+          "Processo claro.",
+          "Decisão humana."
+        ],
+        "subtitulo": "Automatize o que se repete todo dia.",
+        "cta": "Qual repetição você eliminaria?"
+      },
+      {
+        "titulo": [
+          "Mais ritmo.",
+          "Menos retrabalho."
+        ],
+        "subtitulo": "A IA prepara a base. Você fecha a ideia.",
+        "cta": "Em que parte você perde mais tempo?"
+      }
+    ]
+  }
+}

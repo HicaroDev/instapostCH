@@ -1,0 +1,27 @@
+# Segredos e credenciais
+.env
+.env.*
+!.env.example
+*kaggle*
+*.pem
+*.key
+access.json
+
+# Ambientes e caches
+.venv*/
+__pycache__/
+*.pyc
+node_modules/
+
+# Saídas geradas, mídia pesada e dados de execução
+app/pacotes/
+NEX/11-piloto-automatico/
+app/hyperframes-*/renders/
+app/hyperframes-*/_frames*/
+app/hyperframes-*/*.mp3
+app/hyperframes-*/*.mp4
+app/db/*.sqlite
+app/assets/**/*.png
+app/assets/**/*.jpg
+*.mp4
+*.mp3

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "Social Media Designer": {
+      "source": "jmsktm/claude-settings",
+      "sourceType": "github",
+      "skillPath": "skills/social-media-designer/SKILL.md",
+      "computedHash": "63e0aa1efe0592bba6b503fda6791b4e95b98dc6e430f7eee81b9454fe55ef9a"
+    }
+  }
+}

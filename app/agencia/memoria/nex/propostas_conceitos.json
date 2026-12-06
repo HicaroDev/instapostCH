@@ -1,0 +1,57 @@
+{
+  "versao": 12,
+  "origem": "escrito pelo modelo na sessão (Claude Code), sem API paga",
+  "objetivo": "engajamento sobre automação com critério (mesmo objetivo para as três direções)",
+  "conceitos": [
+    {
+      "id": "A",
+      "nome": "Manifesto editorial claro",
+      "layout": "swiss",
+      "tratamento": "editorial_suico",
+      "narrativa": "manifesto",
+      "hierarquia": "título gigante sobre grade e muito espaço vazio",
+      "direcao": "fundo claro da paleta P4, grotesca Bahnschrift, barra laranja, Nex recortado no canto inferior",
+      "titulo": [
+        "Foco no que",
+        "pede julgamento."
+      ],
+      "subtitulo": "Cada etapa entregue à máquina libera tempo para pensar.",
+      "cta": "Qual etapa você entregaria à máquina?"
+    },
+    {
+      "id": "B",
+      "nome": "Processo em três nós",
+      "layout": "infografico",
+      "tratamento": "tecnologico_infografico",
+      "narrativa": "processo",
+      "hierarquia": "fluxo de três nós como protagonista",
+      "direcao": "fundo técnico com grade ciano, diagrama de fluxo com setas laranja, fonte técnica nos rótulos",
+      "titulo": [
+        "Três passos,",
+        "a escolha é sua."
+      ],
+      "subtitulo": "A máquina executa cada passo. Você define a direção.",
+      "diagrama": [
+        "Tarefa repetida",
+        "Máquina executa",
+        "Você escolhe"
+      ],
+      "cta": "Qual etapa você já delegaria?"
+    },
+    {
+      "id": "C",
+      "nome": "Cena de pausa",
+      "layout": "centro",
+      "tratamento": "cinematografico",
+      "narrativa": "cena",
+      "hierarquia": "personagem central com título como legenda de cena",
+      "direcao": "enquadramento de cinema com faixas pretas, Nex centralizado, texto em silêncio",
+      "titulo": [
+        "Espaço para",
+        "uma pergunta sincera."
+      ],
+      "subtitulo": "Algumas perguntas merecem o seu tempo.",
+      "cta": "O que merece sua atenção agora?"
+    }
+  ]
+}

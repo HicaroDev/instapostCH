@@ -1,0 +1,7 @@
+# >>> antares
+# Gerenciado pelo Antares: credenciais e mídia pesada nunca vão para o git
+_antares/conexao/
+_antares/producao/*/midia/
+_antares/producao/*/render/
+.antares/node_modules/
+# <<< antares

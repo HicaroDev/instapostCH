@@ -1,0 +1,111 @@
+{
+  "title": "canal.yaml",
+  "type": "object",
+  "required": ["versao_schema", "canal", "identidade", "producao", "publicacao", "fontes", "revisao_humana", "youtube"],
+  "properties": {
+    "versao_schema": { "const": 1 },
+    "canal": {
+      "type": "object",
+      "required": ["nome"],
+      "properties": {
+        "nome": { "type": "string", "minLength": 1 },
+        "youtube_channel_id": { "type": ["string", "null"] }
+      }
+    },
+    "identidade": {
+      "type": "object",
+      "required": ["nicho", "idioma", "pais", "publico", "tom", "feito_para_criancas"],
+      "properties": {
+        "nicho": { "type": "string", "minLength": 1 },
+        "idioma": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$", "patternDescricao": "código de idioma como pt-BR ou en-US" },
+        "pais": { "type": "string", "pattern": "^[A-Z]{2}$", "patternDescricao": "código de país com 2 letras maiúsculas, como BR" },
+        "publico": { "type": "string", "minLength": 1 },
+        "tom": { "type": "string", "minLength": 1 },
+        "feito_para_criancas": { "type": "boolean" }
+      }
+    },
+    "producao": {
+      "type": "object",
+      "required": ["motor_video", "uso_mira", "adaptadores", "formatos", "duracao_alvo_seg", "thumbnail_estilo"],
+      "properties": {
+        "motor_video": { "enum": ["mira", "broll", "hibrido"] },
+        "uso_mira": { "enum": ["principal", "pontual", "nenhum"] },
+        "uso_nimo": { "enum": ["principal", "pontual", "nenhum"] },
+        "acabamento": {
+          "type": ["object", "null"],
+          "required": ["provedor", "passos"],
+          "properties": {
+            "provedor": { "enum": ["editex"] },
+            "passos": { "type": "array", "minItems": 1, "items": { "enum": ["musica-fundo", "efeitos-sonoros", "loudness", "checa-politicas"] } }
+          }
+        },
+        "fonte_conteudo": { "enum": ["mira-history", "roteirista"] },
+        "adaptadores": {
+          "type": "object",
+          "required": ["voz"],
+          "properties": {
+            "voz": {
+              "type": "object",
+              "required": ["provedor"],
+              "properties": { "provedor": { "type": "string", "minLength": 1 }, "voz_id": { "type": ["string", "null"] } }
+            },
+            "broll": { "type": "object", "required": ["provedor"], "properties": { "provedor": { "type": "string", "minLength": 1 } } },
+            "animacao": { "type": "object", "required": ["provedor"], "properties": { "provedor": { "type": "string", "minLength": 1 } } },
+            "render": { "type": "object", "required": ["provedor"], "properties": { "provedor": { "type": "string", "minLength": 1 } } }
+          }
+        },
+        "formatos": { "type": "array", "minItems": 1, "items": { "enum": ["vertical", "horizontal"] } },
+        "duracao_alvo_seg": {
+          "type": "object",
+          "properties": { "vertical": { "type": "number", "minimum": 5 }, "horizontal": { "type": "number", "minimum": 10 } }
+        },
+        "thumbnail_estilo": { "type": "string" },
+        "musica": { "type": ["string", "null"] },
+        "fonte_legenda": { "type": ["string", "null"] }
+      }
+    },
+    "publicacao": {
+      "type": "object",
+      "required": ["videos_por_dia", "horarios", "fuso", "alerta_estoque_dias", "midia_sintetica"],
+      "properties": {
+        "videos_por_dia": { "type": "integer", "minimum": 1 },
+        "horarios": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$", "patternDescricao": "horário HH:MM" } },
+        "fuso": { "type": "string", "minLength": 3 },
+        "defasagem_vertical_h": { "type": "number", "minimum": 0 },
+        "alerta_estoque_dias": { "type": "number", "minimum": 0 },
+        "midia_sintetica": { "type": "boolean" },
+        "categoria_id": { "type": "string", "pattern": "^[0-9]+$", "patternDescricao": "id numérico de categoria do YouTube" }
+      }
+    },
+    "fontes": {
+      "type": "object",
+      "required": ["usa_material_real", "risco_maximo_auto", "duracao_max_trecho_seg"],
+      "properties": {
+        "usa_material_real": { "type": "boolean" },
+        "risco_maximo_auto": { "enum": ["baixo", "medio", "alto"] },
+        "duracao_max_trecho_seg": { "type": "number", "minimum": 1 },
+        "adaptadores": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "revisao_humana": {
+      "type": "object",
+      "required": ["roteiro", "producao", "pacote"],
+      "properties": {
+        "roteiro": { "type": "boolean" },
+        "producao": { "type": "boolean" },
+        "pacote": { "type": "boolean" }
+      }
+    },
+    "youtube": {
+      "type": "object",
+      "required": ["auditado", "cota_diaria"],
+      "properties": {
+        "projeto_gcp": { "type": ["string", "null"] },
+        "auditado": { "type": "boolean" },
+        "cota_diaria": { "type": "integer", "minimum": 1 },
+        "cota_uploads_dia": { "type": "integer", "minimum": 1 },
+        "custos": { "type": "object" }
+      }
+    }
+  }
+}

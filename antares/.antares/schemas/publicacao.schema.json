@@ -1,0 +1,35 @@
+{
+  "title": "publicacao.yaml",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "horizontal": {
+      "type": "object",
+      "required": ["upload"],
+      "properties": {
+        "videoId": { "type": ["string", "null"] },
+        "sessao": { "type": ["string", "null"] },
+        "bytes_total": { "type": ["integer", "null"] },
+        "upload": { "enum": ["pendente", "em_andamento", "ok"] },
+        "thumbnail": { "enum": ["pendente", "ok", "n/a"] },
+        "publishAt": { "type": ["string", "null"] },
+        "privacidade": { "type": ["string", "null"] },
+        "desvio": { "type": ["string", "null"] }
+      }
+    },
+    "vertical": {
+      "type": "object",
+      "required": ["upload"],
+      "properties": {
+        "videoId": { "type": ["string", "null"] },
+        "sessao": { "type": ["string", "null"] },
+        "bytes_total": { "type": ["integer", "null"] },
+        "upload": { "enum": ["pendente", "em_andamento", "ok"] },
+        "thumbnail": { "enum": ["pendente", "ok", "n/a"] },
+        "publishAt": { "type": ["string", "null"] },
+        "privacidade": { "type": ["string", "null"] },
+        "desvio": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

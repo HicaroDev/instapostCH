@@ -1,0 +1,30 @@
+{
+  "versao": 1,
+  "descricao": "Conhecimento da agência organizado em quatro níveis. O fornecedor de IA é intercambiável; o conhecimento fica nestes arquivos.",
+  "niveis": [
+    {
+      "nivel": 1,
+      "nome": "Conhecimento profissional global",
+      "arquivo": "profissional_global.json",
+      "escopo": "todos os clientes"
+    },
+    {
+      "nivel": 2,
+      "nome": "Conhecimento técnico e criativo",
+      "arquivo": "skills_criativas.json",
+      "escopo": "todos os clientes, aplicado conforme o Brand DNA"
+    },
+    {
+      "nivel": 3,
+      "nome": "Conhecimento específico do cliente",
+      "arquivo": "../memoria/nex/brand_dna.json",
+      "escopo": "um cliente (NEX)"
+    },
+    {
+      "nivel": 4,
+      "nome": "Conhecimento adquirido por experiências e correções",
+      "arquivo": "../memoria/nex/regras.json e aprendizado.jsonl",
+      "escopo": "global, cliente ou campanha, com evidência"
+    }
+  ]
+}

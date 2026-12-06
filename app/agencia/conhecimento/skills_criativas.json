@@ -1,0 +1,849 @@
+{
+  "versao": 1,
+  "regra": "Skill é competência reutilizável com critérios verificáveis. Não é template: os parâmetros vêm do briefing e do Brand DNA do cliente.",
+  "campos_obrigatorios": [
+    "conhecimento",
+    "principios",
+    "metodos",
+    "ferramentas",
+    "exemplos",
+    "criterios_qualidade",
+    "teste_competencia",
+    "aplicabilidade_nex"
+  ],
+  "skills": [
+    {
+      "id": "direcao_de_arte",
+      "nome": "Direção de arte",
+      "conhecimento": "Define a ideia visual que sustenta uma peça: metáfora, clima, relação entre personagem e texto e o que fica de fora. Antecede qualquer composição.",
+      "principios": [
+        "A direção vem do objetivo, não da estética preferida.",
+        "Uma metáfora central por peça.",
+        "O que não aparece também é decisão."
+      ],
+      "metodos": [
+        "Escrever a direção em uma frase antes de desenhar.",
+        "Listar três direções com linguagens distintas e escolher por critério.",
+        "Registrar o motivo da escolha no conceito."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência",
+        "modelo de texto da sessão (propostas)"
+      ],
+      "exemplos": [
+        "Lote de três direções para a NEX: editorial claro, processo em grade, cena de pausa."
+      ],
+      "criterios_qualidade": [
+        "Cada direção tem metáfora e linguagem próprias.",
+        "A direção cabe no Brand DNA do cliente.",
+        "Quem lê a peça entende o objetivo sem legenda."
+      ],
+      "teste_competencia": {
+        "tarefa": "Dado um objetivo e o Brand DNA, propor três direções.",
+        "aprovado_quando": "As três diferem em linguagem visual, narrativa e composição, e cada uma cita o motivo."
+      },
+      "aplicabilidade_nex": "NEX: sim, dentro das linguagens permitidas.",
+      "aplicar_quando": "Qualquer peça que precise de conceito.",
+      "evitar_quando": "Quando o cliente já definiu a direção por escrito."
+    },
+    {
+      "id": "gestalt",
+      "nome": "Gestalt",
+      "conhecimento": "Princípios de percepção (proximidade, semelhança, fechamento, continuidade, figura-fundo) que organizam elementos em grupos legíveis.",
+      "principios": [
+        "Elementos próximos são lidos como grupo.",
+        "O olho completa formas incompletas; use isso com moderação.",
+        "Figura e fundo precisam de contraste claro."
+      ],
+      "metodos": [
+        "Agrupar título, apoio e CTA por proximidade e alinhamento.",
+        "Usar semelhança (cor, tamanho) para indicar o que é da mesma categoria.",
+        "Testar a leitura com o quadro reduzido."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência",
+        "auditor de contraste e sobreposição"
+      ],
+      "exemplos": [
+        "Diagrama de fluxo da NEX: três nós semelhantes lidos como sequência."
+      ],
+      "criterios_qualidade": [
+        "O agrupamento visual bate com o agrupamento lógico.",
+        "Nenhum grupo se confunde com outro."
+      ],
+      "teste_competencia": {
+        "tarefa": "Organizar um post com título, apoio e CTA.",
+        "aprovado_quando": "Um leitor identifica os três grupos sem legenda."
+      },
+      "aplicabilidade_nex": "NEX: sim, universal.",
+      "aplicar_quando": "Layouts com mais de três grupos de informação.",
+      "evitar_quando": "Quando a ordem de leitura é a própria mensagem e o grupo já é claro."
+    },
+    {
+      "id": "semiotica",
+      "nome": "Semiótica",
+      "conhecimento": "Leitura de signos: o que cor, forma, personagem e tipografia significam para o público-alvo, além do que mostram.",
+      "principios": [
+        "Todo elemento carrega significado; escolha o significado.",
+        "Signos culturais variam: valide com o briefing.",
+        "Coerência de signos cria confiança."
+      ],
+      "metodos": [
+        "Mapear o significado pretendido de cada elemento.",
+        "Verificar se o signo contradiz a mensagem.",
+        "Revisar com a lista de signos da marca."
+      ],
+      "ferramentas": [
+        "modelo de texto da sessão (análise)",
+        "Brand DNA"
+      ],
+      "exemplos": [
+        "Personagem Nex (robô amigável) como signo de tecnologia acessível, sem ameaça."
+      ],
+      "criterios_qualidade": [
+        "Cada signo tem função declarada.",
+        "Nenhum signo contradiz o tom da marca."
+      ],
+      "teste_competencia": {
+        "tarefa": "Analisar uma peça e listar os signos e seus significados.",
+        "aprovado_quando": "Todo signo tem significado declarado e coerente com o Brand DNA."
+      },
+      "aplicabilidade_nex": "NEX: sim, com base no tom de voz aprovado.",
+      "aplicar_quando": "Ao escolher cor, símbolo ou personagem.",
+      "evitar_quando": "Quando o cliente pede um signo específico já aprovado."
+    },
+    {
+      "id": "teoria_das_cores",
+      "nome": "Teoria das cores",
+      "conhecimento": "Harmonia, temperatura, valor e contraste. Cores têm função: hierarquia, emoção e acessibilidade.",
+      "principios": [
+        "Contraste é função, não enfeite.",
+        "Use poucas cores com papéis claros.",
+        "Texto pequeno exige contraste maior que título grande."
+      ],
+      "metodos": [
+        "Usar só cores da paleta aprovada.",
+        "Medir contraste: 4,5:1 para apoio, 3:1 para título grande.",
+        "Atribuir papel a cada cor (fundo, texto, acento, destaque)."
+      ],
+      "ferramentas": [
+        "auditor de contraste (razão WCAG)",
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "NEX: fundo azul-marinho, texto branco, acento laranja e ciano técnico (P4).",
+        "Versão clara: fundo superfície e texto azul-marinho."
+      ],
+      "criterios_qualidade": [
+        "Razão de contraste medida em cada caixa de texto.",
+        "Só cores da paleta aprovada.",
+        "Cada cor tem papel declarado."
+      ],
+      "teste_competencia": {
+        "tarefa": "Escolher cores para texto sobre fundo claro e escuro.",
+        "aprovado_quando": "Todas as caixas de texto passam no contraste mínimo medido."
+      },
+      "aplicabilidade_nex": "NEX: sim, paleta P4 aprovada. P1 a P3 são candidatas e não podem ser usadas como identidade.",
+      "aplicar_quando": "Sempre que houver texto sobre imagem.",
+      "evitar_quando": "Quando a paleta não está aprovada pelo cliente."
+    },
+    {
+      "id": "tipografia",
+      "nome": "Tipografia",
+      "conhecimento": "Escolha de família, peso, escala e entrelinha. Comunica tom e determina legibilidade.",
+      "principios": [
+        "Uma família bem usada vale mais que três mal usadas.",
+        "Escala com hierarquia clara.",
+        "Entrelinha e medida (largura da linha) afetam a leitura."
+      ],
+      "metodos": [
+        "Definir escala (título, apoio, CTA) antes de posicionar.",
+        "Limitar a largura do texto a uma linha confortável.",
+        "Verificar quebras e palavras órfãs."
+      ],
+      "ferramentas": [
+        "Bahnschrift (grotesca técnica, Windows)",
+        "Consola (monoespaçada, rótulos)",
+        "Segoe UI (provisória na NEX)",
+        "Georgia (serifada, alternativa)"
+      ],
+      "exemplos": [
+        "Título em Bahnschrift Bold e apoio em Bahnschrift Regular no estilo suíço.",
+        "Rótulos do diagrama em Consola."
+      ],
+      "criterios_qualidade": [
+        "Fonte escolhida tem status (provisória, aprovada).",
+        "Nenhuma palavra curta isolada em linha de título.",
+        "Largura da linha confortável."
+      ],
+      "teste_competencia": {
+        "tarefa": "Compor um título de três linhas sem órfãos e com hierarquia.",
+        "aprovado_quando": "Auditor sem falha de órfão e escala de título maior que apoio."
+      },
+      "aplicabilidade_nex": "NEX: a tipografia ainda é provisória. Não registrar como padrão definitivo.",
+      "aplicar_quando": "Ao compor qualquer texto.",
+      "evitar_quando": "Quando o cliente define fonte própria."
+    },
+    {
+      "id": "grids_composicao",
+      "nome": "Grids e composição",
+      "conhecimento": "Organização do espaço em colunas, margens e áreas. Dá ritmo e alinhamento.",
+      "principios": [
+        "O grid é invisível, mas sustenta o alinhamento.",
+        "Margens e áreas seguras antes de tudo.",
+        "Espaço vazio é parte da composição."
+      ],
+      "metodos": [
+        "Definir margens e área segura (feed 1080x1350, story 1080x1920).",
+        "Alinhar título, apoio e CTA a uma margem comum.",
+        "Usar regra dos terços ou eixo central conforme a direção."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência",
+        "auditor de área segura"
+      ],
+      "exemplos": [
+        "Layout suíço com margem de 72 px e barra acima do título.",
+        "Story com zona de 250 px no topo e na base."
+      ],
+      "criterios_qualidade": [
+        "Todo elemento alinha a uma margem ou eixo.",
+        "Nada fora da área segura.",
+        "Espaço vazio tem função."
+      ],
+      "teste_competencia": {
+        "tarefa": "Montar um story 9:16 com título, apoio e personagem.",
+        "aprovado_quando": "Todos os elementos dentro da área segura e alinhados a uma margem."
+      },
+      "aplicabilidade_nex": "NEX: sim, universal.",
+      "aplicar_quando": "Toda composição.",
+      "evitar_quando": "Nunca como camisa de força: o grid serve à direção."
+    },
+    {
+      "id": "design_editorial",
+      "nome": "Design editorial",
+      "conhecimento": "Organização de texto e imagem como revista: hierarquia de títulos, legendas, pausa visual e ritmo de leitura.",
+      "principios": [
+        "Texto tem ritmo: títulos, apoios e pausas.",
+        "Imagem e texto dialogam.",
+        "Legibilidade antes de ornamento."
+      ],
+      "metodos": [
+        "Definir níveis de título e apoio.",
+        "Usar barra ou filete como marcador de seção.",
+        "Revisar a leitura em sequência (carrossel)."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência",
+        "Georgia (apoio serifado, quando couber)"
+      ],
+      "exemplos": [
+        "Carrossel NEX com kicker numerado (01 / 05), título e apoio."
+      ],
+      "criterios_qualidade": [
+        "Hierarquia de três níveis no máximo.",
+        "Sequência de quadros lida em ordem."
+      ],
+      "teste_competencia": {
+        "tarefa": "Diagramar um carrossel de cinco quadros.",
+        "aprovado_quando": "Kicker, título e apoio com hierarquia constante em todos os quadros."
+      },
+      "aplicabilidade_nex": "NEX: sim, para carrossel e story.",
+      "aplicar_quando": "Carrossel, artigo ilustrado, peça com muito texto.",
+      "evitar_quando": "Quando o formato é só imagem."
+    },
+    {
+      "id": "swiss_design",
+      "nome": "Swiss Design",
+      "conhecimento": "Estilo suíço: grotesca sans, grade rigorosa, alinhamento à esquerda, assimetria controlada e clareza objetiva.",
+      "principios": [
+        "Clareza acima de tudo.",
+        "Grade rígida e alinhamento à esquerda.",
+        "Uma cor de destaque usada com parcimônia."
+      ],
+      "metodos": [
+        "Usar grotesca (Bahnschrift) em tamanhos fortes.",
+        "Alinhar tudo a uma margem esquerda.",
+        "Usar barra laranja como único ornamento."
+      ],
+      "ferramentas": [
+        "Bahnschrift",
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "Quadro editorial claro da NEX (Automatizar não é abrir mão)."
+      ],
+      "criterios_qualidade": [
+        "Alinhamento à esquerda consistente.",
+        "Um acento de cor só.",
+        "Título dominante."
+      ],
+      "teste_competencia": {
+        "tarefa": "Compor um quadro suíço com título, apoio e personagem.",
+        "aprovado_quando": "Alinhamento consistente, um acento e hierarquia dominante."
+      },
+      "aplicabilidade_nex": "NEX: sim. Usa a paleta P4 em versão clara.",
+      "aplicar_quando": "Peças de texto ou manifesto.",
+      "evitar_quando": "Quando precisa de emoção intensa ou cenário."
+    },
+    {
+      "id": "scrapbook",
+      "nome": "Scrapbook",
+      "conhecimento": "Colagem de papéis, fitas, recortes e fotos, com aspecto manual e afetivo.",
+      "principios": [
+        "Textura e imperfeição são parte do estilo.",
+        "Recortes com sombra leve para parecer colados.",
+        "Não sacrificar legibilidade."
+      ],
+      "metodos": [
+        "Montar camadas de papel com sombra.",
+        "Escrever com fonte manual ou de apoio.",
+        "Limitar a três tipos de recorte."
+      ],
+      "ferramentas": [
+        "Pillow (camadas e sombras)",
+        "fotos autorizadas"
+      ],
+      "exemplos": [
+        "Modelos G3 (fim de tarde) e G4 (dicas) da NEX, que já são aprovados."
+      ],
+      "criterios_qualidade": [
+        "Textura não atrapalha o texto.",
+        "Recortes com sombra coerente."
+      ],
+      "teste_competencia": {
+        "tarefa": "Montar uma peça de scrapbook com três recortes e um título.",
+        "aprovado_quando": "Texto legível e recortes com sombra coerente."
+      },
+      "aplicabilidade_nex": "NEX: condicional. Só para os modelos G3 e G4 aprovados. Não usar no universo tecnológico.",
+      "aplicar_quando": "Peças afetivas e de rotina.",
+      "evitar_quando": "Universo tecnológico da NEX."
+    },
+    {
+      "id": "minimalismo",
+      "nome": "Minimalismo",
+      "conhecimento": "Poucos elementos, muito espaço vazio e uma ideia por peça.",
+      "principios": [
+        "Cada elemento precisa justificar sua presença.",
+        "Espaço vazio dá foco.",
+        "Uma ideia central."
+      ],
+      "metodos": [
+        "Remover tudo que não serve à mensagem.",
+        "Limitar a três elementos além do sujeito.",
+        "Usar uma cor de destaque."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "Estilo lateral da NEX (Quem decide o que se repete?) com um sujeito e um título."
+      ],
+      "criterios_qualidade": [
+        "No máximo três elementos além do sujeito.",
+        "Espaço vazio com intenção."
+      ],
+      "teste_competencia": {
+        "tarefa": "Reduzir uma peça cheia a um sujeito, um título e um apoio.",
+        "aprovado_quando": "Mensagem clara com no máximo três elementos."
+      },
+      "aplicabilidade_nex": "NEX: sim, universal.",
+      "aplicar_quando": "Peça de conceito ou de manifesto.",
+      "evitar_quando": "Peça que precisa de muitas informações."
+    },
+    {
+      "id": "brutalismo",
+      "nome": "Brutalismo",
+      "conhecimento": "Blocos sólidos, contraste alto, tipografia pesada e estrutura exposta.",
+      "principios": [
+        "Honestidade estrutural.",
+        "Contraste alto e blocos sólidos.",
+        "Pode cansar: use com moderação."
+      ],
+      "metodos": [
+        "Blocos de cor sem gradiente.",
+        "Título em peso máximo.",
+        "Alinhamento rígido."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "Não há exemplo aprovado para a NEX."
+      ],
+      "criterios_qualidade": [
+        "Contraste alto.",
+        "Alinhamento rígido."
+      ],
+      "teste_competencia": {
+        "tarefa": "Compor um quadro em blocos sólidos.",
+        "aprovado_quando": "Contraste alto e alinhamento rígido sem perda de legibilidade."
+      },
+      "aplicabilidade_nex": "NEX: não permitido nesta versão.",
+      "aplicar_quando": "Marca que quer parecer crua e direta.",
+      "evitar_quando": "Qualquer peça da NEX nesta versão."
+    },
+    {
+      "id": "design_cinematografico",
+      "nome": "Design cinematográfico",
+      "conhecimento": "Enquadramento de cena, faixas, luz dramática e título como legenda de cena.",
+      "principios": [
+        "O quadro é uma cena, com foco e pausa.",
+        "Faixas criam formato de cinema.",
+        "Luz e sombra guiam o olhar."
+      ],
+      "metodos": [
+        "Usar faixas pretas (70 px) nas bordas.",
+        "Centralizar o sujeito.",
+        "Usar título como legenda, em silêncio."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "Quadro de pausa da NEX (Respire antes do próximo clique)."
+      ],
+      "criterios_qualidade": [
+        "Faixas simétricas.",
+        "Título como legenda, não como manchete."
+      ],
+      "teste_competencia": {
+        "tarefa": "Compor um quadro de cena com faixas e um sujeito central.",
+        "aprovado_quando": "Faixas simétricas e foco central sem colisão."
+      },
+      "aplicabilidade_nex": "NEX: sim, aprovado como direção de cena.",
+      "aplicar_quando": "Peça de pausa, reflexão ou narrativa.",
+      "evitar_quando": "Peça que exige muita informação."
+    },
+    {
+      "id": "liquid_glass",
+      "nome": "Liquid Glass",
+      "conhecimento": "Superfícies translúcidas com brilho e profundidade, em camadas de vidro.",
+      "principios": [
+        "Transparência precisa de fundo contrastante.",
+        "Brilho com moderação.",
+        "Legibilidade acima do efeito."
+      ],
+      "metodos": [
+        "Painéis translúcidos com borda clara.",
+        "Desfoque de fundo.",
+        "Texto sobre painel sólido."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "Não há exemplo aprovado para a NEX."
+      ],
+      "criterios_qualidade": [
+        "Texto legível sobre vidro."
+      ],
+      "teste_competencia": {
+        "tarefa": "Compor um painel translúcido com texto.",
+        "aprovado_quando": "Texto passa no contraste sobre o painel."
+      },
+      "aplicabilidade_nex": "NEX: não permitido nesta versão.",
+      "aplicar_quando": "Interfaces e marcas de tecnologia.",
+      "evitar_quando": "Qualquer peça da NEX nesta versão."
+    },
+    {
+      "id": "infograficos",
+      "nome": "Infográficos",
+      "conhecimento": "Informação visual em diagramas, fluxos e nós, com dados e rótulos claros.",
+      "principios": [
+        "Dado sem fonte não entra.",
+        "Fluxo lê-se da esquerda para a direita.",
+        "Rótulo curto e claro."
+      ],
+      "metodos": [
+        "Desenhar nós com setas e rótulos.",
+        "Usar fonte técnica nos rótulos.",
+        "Validar que nenhum número foi inventado."
+      ],
+      "ferramentas": [
+        "Consola (rótulos)",
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "Diagrama de três nós da NEX: Rotina repetida, Máquina executa, Você decide."
+      ],
+      "criterios_qualidade": [
+        "Rótulo legível.",
+        "Setas indicam ordem.",
+        "Nenhum dado sem fonte."
+      ],
+      "teste_competencia": {
+        "tarefa": "Desenhar um fluxo de três etapas com rótulos.",
+        "aprovado_quando": "Ordem clara, rótulos legíveis e nenhum dado sem fonte."
+      },
+      "aplicabilidade_nex": "NEX: sim, para conceitos de processo. Sem números sem fonte.",
+      "aplicar_quando": "Explicar processo ou comparar conceitos.",
+      "evitar_quando": "Quando não há dado nem processo a mostrar."
+    },
+    {
+      "id": "design_3d",
+      "nome": "Design 3D",
+      "conhecimento": "Objetos e cenas com profundidade, luz e sombra. Exige referência de iluminação e perspectiva consistentes.",
+      "principios": [
+        "Luz consistente em todos os elementos.",
+        "Sombra coerente com a fonte de luz.",
+        "Referência real evita personagem novo."
+      ],
+      "metodos": [
+        "Definir uma fonte de luz.",
+        "Usar a arte aprovada como referência.",
+        "Conferir sombras no quadro final."
+      ],
+      "ferramentas": [
+        "arte aprovada como referência (image-to-image, quando houver fornecedor de imagem)",
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "O personagem Nex já é 3D semirrealista; usar a imagem aprovada, não gerar outro."
+      ],
+      "criterios_qualidade": [
+        "Personagem com a mesma identidade da referência.",
+        "Sombra coerente."
+      ],
+      "teste_competencia": {
+        "tarefa": "Recompor o personagem sobre novo fundo sem alterar identidade.",
+        "aprovado_quando": "Identidade preservada e sombra coerente."
+      },
+      "aplicabilidade_nex": "NEX: condicional. Personagem só com imagem aprovada de referência.",
+      "aplicar_quando": "Quando há personagem ou objeto 3D.",
+      "evitar_quando": "Gerar personagem novo sem referência."
+    },
+    {
+      "id": "bauhaus",
+      "nome": "Bauhaus",
+      "conhecimento": "Formas geométricas básicas (círculo, quadrado, triângulo), cores primárias e tipografia funcional.",
+      "principios": [
+        "Forma e função.",
+        "Geometria simples com contraste.",
+        "Tipografia sem ornamento."
+      ],
+      "metodos": [
+        "Compor com formas básicas.",
+        "Usar cores de alto contraste.",
+        "Alinhar à grade."
+      ],
+      "ferramentas": [
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "Não há exemplo aprovado para a NEX."
+      ],
+      "criterios_qualidade": [
+        "Formas com função.",
+        "Contraste alto."
+      ],
+      "teste_competencia": {
+        "tarefa": "Compor um quadro com formas básicas e texto.",
+        "aprovado_quando": "Formas com função e contraste aprovado."
+      },
+      "aplicabilidade_nex": "NEX: não permitido nesta versão (não testado com a paleta P4).",
+      "aplicar_quando": "Peças de conceito e educação.",
+      "evitar_quando": "Qualquer peça da NEX nesta versão."
+    },
+    {
+      "id": "retrofuturismo",
+      "nome": "Retrofuturismo",
+      "conhecimento": "Futuro visto do passado: grades, neon, tipografia técnica e estética dos anos 80.",
+      "principios": [
+        "A nostalgia precisa de um motivo.",
+        "Neon com moderação.",
+        "Tipografia técnica."
+      ],
+      "metodos": [
+        "Grades e linhas de neon.",
+        "Tipografia monoespaçada.",
+        "Contraste forte."
+      ],
+      "ferramentas": [
+        "Consola",
+        "Pillow (composição), Bahnschrift e Consola (Windows), auditor local da agência"
+      ],
+      "exemplos": [
+        "Candidato: grade técnica da NEX já usa o vocabulário (Processo em três nós)."
+      ],
+      "criterios_qualidade": [
+        "Motivo narrativo claro.",
+        "Contraste mantido."
+      ],
+      "teste_competencia": {
+        "tarefa": "Compor um quadro retrofuturista com grade e tipografia técnica.",
+        "aprovado_quando": "Motivo narrativo declarado e contraste aprovado."
+      },
+      "aplicabilidade_nex": "NEX: candidato, não permitido nesta versão. Testar antes.",
+      "aplicar_quando": "Marca tecnológica com história.",
+      "evitar_quando": "Até a aprovação visual da NEX."
+    },
+    {
+      "id": "mixed_media",
+      "nome": "Mixed Media",
+      "conhecimento": "Combinação de técnicas (foto, ilustração, texto, textura) numa mesma peça.",
+      "principios": [
+        "Coerência entre técnicas.",
+        "Um elemento dominante.",
+        "Não misturar sem motivo."
+      ],
+      "metodos": [
+        "Escolher a técnica dominante.",
+        "Ajustar tom e textura das demais.",
+        "Revisar o conjunto."
+      ],
+      "ferramentas": [
+        "Pillow",
+        "fotos e artes autorizadas"
+      ],
+      "exemplos": [
+        "Não há exemplo aprovado para a NEX."
+      ],
+      "criterios_qualidade": [
+        "Um elemento dominante.",
+        "Coerência de textura."
+      ],
+      "teste_competencia": {
+        "tarefa": "Combinar foto e ilustração com um dominante.",
+        "aprovado_quando": "Um elemento dominante e coerência de textura."
+      },
+      "aplicabilidade_nex": "NEX: condicional. Só com materiais autorizados.",
+      "aplicar_quando": "Peças de campanha com várias técnicas.",
+      "evitar_quando": "Sem materiais autorizados."
+    },
+    {
+      "id": "fotografia",
+      "nome": "Fotografia",
+      "conhecimento": "Enquadramento, luz, profundidade de campo e tratamento de imagem.",
+      "principios": [
+        "Luz define humor.",
+        "Enquadramento direciona o olhar.",
+        "Tratamento não pode mentir."
+      ],
+      "metodos": [
+        "Escolher a luz e o enquadramento.",
+        "Tratar cor de forma discreta.",
+        "Usar só fotos autorizadas."
+      ],
+      "ferramentas": [
+        "Pillow (tratamento)",
+        "fotos autorizadas"
+      ],
+      "exemplos": [
+        "Nenhuma foto própria da NEX nesta versão."
+      ],
+      "criterios_qualidade": [
+        "Foto autorizada.",
+        "Tratamento discreto."
+      ],
+      "teste_competencia": {
+        "tarefa": "Enquadrar e tratar uma foto autorizada.",
+        "aprovado_quando": "Enquadramento consistente e tratamento discreto."
+      },
+      "aplicabilidade_nex": "NEX: condicional. Só fotos autorizadas.",
+      "aplicar_quando": "Quando há foto real do cliente.",
+      "evitar_quando": "Sem foto autorizada."
+    },
+    {
+      "id": "storytelling",
+      "nome": "Storytelling",
+      "conhecimento": "Estrutura narrativa: contexto, tensão, virada e resolução. Faz a peça ser lembrada.",
+      "principios": [
+        "Toda peça tem uma virada ou pergunta.",
+        "Narrativa curta, em uma ideia.",
+        "O final pede ação."
+      ],
+      "metodos": [
+        "Definir contexto, tensão e resolução.",
+        "Escolher o gancho dos três primeiros segundos ou do primeiro quadro.",
+        "Fechar com CTA."
+      ],
+      "ferramentas": [
+        "modelo de texto da sessão",
+        "Brand DNA"
+      ],
+      "exemplos": [
+        "Carrossel NEX: capa (tensão), três quadros (virada), fechamento (pergunta)."
+      ],
+      "criterios_qualidade": [
+        "Tem gancho, virada e fechamento.",
+        "Uma ideia por peça."
+      ],
+      "teste_competencia": {
+        "tarefa": "Escrever um carrossel de cinco quadros com começo, virada e fim.",
+        "aprovado_quando": "Gancho na capa, virada no meio e CTA no fim."
+      },
+      "aplicabilidade_nex": "NEX: sim, no tom aprovado.",
+      "aplicar_quando": "Peças de conteúdo e Reels.",
+      "evitar_quando": "Peça de informação pura."
+    },
+    {
+      "id": "copywriting",
+      "nome": "Copywriting",
+      "conhecimento": "Textos curtos, inéditos e no tom da marca. Cada palavra tem função.",
+      "principios": [
+        "Clareza antes de criatividade.",
+        "Sem promessa e sem número inventado.",
+        "Texto inédito, nunca reaproveitado."
+      ],
+      "metodos": [
+        "Escrever título, apoio e CTA em frases curtas.",
+        "Checar promessas proibidas e acentuação.",
+        "Comparar com o histórico antes de usar."
+      ],
+      "ferramentas": [
+        "modelo de texto da sessão",
+        "copywriter local (validação)"
+      ],
+      "exemplos": [
+        "Título \"Quem executa o que se repete?\" com apoio em duas frases."
+      ],
+      "criterios_qualidade": [
+        "Título até oito palavras.",
+        "Sem termos proibidos.",
+        "Acentuação correta.",
+        "Inédito no histórico."
+      ],
+      "teste_competencia": {
+        "tarefa": "Escrever título, apoio e CTA para uma direção dada.",
+        "aprovado_quando": "Passa nas checagens de palavras, acentos, tamanho e originalidade."
+      },
+      "aplicabilidade_nex": "NEX: sim, tom tecnológico e humano, nunca tutorial.",
+      "aplicar_quando": "Sempre que há texto na peça.",
+      "evitar_quando": "Quando o cliente fornece o texto pronto."
+    },
+    {
+      "id": "motion_design",
+      "nome": "Motion design",
+      "conhecimento": "Movimento de textos e elementos: entrada, ritmo e legibilidade em cada quadro.",
+      "principios": [
+        "Movimento tem função: guia a leitura.",
+        "Cada quadro precisa ser legível.",
+        "Ritmo constante."
+      ],
+      "metodos": [
+        "Definir entrada, permanência e saída.",
+        "Usar easing (desaceleração) nas entradas.",
+        "Conferir o quadro final."
+      ],
+      "ferramentas": [
+        "Pillow (quadros)",
+        "imageio com ffmpeg local (MP4)"
+      ],
+      "exemplos": [
+        "Reel NEX de 12 segundos: título (0 a 3 s), personagem e corpo (3 a 6 s), segundo corpo (6 a 9 s), CTA (9 a 12 s)."
+      ],
+      "criterios_qualidade": [
+        "Entrada suave.",
+        "Quadro final legível.",
+        "Ritmo constante."
+      ],
+      "teste_competencia": {
+        "tarefa": "Animar um título e um personagem em 12 segundos.",
+        "aprovado_quando": "Entrada suave, quadro final legível e MP4 com a duração certa."
+      },
+      "aplicabilidade_nex": "NEX: sim, com a linguagem editorial.",
+      "aplicar_quando": "Reels e stories.",
+      "evitar_quando": "Peças estáticas."
+    },
+    {
+      "id": "producao_audiovisual",
+      "nome": "Produção audiovisual",
+      "conhecimento": "Planejamento de cenas, duração, formato, áudio e entrega técnica de vídeo.",
+      "principios": [
+        "O formato dita o planejamento.",
+        "Duração e cenas batem com o roteiro.",
+        "Entrega técnica verificável."
+      ],
+      "metodos": [
+        "Planejar cenas com duração.",
+        "Gerar o MP4 e verificar frames e duração.",
+        "Registrar o arquivo e o hash."
+      ],
+      "ferramentas": [
+        "imageio com ffmpeg local (MP4)",
+        "Pillow (frames)"
+      ],
+      "exemplos": [
+        "Reel NEX de 12 segundos em 9:16, 24 fps, 288 quadros."
+      ],
+      "criterios_qualidade": [
+        "Soma das cenas bate com a duração.",
+        "MP4 abre e tem a contagem de quadros prevista."
+      ],
+      "teste_competencia": {
+        "tarefa": "Gerar um Reel de 12 segundos e verificar o arquivo.",
+        "aprovado_quando": "MP4 com 288 quadros, 12 segundos e tamanho maior que zero."
+      },
+      "aplicabilidade_nex": "NEX: sim. Sem áudio nesta versão.",
+      "aplicar_quando": "Qualquer vídeo.",
+      "evitar_quando": "Quando o áudio é obrigatório e não há fornecedor autorizado."
+    },
+    {
+      "id": "roteiro_reels",
+      "nome": "Roteiro para Reels",
+      "conhecimento": "Roteiro falado ou escrito por cena, com gancho nos primeiros segundos e CTA final.",
+      "principios": [
+        "O gancho vem antes de tudo.",
+        "Uma ideia por cena.",
+        "O CTA é claro."
+      ],
+      "metodos": [
+        "Definir gancho, desenvolvimento e CTA.",
+        "Dividir em cenas com duração.",
+        "Conferir a soma."
+      ],
+      "ferramentas": [
+        "modelo de texto da sessão",
+        "Brand DNA"
+      ],
+      "exemplos": [
+        "Roteiro do Reel NEX: gancho (título), duas ideias (corpos), CTA."
+      ],
+      "criterios_qualidade": [
+        "Gancho no primeiro quadro.",
+        "Duração total declarada."
+      ],
+      "teste_competencia": {
+        "tarefa": "Escrever um roteiro de Reel de 12 segundos em quatro cenas.",
+        "aprovado_quando": "Gancho no primeiro quadro, quatro cenas e CTA final."
+      },
+      "aplicabilidade_nex": "NEX: sim.",
+      "aplicar_quando": "Reels e vídeos curtos.",
+      "evitar_quando": "Peças estáticas."
+    },
+    {
+      "id": "auditoria_visual",
+      "nome": "Auditoria visual",
+      "conhecimento": "Avaliação da peça em três níveis: técnico (medido), visual (olhar multimodal) e estratégico (objetivo e mensagem).",
+      "principios": [
+        "A matemática não substitui o olhar.",
+        "Falha visual impede aprovação automática.",
+        "Cada falha é registrada com evidência."
+      ],
+      "metodos": [
+        "Medir contraste, área segura, sobreposição e órfãos.",
+        "Inspecionar o PNG final visualmente.",
+        "Conferir se a peça cumpre o objetivo."
+      ],
+      "ferramentas": [
+        "auditor local (medição)",
+        "inspeção visual da sessão (multimodal)"
+      ],
+      "exemplos": [
+        "Reprovação do conceito B da NEX por emenda visual que a medição não captou."
+      ],
+      "criterios_qualidade": [
+        "Três níveis registrados.",
+        "Falha visual impede aprovação."
+      ],
+      "teste_competencia": {
+        "tarefa": "Auditar um PNG nos três níveis.",
+        "aprovado_quando": "Relatório com os três níveis e nenhuma falha visual sem registro."
+      },
+      "aplicabilidade_nex": "NEX: sim.",
+      "aplicar_quando": "Antes de qualquer aprovação.",
+      "evitar_quando": "Nunca substitui a aprovação humana."
+    }
+  ]
+}

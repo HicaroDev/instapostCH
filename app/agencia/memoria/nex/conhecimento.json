@@ -1,0 +1,269 @@
+{
+  "cliente": "nex",
+  "fontes": [
+    {
+      "caminho": "MINI_CLAUDE_FICHA_VISUAL.md",
+      "sha256": "54da6b7e595964210b3e731267cf7003abc342c7c637c074aaa39c0a8423ffc5",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/03-briefs/ficha-visual-nex.md",
+      "sha256": "54da6b7e595964210b3e731267cf7003abc342c7c637c074aaa39c0a8423ffc5",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/README.md",
+      "sha256": "4e8e7b87e927264722d68d0027841100fba18d6506539558623365f256e5bcc4",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/HISTORICO-MODELOS.md",
+      "sha256": "2b3570641b9d88489496603df709ddc8a2a2fcd9b079ced835f8c907fa04fda9",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/04-paletas/paletas.md",
+      "sha256": "5d53dae19fcda89df1fdbf7279681ea7e03ce882d7cb7102223be7407206dbc3",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/02-tipografias/tipografias.md",
+      "sha256": "2e26ba5c2b068334c112dced86275cca684f3c20ebd6265932848dbe984d2c4c",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/04-paletas/nex-origem.md",
+      "sha256": "ec1150224a7b7ca3dd0bf54a3ef3737818ff8d8ba491f9457153b57c9f4903b6",
+      "existe": true
+    },
+    {
+      "caminho": "app/pacotes/imagens/I001/art_raw.png",
+      "sha256": "675388b22eb1f1c8786879958518279fa346bf5bda27e6ba3b8bc9d354159914",
+      "existe": true
+    },
+    {
+      "caminho": "app/pacotes/imagens/I001/caption.txt",
+      "sha256": "28943e4011a397ca3495213563457cd182f2dffa1dd4435806d728b874757923",
+      "existe": true
+    },
+    {
+      "caminho": "app/pacotes/imagens/I002/caption.txt",
+      "sha256": "f061ded24482911a80c9c848429454e6bd0a7b466400f3ff9af1223d11e9a8c3",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/MODELO-G1-R01-A-bom-dia.png",
+      "sha256": "7285055083e03836ff0a41d305948452a1e4f5128d201b4c4bca9448705f1500",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/MODELO-G2-R05-A-hora-da-pausa.png",
+      "sha256": "f39908c2368fbc48f8984413cf0e44c9b04502a87c647b7b95eb5733c1669327",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/MODELO-G3-R09-A-fim-de-tarde.png",
+      "sha256": "6ed3a97d30088949b4969724a588a9b5fe5ce099443ef32f86e007cbda8afd73",
+      "existe": true
+    },
+    {
+      "caminho": "NEX/01-modelos-artes/MODELO-G4-R13-A-dicas.png",
+      "sha256": "46cde0a82352548adbdbaa3d657966074c65b381dec246cdce12f3dd9e13ce42",
+      "existe": true
+    }
+  ],
+  "itens": [
+    {
+      "id": "marca.paleta_p4",
+      "tipo": "marca",
+      "status": "aprovado",
+      "valor": {
+        "fundo": "#0B1F33",
+        "superficie": "#E7EAF0",
+        "juntas": "#182431",
+        "acento": "#FF7A00",
+        "tecnologia": "#00C8FF"
+      },
+      "fontes": [
+        "NEX/04-paletas/paletas.md"
+      ],
+      "evidencia": "Aprovada pelo Hicaro em 03/12/2026."
+    },
+    {
+      "id": "marca.personagem",
+      "tipo": "marca",
+      "status": "aprovado",
+      "valor": "Nex: robô semirrealista, cabeça com visor e olhos em arco, orbe laranja no peito, disco lateral, antena.",
+      "fontes": [
+        "NEX/03-briefs/ficha-visual-nex.md",
+        "app/pacotes/imagens/I001/art_raw.png"
+      ],
+      "evidencia": "Ficha oficial e 15 imagens aprovadas (I001 a I015)."
+    },
+    {
+      "id": "marca.referencia_obrigatoria",
+      "tipo": "regra_de_geracao",
+      "status": "aprovado",
+      "valor": "Qualquer geração nova do Nex deve usar imagem real aprovada como referência (image-to-image).",
+      "fontes": [
+        "NEX/03-briefs/ficha-visual-nex.md"
+      ],
+      "evidencia": "Definido na ficha após geração incorreta."
+    },
+    {
+      "id": "marca.texto_por_codigo",
+      "tipo": "regra_de_producao",
+      "status": "aprovado",
+      "valor": "Sem texto gerado pela IA. Título, subtítulo e CTA são aplicados por código sobre a arte.",
+      "fontes": [
+        "NEX/02-tipografias/tipografias.md"
+      ],
+      "evidencia": "Resposta do Hicaro no Telegram (sem texto na imagem; tipografia, cores e efeitos pré-definidos)."
+    },
+    {
+      "id": "marca.tipografia",
+      "tipo": "marca",
+      "status": "provisório",
+      "valor": {
+        "proposta_briefing": [
+          "Bahnschrift",
+          "Gill Sans",
+          "Segoe Script",
+          "Georgia"
+        ],
+        "observado_I001": "sans-serif tipo Segoe UI, negrito no título e laranja no subtítulo",
+        "observado_G1": "serifada tipo Georgia, dourada sobre foto"
+      },
+      "fontes": [
+        "NEX/02-tipografias/tipografias.md",
+        "app/pacotes/imagens/I001/art.jpg"
+      ],
+      "evidencia": "Segoe UI usada como provisória. Não é padrão definitivo da marca. As artes aprovadas usam fontes diferentes entre si."
+    },
+    {
+      "id": "marca.marca_no_personagem",
+      "tipo": "pendencia",
+      "status": "não validado",
+      "valor": "Aparece texto ilegível no peito do Nex nas imagens aprovadas. A ficha diz para não inventar outra marca. Decisão: preservar o arquivo original e aguardar análise visual antes de qualquer alteração.",
+      "fontes": [
+        "NEX/03-briefs/ficha-visual-nex.md",
+        "app/pacotes/imagens/I001/art_raw.png"
+      ],
+      "evidencia": "Observação visual. Decisão humana pendente: manter, cobrir ou regerar."
+    },
+    {
+      "id": "modelos.g1_g4",
+      "tipo": "modelo",
+      "status": "aprovado",
+      "valor": [
+        "G1 Bom dia (P1)",
+        "G2 Hora da pausa (P1)",
+        "G3 Fim de tarde (P3)",
+        "G4 Dicas (P2)"
+      ],
+      "fontes": [
+        "NEX/01-modelos-artes/README.md"
+      ],
+      "evidencia": "Aprovados pelo Hicaro em 03/12/2026."
+    },
+    {
+      "id": "paletas.p1_p3",
+      "tipo": "paleta",
+      "status": "candidato",
+      "valor": "P1 calma e natureza, P2 energia e conquista, P3 memória e afeto.",
+      "fontes": [
+        "NEX/04-paletas/paletas.md"
+      ],
+      "evidencia": "Proposta aguardando aprovação."
+    },
+    {
+      "id": "copy.tom",
+      "tipo": "copy",
+      "status": "aprovado",
+      "valor": "Tecnológico e humano. Mistura referência técnica com humor e reflexão. Nunca tutorial puro.",
+      "fontes": [
+        "NEX/03-briefs/ficha-visual-nex.md"
+      ],
+      "evidencia": "Direção registrada na ficha."
+    },
+    {
+      "id": "copy.universos",
+      "tipo": "copy",
+      "status": "aprovado",
+      "valor": [
+        "IA e automação",
+        "Engenharia e obras",
+        "Projetos e BIM",
+        "Programação",
+        "Cibersegurança"
+      ],
+      "fontes": [
+        "NEX/03-briefs/ficha-visual-nex.md"
+      ],
+      "evidencia": "Cinco universos de conteúdo da ficha."
+    },
+    {
+      "id": "copy.cta_pergunta",
+      "tipo": "copy",
+      "status": "inferido",
+      "valor": "Os textos aprovados terminam em pergunta de engajamento.",
+      "fontes": [
+        "app/pacotes/imagens/I001/caption.txt",
+        "app/pacotes/imagens/I002/caption.txt"
+      ],
+      "evidencia": "Padrão observado em 2 legendas. Não foi declarado como regra."
+    },
+    {
+      "id": "regra.nao_copiar_referencia",
+      "tipo": "regra_criativa",
+      "status": "aprovado",
+      "valor": "Referências são inspiração. Não reproduzir o layout literalmente.",
+      "fontes": [
+        "NEX/01-modelos-artes/HISTORICO-MODELOS.md"
+      ],
+      "evidencia": "Pedido do Hicaro e regra da SPEC."
+    },
+    {
+      "id": "regra.nao_inventar_provas",
+      "tipo": "regra_de_copy",
+      "status": "aprovado",
+      "valor": "Copy não promete resultado e não inventa prova social, oferta ou número.",
+      "fontes": [
+        "PDF SPEC V1.0, persona A06"
+      ],
+      "evidencia": "Limite da persona copywriter na SPEC."
+    }
+  ],
+  "regras_iniciais": [
+    {
+      "id": "R-G-001",
+      "nivel": "global",
+      "descricao": "Contraste mínimo de 4,5:1 para textos pequenos e 3:1 para títulos grandes.",
+      "origem": "Regra técnica (WCAG AA), usada pelo auditor.",
+      "status": "aprovado"
+    },
+    {
+      "id": "R-G-003",
+      "nivel": "global",
+      "descricao": "Textos dentro da área segura: 64 px nas laterais, 120 px no topo, 150 px na base.",
+      "origem": "Padrão de feed 1080x1350 da SPEC (áreas seguras).",
+      "status": "inferido"
+    },
+    {
+      "id": "R-C-001",
+      "nivel": "cliente",
+      "descricao": "Nex: usar apenas paleta P4 e a imagem aprovada como base.",
+      "origem": "Ficha visual e paleta P4 aprovada.",
+      "status": "aprovado"
+    },
+    {
+      "id": "R-C-002",
+      "nivel": "cliente",
+      "descricao": "Não reutilizar título ou layout de publicação anterior.",
+      "origem": "Regra de diversidade da SPEC (memória criativa).",
+      "status": "aprovado"
+    }
+  ],
+  "fontes_ausentes": [],
+  "versao_itens": "001323517dcd9b8a01f74397ff57d89c1c91c95a40c54b59446cf9d0af5708bd"
+}

@@ -1,0 +1,43 @@
+{
+  "versao": 1,
+  "nivel": 1,
+  "processo_da_agencia": [
+    "diagnóstico da marca e do objetivo",
+    "estratégia (objetivo, público, KPI, formato)",
+    "conceito (pelo menos três direções com linguagens distintas)",
+    "texto (inédito, sem promessa, com CTA)",
+    "composição e render",
+    "auditoria em três níveis (técnico, visual, estratégico)",
+    "entrega para aprovação humana",
+    "registro de aprendizado com evidência"
+  ],
+  "principios": [
+    "Nenhuma peça é publicada sem aprovação humana vinculada ao arquivo (hash).",
+    "Não inventar prova social, número, resultado ou oferta.",
+    "Referências são inspiração; não reproduzir layout literalmente.",
+    "Diversidade é obrigatória: propostas diferem em linguagem, não só em texto ou posição.",
+    "Correção é aprendizado só quando a reauditoria confirma."
+  ],
+  "criterios_de_qualidade": [
+    "Objetivo declarado e mensurável",
+    "Uma ideia central por peça",
+    "Hierarquia de leitura clara (título, apoio, chamada)",
+    "Contraste mínimo de 4,5:1 para texto de apoio e 3:1 para título grande",
+    "Área segura respeitada",
+    "Ortografia e acentuação corretas",
+    "Coerência com o Brand DNA do cliente"
+  ],
+  "decisoes_humanas": [
+    "aprovação final de qualquer peça",
+    "troca de identidade visual, personagem ou paleta",
+    "uso de fonte definitiva",
+    "gasto com API paga",
+    "publicação"
+  ],
+  "o_que_nao_e_decisao_humana": [
+    "ajuste de quebra de linha",
+    "escolha de tamanho de título dentro da área segura",
+    "ligação de palavras órfãs",
+    "correção de espaçamento e contraste"
+  ]
+}

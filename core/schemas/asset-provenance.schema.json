@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Proveniência de asset — InstaPost",
+  "description": "Todo asset de mídia (imagem, vídeo, áudio) usado no InstaPost precisa registrar este rastro antes de entrar em qualquer pacote publicável. Fonte: dossie/INSTAPOST_DOSSIE_COMPLETO_20_MIDIAS.json -> assets.asset_provenance_schema",
+  "type": "object",
+  "required": ["asset_path", "source_type", "license_or_terms", "created_at", "approved_by"],
+  "properties": {
+    "asset_path": {
+      "type": "string",
+      "description": "Caminho relativo do arquivo dentro de instaPost/ (ex: references/claude_mini_master.png)"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": ["ai_generated", "licensed_stock", "user_provided", "own_production"],
+      "description": "Como o asset foi obtido"
+    },
+    "source_url_or_generation_id": {
+      "type": "string",
+      "description": "URL da fonte licenciada, ou ID/seed da geração por IA, quando aplicável"
+    },
+    "license_or_terms": {
+      "type": "string",
+      "description": "Licença ou termos de uso (ex: gerado por IA para uso próprio, royalty-free, etc.)"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "approved_by": {
+      "type": "string",
+      "description": "Quem aprovou o uso deste asset (nome ou identificador do usuário)"
+    }
+  }
+}

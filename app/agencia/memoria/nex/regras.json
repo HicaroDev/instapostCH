@@ -1,0 +1,23 @@
+[
+  {
+    "id": "R-G-002",
+    "nivel": "global",
+    "descricao": "Aprendida no run 20261205-105245-4086d4: corrigir colisao antes da entrega.",
+    "origem": "autocorreção do auditor",
+    "status": "aprovado_pelo_fluxo_nao_validado_pelo_humano"
+  },
+  {
+    "id": "R-G-001",
+    "nivel": "global",
+    "descricao": "Aprendida no run 20261205-112902-03edec: corrigir contraste antes da entrega.",
+    "origem": "autocorreção do auditor",
+    "status": "aprendida_pelo_fluxo_aguarda_validacao_humana"
+  },
+  {
+    "id": "R-G-006",
+    "nivel": "global",
+    "status": "aprovado",
+    "descricao": "Nenhuma palavra curta (até 3 letras) isolada numa linha de texto.",
+    "origem": "Revisão visual do PNG 20261205-113007-1cf959 (REV-VIS-113007)."
+  }
+]

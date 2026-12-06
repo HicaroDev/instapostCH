@@ -1,0 +1,78 @@
+{
+  "client_id": "nex",
+  "brand_version": 2,
+  "nome": "NEX (personagem do InstaPost)",
+  "segmento": "tecnologia, IA e automação (5 universos: IA e automação, engenharia e obras, projetos e BIM, programação, cibersegurança)",
+  "tom_de_voz": "tecnológico e humano; mistura referência técnica com humor e reflexão; nunca tutorial puro; não arrogante",
+  "logo_e_personagem": {
+    "status": "aprovado",
+    "descricao": "robô semirrealista da ficha visual; imagens aprovadas I001 a I015 são a referência obrigatória",
+    "restricoes": [
+      "não gerar novo personagem sem imagem aprovada de referência",
+      "não criar marca nova; texto 'Oamoka' no peito é objeto de análise visual, arquivo original preservado"
+    ]
+  },
+  "paleta": {
+    "status": "aprovada",
+    "oficial": {
+      "superficie": "#E7EAF0",
+      "juntas": "#182431",
+      "acento": "#FF7A00",
+      "tecnologia": "#00C8FF",
+      "fundo": "#0B1F33"
+    }
+  },
+  "paletas_candidatas": {
+    "status": "candidatas, não validadas como identidade",
+    "P1": "calma e natureza",
+    "P2": "energia e conquista",
+    "P3": "memória e afeto",
+    "P5": "tecnológico",
+    "P6": "rock e Harley"
+  },
+  "tipografia": {
+    "status": "provisória",
+    "titulo_provisorio": "Segoe UI Bold",
+    "corpo_provisorio": "Segoe UI",
+    "observacao": "não registrar como padrão definitivo da marca; alternativas do briefing ainda não testadas: Bahnschrift, Gill Sans, Segoe Script, Georgia"
+  },
+  "regras_de_producao": [
+    "texto nunca é gerado pela IA: título, subtítulo e CTA são aplicados por código ou composição",
+    "referências são inspiração, não templates",
+    "nada é publicado sem aprovação humana vinculada ao hash do arquivo"
+  ],
+  "estilos_permitidos": [
+    "minimalista",
+    "cinematografico",
+    "tipografica",
+    "editorial_suico",
+    "tecnologico_infografico"
+  ],
+  "estilos_avaliados_para_nex": {
+    "scrapbook e colagem": "permitido só nos modelos G3 e G4 já aprovados (fim de tarde e dicas), não no universo tecnológico",
+    "brutalismo": "candidato, ainda não testado com a NEX; não permitido nesta versão"
+  },
+  "canais": [
+    "instagram feed 1080x1350",
+    "instagram story 1080x1920",
+    "reels 1080x1920 (roteiro e cenas)"
+  ],
+  "ctas_observados": "perguntas de engajamento no fim da legenda (padrão observado em I001 e I002, inferido)",
+  "ativos_autorizados": [
+    "app/pacotes/imagens/I001..I015 (aprovados)",
+    "NEX/01-modelos-artes (modelos G1 a G4 aprovados)"
+  ],
+  "proibidos": [
+    "promessas de resultado",
+    "prova social ou números inventados",
+    "reprodução literal de layouts de referência"
+  ],
+  "linguagens_avaliadas": {
+    "editorial_suico": "Swiss/grade: fundo claro superficie P4, tipografia grotesca, barra laranja. Compatível com a paleta P4 aprovada.",
+    "tecnologico_infografico": "Diagrama de fluxo com grade técnica, fonte Bahnschrift e Consola. Compatível com a tecnologia ciano da P4 e com o universo de IA e automação.",
+    "retrofuturismo": "candidato; não permitido nesta versão até teste visual com a NEX",
+    "bauhaus": "candidato; não permitido nesta versão",
+    "liquid_glass": "candidato; não permitido nesta versão",
+    "scrapbook/mixed_media/brutalismo": "não permitidos para a NEX nesta versão (só G3 e G4 já aprovados)"
+  }
+}

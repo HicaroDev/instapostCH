@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEX - Artes para revisão</title>
+  <style>
+    :root {
+      --fundo: #0E0E0E;
+      --texto: #FFFFFF;
+      --destaque: #D4AF5A;
+      --cartao: #182431;
+      --foco: #00C8FF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      line-height: 1.5;
+      background: var(--fundo);
+      color: var(--texto);
+    }
+    a.pular {
+      position: absolute; left: -9999px; top: 0;
+      background: var(--destaque); color: #000; padding: 12px 16px; font-weight: bold;
+    }
+    a.pular:focus { left: 16px; top: 16px; z-index: 10; }
+    header, main, footer { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    h1 { font-size: 2.2rem; color: var(--destaque); margin: 0 0 8px; }
+    h2 { font-size: 1.7rem; color: var(--destaque); border-bottom: 2px solid var(--destaque); padding-bottom: 6px; margin-top: 40px; }
+    h3 { font-size: 1.3rem; margin: 12px 0 4px; }
+    p.resumo { font-size: 1.1rem; }
+    .grade {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+      list-style: none;
+      padding: 0;
+    }
+    figure {
+      margin: 0;
+      background: var(--cartao);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+    figcaption { margin-top: 12px; font-size: 1.05rem; }
+    .status { display: inline-block; margin-top: 8px; padding: 4px 10px; border-radius: 6px; background: #000; color: var(--destaque); font-weight: bold; }
+    a:focus, img:focus { outline: 4px solid var(--foco); outline-offset: 4px; }
+    footer { font-size: 1rem; opacity: 0.85; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+  </style>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para as artes</a>
+
+  <header>
+    <h1>NEX: artes para revisão</h1>
+    <p class="resumo">
+      Três artes para cada um dos quatro modelos aprovados. Formato story 9:16.
+      O status de cada arte está embaixo da imagem. Quando aprovar, me diga o código (exemplo: ART-G2-03).
+    </p>
+  </header>
+
+  <main id="conteudo">
+
+    <section aria-labelledby="g1">
+      <h2 id="g1">Grupo 1: Bom dia (paleta P1, calma e natureza)</h2>
+      <ul class="grade">
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G1-01.png" alt="Arte do grupo 1, opção 1: floresta com neblina, com o título Bom dia e o subtítulo Hoje é um novo começo.">
+            <figcaption>ART-G1-01: Bom dia. "Hoje é um novo começo"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G1-02.png" alt="Arte do grupo 1, opção 2: floresta com neblina, com o título Respira e começa e o subtítulo Um dia de cada vez.">
+            <figcaption>ART-G1-02: Respira e começa. "Um dia de cada vez"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G1-03.png" alt="Arte do grupo 1, opção 3: floresta com neblina, com o título Bom dia! e o subtítulo Hoje pode ser o seu dia.">
+            <figcaption>ART-G1-03: Bom dia! "Hoje pode ser o seu dia"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="g2">
+      <h2 id="g2">Grupo 2: Hora da pausa (paleta P1)</h2>
+      <ul class="grade">
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G2-01.png" alt="Arte do grupo 2, opção 1: teclado em close com luz quente, com o título Hora da pausa e o subtítulo Respira, você merece.">
+            <figcaption>ART-G2-01: Hora da pausa. "Respira, você merece"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G2-02.png" alt="Arte do grupo 2, opção 2: teclado em close com luz quente, com o título Um minuto por você e o subtítulo Recarrega e volta.">
+            <figcaption>ART-G2-02: Um minuto por você. "Recarrega e volta"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G2-03.png" alt="Arte do grupo 2, opção 3: teclado em close com luz quente, com o título Pausa e o subtítulo Tudo pode esperar um pouco.">
+            <figcaption>ART-G2-03: Pausa. "Tudo pode esperar um pouco"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="g3">
+      <h2 id="g3">Grupo 3: Fim de tarde (paleta P3, memória e afeto)</h2>
+      <ul class="grade">
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G3-01.png" alt="Arte do grupo 3, opção 1: colagem de papel com pôr do sol, com o título Fim de tarde e o subtítulo Pausa para lembrar.">
+            <figcaption>ART-G3-01: Fim de tarde. "Pausa para lembrar"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G3-02.png" alt="Arte do grupo 3, opção 2: colagem de papel com pôr do sol, com o título Momentos que ficam e o subtítulo Guarde este instante.">
+            <figcaption>ART-G3-02: Momentos que ficam. "Guarde este instante"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G3-03.png" alt="Arte do grupo 3, opção 3: colagem de papel com pôr do sol, com o título Fim de tarde e o subtítulo Um dia bem vivido.">
+            <figcaption>ART-G3-03: Fim de tarde. "Um dia bem vivido"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="g4">
+      <h2 id="g4">Grupo 4: Dicas (paleta P2, energia e conquista)</h2>
+      <ul class="grade">
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G4-01.png" alt="Arte do grupo 4, opção 1: mesa com post-its e fita, com o título Dicas rápidas e o subtítulo Salve para depois.">
+            <figcaption>ART-G4-01: Dicas rápidas. "Salve para depois"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G4-02.png" alt="Arte do grupo 4, opção 2: mesa com post-its e fita, com o título Três passos e o subtítulo Para evoluir hoje.">
+            <figcaption>ART-G4-02: Três passos. "Para evoluir hoje"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="05-artes-em-revisao/ART-G4-03.png" alt="Arte do grupo 4, opção 3: mesa com post-its e fita, com o título Faça hoje e o subtítulo Comece pelo primeiro.">
+            <figcaption>ART-G4-03: Faça hoje. "Comece pelo primeiro"<br><span class="status">Em revisão</span></figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Atualizado em 04/12/2026. As tipografias e a paleta final ainda serão aplicadas após aprovação.</p>
+  </footer>
+</body>
+</html>

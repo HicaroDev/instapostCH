@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1080,height=1920">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <style>
+    :root{--ink:#f7f4ed;--accent:#a9e8ff;--deep:#08131c}
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{width:1080px;height:1920px;overflow:hidden;background:var(--deep)}
+    #root{position:relative;width:100%;height:100%;overflow:hidden;background:var(--deep);font-family:Arial,sans-serif}
+    .scene{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;opacity:0}
+    .scene img{width:100%;height:100%;object-fit:cover;transform-origin:50% 50%;will-change:transform}
+    .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,10,15,.14) 0%,rgba(3,10,15,0) 35%,rgba(3,10,15,.4) 100%);pointer-events:none}
+    .eyebrow{position:absolute;left:80px;top:116px;z-index:10;color:var(--accent);font-size:30px;letter-spacing:.22em;font-weight:700;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+    .dot{position:absolute;right:84px;top:118px;z-index:10;width:22px;height:22px;border-radius:50%;background:var(--accent);box-shadow:0 0 28px var(--accent)}
+    .caption{position:absolute;left:60px;right:60px;bottom:140px;text-align:center;z-index:20;font-size:42px;font-weight:800;line-height:1.28;color:#fff;-webkit-text-stroke:2.5px #000;paint-order:stroke fill}
+    .caption .w{display:inline-block;opacity:0}
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-start="0" data-duration="33.84" data-width="1080" data-height="1920">
+    <div class="scene clip" id="scene-1" data-start="0" data-duration="6.52"><img src="R006_S01.png" alt="Cena 1"></div>
+    <div class="scene clip" id="scene-2" data-start="6.12" data-duration="6.82"><img src="R006_S02.png" alt="Cena 2"></div>
+    <div class="scene clip" id="scene-3" data-start="12.94" data-duration="6.40"><img src="R006_S03.png" alt="Cena 3"></div>
+    <div class="scene clip" id="scene-4" data-start="18.94" data-duration="10.78"><img src="R006_S04.png" alt="Cena 4"></div>
+    <div class="scene clip" id="scene-5" data-start="29.32" data-duration="4.52"><img src="R006_S05.png" alt="Cena 5"></div>
+    <div class="dot clip" data-start="0" data-duration="33.84"></div>
+    <div id="rcap-1" class="caption clip" data-start="0.000" data-duration="2.600"><span class="w" id="rw1">A</span> <span class="w" id="rw2">Suíça</span> <span class="w" id="rw3">não</span> <span class="w" id="rw4">é</span> <span class="w" id="rw5">um</span> <span class="w" id="rw6">país</span> <span class="w" id="rw7">grande,</span></div>
+    <div id="rcap-2" class="caption clip" data-start="2.600" data-duration="3.520"><span class="w" id="rw8">mas</span> <span class="w" id="rw9">é</span> <span class="w" id="rw10">um</span> <span class="w" id="rw11">dos</span> <span class="w" id="rw12">lugares</span> <span class="w" id="rw13">mais</span> <span class="w" id="rw14">precisos</span> <span class="w" id="rw15">do</span> <span class="w" id="rw16">mundo.</span></div>
+    <div id="rcap-3" class="caption clip" data-start="6.120" data-duration="2.080"><span class="w" id="rw17">Aqui</span> <span class="w" id="rw18">um</span> <span class="w" id="rw19">relógio</span> <span class="w" id="rw20">não</span> <span class="w" id="rw21">atrasa,</span></div>
+    <div id="rcap-4" class="caption clip" data-start="8.200" data-duration="4.740"><span class="w" id="rw22">uma</span> <span class="w" id="rw23">construção</span> <span class="w" id="rw24">não</span> <span class="w" id="rw25">sai</span> <span class="w" id="rw26">do</span> <span class="w" id="rw27">prumo</span> <span class="w" id="rw28">e</span> <span class="w" id="rw29">pouca</span> <span class="w" id="rw30">decisão</span> <span class="w" id="rw31">é</span> <span class="w" id="rw32">tomada</span> <span class="w" id="rw33">sem</span> <span class="w" id="rw34">cuidado.</span></div>
+    <div id="rcap-5" class="caption clip" data-start="12.940" data-duration="2.780"><span class="w" id="rw35">Essa</span> <span class="w" id="rw36">precisão</span> <span class="w" id="rw37">não</span> <span class="w" id="rw38">nasce</span> <span class="w" id="rw39">de</span> <span class="w" id="rw40">sorte.</span></div>
+    <div id="rcap-6" class="caption clip" data-start="15.720" data-duration="3.220"><span class="w" id="rw41">Nasce</span> <span class="w" id="rw42">de</span> <span class="w" id="rw43">hábito</span> <span class="w" id="rw44">e</span> <span class="w" id="rw45">respeito</span> <span class="w" id="rw46">pelo</span> <span class="w" id="rw47">detalhe.</span></div>
+    <div id="rcap-7" class="caption clip" data-start="18.940" data-duration="1.720"><span class="w" id="rw48">Seja</span> <span class="w" id="rw49">construindo</span> <span class="w" id="rw50">uma</span> <span class="w" id="rw51">obra,</span></div>
+    <div id="rcap-8" class="caption clip" data-start="20.660" data-duration="2.520"><span class="w" id="rw52">escrevendo</span> <span class="w" id="rw53">um</span> <span class="w" id="rw54">código</span> <span class="w" id="rw55">ou</span> <span class="w" id="rw56">planejando</span> <span class="w" id="rw57">um</span> <span class="w" id="rw58">projeto,</span></div>
+    <div id="rcap-9" class="caption clip" data-start="23.180" data-duration="1.340"><span class="w" id="rw59">a</span> <span class="w" id="rw60">lição</span> <span class="w" id="rw61">é</span> <span class="w" id="rw62">a</span> <span class="w" id="rw63">mesma,</span></div>
+    <div id="rcap-10" class="caption clip" data-start="24.520" data-duration="3.160"><span class="w" id="rw64">o</span> <span class="w" id="rw65">que</span> <span class="w" id="rw66">parece</span> <span class="w" id="rw67">perfeito</span> <span class="w" id="rw68">de</span> <span class="w" id="rw69">longe</span> <span class="w" id="rw70">foi</span> <span class="w" id="rw71">ajustado</span> <span class="w" id="rw72">de</span> <span class="w" id="rw73">perto,</span></div>
+    <div id="rcap-11" class="caption clip" data-start="27.680" data-duration="1.640"><span class="w" id="rw74">várias</span> <span class="w" id="rw75">vezes.</span></div>
+    <div id="rcap-12" class="caption clip" data-start="29.320" data-duration="2.300"><span class="w" id="rw76">Precisão</span> <span class="w" id="rw77">não</span> <span class="w" id="rw78">é</span> <span class="w" id="rw79">dom.</span></div>
+    <div id="rcap-13" class="caption clip" data-start="31.620" data-duration="2.220"><span class="w" id="rw80">É</span> <span class="w" id="rw81">prática</span> <span class="w" id="rw82">repetida.</span></div>
+    <audio id="voiceover" class="clip" src="voice.mp3" preload="auto" data-start="0" data-duration="33.84" data-has-audio="true"></audio>
+  </div>
+  <script>
+    window.__timelines=window.__timelines||{};
+    const tl=gsap.timeline({paused:true});
+
+    // Scene 1: base visible, Ken Burns zoom in + pan right
+    tl.set('#scene-1',{opacity:1},0);
+    tl.fromTo('#scene-1 img',{scale:1.03,x:-16,y:0},{scale:1.13,x:20,y:-10,duration:6.52,ease:'none'},0);
+
+    // Transition 1 @6.12: crossfade
+    tl.fromTo('#scene-2',{opacity:0},{opacity:1,duration:.4,ease:'power1.inOut'},6.12);
+    tl.to('#scene-1',{opacity:0,duration:.4,ease:'power1.inOut'},6.12);
+    tl.fromTo('#scene-2 img',{scale:1.12,x:22,y:10},{scale:1.03,x:-18,y:-8,duration:6.82,ease:'none'},6.12);
+
+    // Transition 2 @12.94: hard cut (no fade/slide, instant swap)
+    tl.set('#scene-3',{opacity:1},12.94);
+    tl.set('#scene-2',{opacity:0},12.94);
+    tl.fromTo('#scene-3 img',{scale:1.04,x:-18,y:8},{scale:1.14,x:18,y:-10,duration:6.40,ease:'none'},12.94);
+
+    // Transition 3 @18.94: slide (scene-3 slides out left, scene-4 slides in from right)
+    tl.fromTo('#scene-4',{xPercent:100,opacity:1},{xPercent:0,opacity:1,duration:.4,ease:'power2.inOut'},18.94);
+    tl.to('#scene-3',{xPercent:-100,duration:.4,ease:'power2.inOut'},18.94);
+    tl.fromTo('#scene-4 img',{scale:1.03,x:-20,y:0},{scale:1.15,x:18,y:-12,duration:10.78,ease:'none'},18.94);
+
+    // Transition 4 @29.32: zoom punch (scene-4 punches out, scene-5 punches in)
+    tl.fromTo('#scene-5',{scale:1.25,opacity:0},{scale:1,opacity:1,duration:.4,ease:'power2.out'},29.32);
+    tl.to('#scene-4',{scale:1.12,opacity:0,duration:.4,ease:'power2.in'},29.32);
+    tl.fromTo('#scene-5 img',{scale:1.05,x:-16,y:6},{scale:1.16,x:16,y:-10,duration:4.52,ease:'none'},29.32);
+
+    // Word-by-word caption reveal, timed to the real narration transcript.
+    tl.fromTo('#rw1',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},0.0);
+    tl.fromTo('#rw2',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},0.26);
+    tl.fromTo('#rw3',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},0.78);
+    tl.fromTo('#rw4',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},0.94);
+    tl.fromTo('#rw5',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},1.12);
+    tl.fromTo('#rw6',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},1.22);
+    tl.fromTo('#rw7',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},1.46);
+    tl.fromTo('#rw8',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},2.6);
+    tl.fromTo('#rw9',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},3.14);
+    tl.fromTo('#rw10',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},3.32);
+    tl.fromTo('#rw11',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},3.4);
+    tl.fromTo('#rw12',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},3.56);
+    tl.fromTo('#rw13',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},3.92);
+    tl.fromTo('#rw14',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},4.34);
+    tl.fromTo('#rw15',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},4.88);
+    tl.fromTo('#rw16',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},5.04);
+    tl.fromTo('#rw17',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},6.12);
+    tl.fromTo('#rw18',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},6.52);
+    tl.fromTo('#rw19',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},6.7);
+    tl.fromTo('#rw20',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},7.2);
+    tl.fromTo('#rw21',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},7.6);
+    tl.fromTo('#rw22',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},8.2);
+    tl.fromTo('#rw23',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},8.34);
+    tl.fromTo('#rw24',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},8.9);
+    tl.fromTo('#rw25',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},9.08);
+    tl.fromTo('#rw26',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},9.38);
+    tl.fromTo('#rw27',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},9.52);
+    tl.fromTo('#rw28',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},9.8);
+    tl.fromTo('#rw29',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},9.98);
+    tl.fromTo('#rw30',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},10.24);
+    tl.fromTo('#rw31',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},10.7);
+    tl.fromTo('#rw32',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},10.84);
+    tl.fromTo('#rw33',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},11.24);
+    tl.fromTo('#rw34',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},11.48);
+    tl.fromTo('#rw35',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},12.94);
+    tl.fromTo('#rw36',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},13.16);
+    tl.fromTo('#rw37',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},13.7);
+    tl.fromTo('#rw38',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},13.9);
+    tl.fromTo('#rw39',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},14.3);
+    tl.fromTo('#rw40',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},14.42);
+    tl.fromTo('#rw41',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},15.72);
+    tl.fromTo('#rw42',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},16.14);
+    tl.fromTo('#rw43',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},16.3);
+    tl.fromTo('#rw44',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},16.62);
+    tl.fromTo('#rw45',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},16.78);
+    tl.fromTo('#rw46',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},17.3);
+    tl.fromTo('#rw47',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},17.5);
+    tl.fromTo('#rw48',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},18.94);
+    tl.fromTo('#rw49',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},19.34);
+    tl.fromTo('#rw50',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},19.84);
+    tl.fromTo('#rw51',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},20.04);
+    tl.fromTo('#rw52',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},20.66);
+    tl.fromTo('#rw53',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},21.14);
+    tl.fromTo('#rw54',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},21.28);
+    tl.fromTo('#rw55',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},21.56);
+    tl.fromTo('#rw56',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},21.78);
+    tl.fromTo('#rw57',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},22.26);
+    tl.fromTo('#rw58',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},22.4);
+    tl.fromTo('#rw59',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.18);
+    tl.fromTo('#rw60',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.28);
+    tl.fromTo('#rw61',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.56);
+    tl.fromTo('#rw62',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.74);
+    tl.fromTo('#rw63',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.82);
+    tl.fromTo('#rw64',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},24.52);
+    tl.fromTo('#rw65',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},24.64);
+    tl.fromTo('#rw66',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},24.74);
+    tl.fromTo('#rw67',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},25.02);
+    tl.fromTo('#rw68',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},25.54);
+    tl.fromTo('#rw69',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},25.74);
+    tl.fromTo('#rw70',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},26.02);
+    tl.fromTo('#rw71',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},26.3);
+    tl.fromTo('#rw72',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},26.84);
+    tl.fromTo('#rw73',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},27.0);
+    tl.fromTo('#rw74',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},27.68);
+    tl.fromTo('#rw75',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},27.94);
+    tl.fromTo('#rw76',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},29.32);
+    tl.fromTo('#rw77',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},30.0);
+    tl.fromTo('#rw78',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},30.16);
+    tl.fromTo('#rw79',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},30.32);
+    tl.fromTo('#rw80',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},31.62);
+    tl.fromTo('#rw81',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},31.8);
+    tl.fromTo('#rw82',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},32.28);
+
+    tl.fromTo('.dot',{scale:.72,opacity:.72},{scale:1.12,opacity:1,duration:.8,yoyo:true,repeat:-1,ease:'sine.inOut'},0);
+    window.__timelines.main=tl;
+    tl.seek(0);
+  </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "title": "fontes.yaml",
+  "type": "object",
+  "required": ["necessidades", "fontes"],
+  "properties": {
+    "necessidades": {
+      "type": "array",
+      "items": { "type": "object", "required": ["id", "descricao"], "properties": { "id": { "type": "string" }, "descricao": { "type": "string", "minLength": 1 } } }
+    },
+    "fontes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "necessidade", "tipo", "titular", "url", "risco"],
+        "properties": {
+          "id": { "type": "string" },
+          "necessidade": { "type": "string" },
+          "tipo": { "enum": ["oficial", "licenciada", "aberta", "terceiro_uso_justo"] },
+          "titular": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "pattern": "^https?://", "patternDescricao": "URL http(s)" },
+          "licenca": { "type": ["string", "null"] },
+          "trecho": {
+            "type": ["object", "null"],
+            "properties": { "inicio": { "type": "string" }, "fim": { "type": "string" }, "duracao_seg": { "type": "number", "minimum": 0 } }
+          },
+          "obtencao": { "enum": ["download_oficial", "api_provedor", "manual"] },
+          "arquivo": { "type": ["string", "null"] },
+          "risco": { "enum": ["baixo", "medio", "alto"] },
+          "motivos_risco": { "type": "array", "items": { "type": "string" } },
+          "uso_editorial": { "type": ["string", "null"] },
+          "emissora_direitos_esportivos": { "type": "boolean" },
+          "coracao_da_obra": { "type": "boolean" },
+          "uso_thumbnail": { "type": "boolean" },
+          "aprovado_por_usuario": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "capa-0": {
+    "hash": "62f01b48",
+    "texto": "O Mapa Que Revela Caminhos",
+    "dur": 2.52,
+    "voz": "pt-BR-ThalitaMultilingualNeural",
+    "rate": "-12%",
+    "pitch": "-4Hz"
+  },
+  "observar-0": {
+    "hash": "8cbd959d",
+    "texto": "Todo caminho começa com um olhar atento.",
+    "dur": 2.9,
+    "voz": "pt-BR-ThalitaMultilingualNeural",
+    "rate": "-12%",
+    "pitch": "-4Hz"
+  },
+  "revelar-0": {
+    "hash": "cd46cb01",
+    "texto": "Quando a direção aparece, avançar fica possível.",
+    "dur": 3.96,
+    "voz": "pt-BR-ThalitaMultilingualNeural",
+    "rate": "-12%",
+    "pitch": "-4Hz"
+  },
+  "fim-0": {
+    "hash": "ed856307",
+    "texto": "O próximo passo já está diante de você.",
+    "dur": 3.17,
+    "voz": "pt-BR-ThalitaMultilingualNeural",
+    "rate": "-12%",
+    "pitch": "-4Hz"
+  }
+}

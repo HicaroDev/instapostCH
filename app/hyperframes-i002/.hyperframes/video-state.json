@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "historyId": "f3e17a72-bf69-44d4-924c-a5e9ce240ced",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a",
+      "content": "C:\\Users\\Ione\\.cache\\hyperframes\\history\\f3e17a72-bf69-44d4-924c-a5e9ce240ced\\blobs\\26\\268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a"
+    },
+    "CLAUDE.md": {
+      "hash": "268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a",
+      "content": "C:\\Users\\Ione\\.cache\\hyperframes\\history\\f3e17a72-bf69-44d4-924c-a5e9ce240ced\\blobs\\26\\268ff46777938da818baa92a718571785e9acf2cef2d3ffbacbb93483dcba37a"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\Ione\\.cache\\hyperframes\\history\\f3e17a72-bf69-44d4-924c-a5e9ce240ced\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "b4c0cb94ede4d32b405d301fd36229e70bf920be9c095f83f7bb15ddc367f1bc",
+      "content": "C:\\Users\\Ione\\.cache\\hyperframes\\history\\f3e17a72-bf69-44d4-924c-a5e9ce240ced\\blobs\\b4\\b4c0cb94ede4d32b405d301fd36229e70bf920be9c095f83f7bb15ddc367f1bc"
+    },
+    "meta.json": {
+      "hash": "eb8ec5b36ca5351a150ca6c9067ae0874ce6c0a51a796799fb1c913b080ee02f",
+      "content": "C:\\Users\\Ione\\.cache\\hyperframes\\history\\f3e17a72-bf69-44d4-924c-a5e9ce240ced\\blobs\\eb\\eb8ec5b36ca5351a150ca6c9067ae0874ce6c0a51a796799fb1c913b080ee02f"
+    },
+    "package-lock.json": {
+      "hash": "90aa4fb2e806e9aa6453426292d7a41ff934353a8dadffb270e8c2eccb89be3e",
+      "content": "C:\\Users\\Ione\\.cache\\hyperframes\\history\\f3e17a72-bf69-44d4-924c-a5e9ce240ced\\blobs\\90\\90aa4fb2e806e9aa6453426292d7a41ff934353a8dadffb270e8c2eccb89be3e"
+    },
+    "package.json": {
+      "hash": "6c47e08aca180781e35f0c4f3e1a7b3610480fd713975402d2ced982ac8f3b47",
+      "content": "C:\\Users\\Ione\\.cache\\hyperframes\\history\\f3e17a72-bf69-44d4-924c-a5e9ce240ced\\blobs\\6c\\6c47e08aca180781e35f0c4f3e1a7b3610480fd713975402d2ced982ac8f3b47"
+    },
+    "art_raw.png": {
+      "hash": "6ea5b0e4e14829d29aa014dc255bb78e2c5dcf478722be7d2f2179daf59c6cbe",
+      "content": "C:\\Users\\Ione\\.cache\\hyperframes\\history\\f3e17a72-bf69-44d4-924c-a5e9ce240ced\\blobs\\6e\\6ea5b0e4e14829d29aa014dc255bb78e2c5dcf478722be7d2f2179daf59c6cbe"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "2d3470e2-49bb-42c0-9fa3-c565a5249a40"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "2d3470e2-49bb-42c0-9fa3-c565a5249a40",
+        "scope": "project",
+        "report": "C:\\DEV\\instaPost\\app\\hyperframes-i002\\.hyperframes\\artifacts\\checks\\2d3470e2-49bb-42c0-9fa3-c565a5249a40.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1794384301280,
+        "contentHash": "7434dcdaa057130db89d59ba534e5e84d2e0123ac9c0bd30ab53ec4430690467",
+        "revision": null,
+        "inputFingerprint": "3416394ac5cd610dab08420ed0d62c73573dca65099f67cce72748d115e14f6a",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "bc5a28ac-f655-454c-b408-cbb8e36fc18d",
+      "completedAt": 1794384374205,
+      "output": "C:\\DEV\\instaPost\\app\\hyperframes-i002\\renders\\hyperframes-i002_2026-11-11_09-05-12.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

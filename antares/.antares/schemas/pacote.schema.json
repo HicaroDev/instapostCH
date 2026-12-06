@@ -1,0 +1,33 @@
+{
+  "title": "pacote.yaml",
+  "type": "object",
+  "required": ["titulo", "descricao", "tags"],
+  "properties": {
+    "titulo": {
+      "type": "object",
+      "required": ["escolhido", "candidatos"],
+      "properties": {
+        "escolhido": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "candidatos": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "object", "required": ["texto"], "properties": { "texto": { "type": "string", "minLength": 1 }, "score": { "type": ["number", "null"] } } }
+        }
+      }
+    },
+    "titulo_vertical": { "type": "string", "maxLength": 100, "pattern": "#shorts", "patternDescricao": "o título vertical precisa conter #shorts" },
+    "descricao": { "type": "string", "minLength": 1, "maxLength": 5000 },
+    "descricao_vertical": { "type": "string", "maxLength": 5000 },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "thumbnail": {
+      "type": "object",
+      "properties": {
+        "escolhida": { "type": ["string", "null"] },
+        "candidatos": {
+          "type": "array",
+          "items": { "type": "object", "required": ["arquivo"], "properties": { "arquivo": { "type": "string" }, "score": { "type": ["number", "null"] } } }
+        }
+      }
+    }
+  }
+}

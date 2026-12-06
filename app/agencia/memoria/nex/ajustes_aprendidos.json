@@ -1,0 +1,11 @@
+{
+  "colisao": {
+    "respeitar_personagem": true
+  },
+  "contraste": {
+    "painel_escuro": true
+  },
+  "orfao": {
+    "ligar_orfaos": true
+  }
+}

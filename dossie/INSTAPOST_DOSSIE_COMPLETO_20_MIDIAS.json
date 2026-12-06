@@ -1,0 +1,2252 @@
+{
+  "schema_version": "1.0.0",
+  "document_type": "production_dossier",
+  "project": {
+    "name": "InstaPost",
+    "workspace_windows": "C:\\DEV\\instaPost",
+    "editorial_brand": "InstaPost Tech Stories",
+    "prototype_campaign": "Nex — Ferramentas para construir o futuro",
+    "mission": "Conectar tecnologia e mundo real com reflexões motivacionais, exemplos úteis e educação técnica",
+    "audience": "pessoas curiosas sobre IA, engenharia, obras, projetos, programação e cibersegurança",
+    "language": "pt-BR",
+    "pilot": {
+      "total_media": 20,
+      "reels": 5,
+      "static_images": 15,
+      "publish_automatically": false
+    },
+    "non_goals": [
+      "prometer viralização",
+      "fabricar provas de resultados",
+      "substituir profissionais habilitados em engenharia",
+      "ensinar exploração ofensiva sem autorização"
+    ]
+  },
+  "creative_direction": {
+    "concept": "um mini robô assistente aprende e demonstra como boas ferramentas ampliam a capacidade humana",
+    "brand_voice": [
+      "encorajador sem clichê",
+      "técnico sem jargão excessivo",
+      "curioso",
+      "responsável",
+      "prático"
+    ],
+    "narrative_formula": [
+      "gancho concreto",
+      "problema real",
+      "demonstração visual",
+      "reflexão/mudança de perspectiva",
+      "frase de impacto + ação"
+    ],
+    "visual_style": "3D anime chibi premium em cenários fotorealistas, tech cinematic",
+    "palette": {
+      "night": "#101923",
+      "navy": "#141C2B",
+      "cyan": "#00C8D7",
+      "amber": "#E6A85A",
+      "ivory": "#F1F4F7",
+      "graphite": "#343B43"
+    },
+    "typography": {
+      "title": "Inter Bold ou alternativa licenciada",
+      "body": "Inter Medium",
+      "subtitle": "Inter Semibold"
+    },
+    "video_music": "instrumental ambiente minimalista, trilha devidamente licenciada, nunca reutilizar áudio protegido sem permissão",
+    "composition": {
+      "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+      "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+      "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+      "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+      "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+    },
+    "accessibility": [
+      "legendas sincronizadas de alto contraste",
+      "evitar flashes intensos",
+      "incluir descrição alternativa na biblioteca",
+      "ritmo compreensível"
+    ],
+    "integrity": [
+      "não apresentar imagens fictícias como imagens de obra real",
+      "não mostrar interface ou dados privados reais",
+      "sempre sinalizar conteúdo gerado com IA conforme as exigências vigentes da plataforma"
+    ]
+  },
+  "character": {
+    "id": "CLAUDE_MINI_01",
+    "display_name": "Nex",
+    "role": "mascote e protagonista fictício do InstaPost, assistente técnico curioso",
+    "identity_note": "Personagem original com inspiração genérica em robôs assistentes e estética 3D anime. Não afirmar vínculo, aprovação ou endosso da Anthropic. Não usar logomarcas registradas sem autorização.",
+    "master_reference_file": "references/claude_mini_master.png",
+    "reference_policy": "usar a imagem de referência anexa como âncora visual; gerar turnaround e folhas de expressão antes de criar cenas. Fixar seed quando suportado, usar referência de imagem consistente e selecionar manualmente resultados. Texto não assegura identidade idêntica sem referências/controle de geração.",
+    "silhouette": {
+      "height_proportions": "2.5 cabeças de altura, chibi premium, corpo compacto",
+      "head": "cabeça arredondada grande com placas faciais suaves",
+      "eyes": "dois visores expressivos ciano, simétricos",
+      "arms": "braços curtos articulados com mãos de três dedos estilizados",
+      "legs": "pernas curtas estáveis e pés largos",
+      "material": "liga metálica branco-perolada, grafite e juntas emborrachadas",
+      "signature_detail": "núcleo âmbar circular no tórax; linhas luminosas ciano em torno dos olhos e pulsos",
+      "finish": "PBR com micro-riscos delicados, bordas chanfradas, sem aspecto brinquedo plástico barato"
+    },
+    "palette": {
+      "shell": "#E7E9E8",
+      "joint": "#343B43",
+      "visor": "#00C8D7",
+      "core": "#E6A85A",
+      "shadow": "#101923"
+    },
+    "facial_expressions": [
+      "neutro acolhedor",
+      "curioso cabeça inclinada",
+      "surpreso olhos ampliados",
+      "concentrado visor estreito",
+      "alegre discreto",
+      "preocupado com alerta",
+      "orgulhoso sem arrogância"
+    ],
+    "turnaround_views": [
+      "frente ortográfica",
+      "costas ortográfica",
+      "perfil esquerdo",
+      "perfil direito",
+      "três-quartos esquerdo",
+      "três-quartos direito",
+      "corpo inteiro em pose neutra",
+      "close de rosto",
+      "detalhe mãos",
+      "detalhe núcleo do peito"
+    ],
+    "pose_library": [
+      "apontando para painel",
+      "segurando mini tablet",
+      "mãos na cintura",
+      "caminhando",
+      "correndo em segurança",
+      "observando projeção BIM",
+      "digitando",
+      "examinando escudo digital",
+      "usando capacete e colete",
+      "comemorando descoberta"
+    ],
+    "costumes": {
+      "default": "armadura original branco-perolada/grafite, detalhes ciano e núcleo âmbar",
+      "construction": "capacete branco e colete âmbar de segurança por cima da armadura, EPIs coerentes",
+      "coding": "sem capacete, com pequeno tablet holográfico",
+      "cyber": "sem armas; visor e escudo digital simbólico"
+    },
+    "hard_consistency_rules": [
+      "Não modificar número/posição dos olhos",
+      "Não substituir núcleo âmbar circular",
+      "Não trocar formato da cabeça nem proporção chibi",
+      "Manter 3 dedos estilizados em cada mão",
+      "Não criar versões humanas ou com barba",
+      "Não copiar silhueta, capacete ou reator de personagens de franquias conhecidas",
+      "Sem armas, violência ou marcas de empresas",
+      "Sempre respeitar contexto de segurança em canteiros de obras"
+    ],
+    "image_generation_positive_prompt": "Original premium 3D anime chibi robot character Nex, compact 2.5-head-tall silhouette, pearl-white metallic rounded armor panels, graphite articulated joints, expressive paired cyan eye visors, small circular amber chest core, three stylized fingers per hand, subtle believable PBR reflections and micro-scratches, cinematic composition, high-quality global illumination, consistent character design, tech cinematic palette navy cyan amber ivory, detailed realistic environment, 9:16 or 4:5 as required, no text baked into artwork",
+    "image_generation_negative_prompt": "Iron Man, Marvel, Tony Stark, superhero armor replica, existing mascot logo, human face, human hair, extra limbs, extra fingers, asymmetric eyes, missing amber core, changed helmet geometry, unreadable embedded typography, watermarks, logos, distorted tools, unsafe construction practice, violence, weapons",
+    "style": "anime 3D premium com realismo fotográfico de ambientes e iluminação; não hiper-realismo humano",
+    "reference_angles_master_sheet": {
+      "deliverables": [
+        "turnaround.png",
+        "expressions.png",
+        "poses.png",
+        "materials.png"
+      ],
+      "aspect_ratio": "3:2",
+      "require_approval": true
+    }
+  },
+  "production_rules": {
+    "prompting": "incluir o texto de referência de identidade + prompt da cena + enquadramento + iluminação + negative prompt; usar arquivo de referência como imagem condicionante quando provedor suportar",
+    "image_formats": {
+      "feed": [
+        1080,
+        1350
+      ],
+      "reel": [
+        1080,
+        1920
+      ],
+      "turnaround": [
+        1536,
+        1024
+      ]
+    },
+    "video": {
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": 30,
+      "pixel_format": "yuv420p",
+      "aspect_ratio": "9:16",
+      "target_resolution": [
+        1080,
+        1920
+      ]
+    },
+    "subtitles": {
+      "max_lines": 2,
+      "max_chars_per_line": 34,
+      "bottom_margin_fraction": 0.2,
+      "contrast": "ivory on navy translucent background",
+      "burn_in_for_reels": true
+    },
+    "editing": {
+      "transitions": "clean cuts + subtle dissolve",
+      "movement": "Ken Burns or parallax, always subtle",
+      "music_ducking": "narration takes priority"
+    },
+    "quality_gate": [
+      "character continuity >= manual reviewer acceptance",
+      "factual review for technical claims",
+      "no unsafe scene depiction",
+      "voice intelligible and SRT aligned",
+      "safe text layout",
+      "audio and video successfully decode",
+      "all media provenance and rights verified",
+      "explicit human approval before any publication"
+    ]
+  },
+  "assets": {
+    "reference_images": [
+      {
+        "file": "references/claude_mini_master.png",
+        "purpose": "prancha aprovada do personagem; referência de aparência, nunca usar como arte final publicada sem edição",
+        "required": true
+      },
+      {
+        "file": "references/instapost_styleboard_prior.png",
+        "purpose": "referência anterior opcional; não sobrepõe o personagem Nex",
+        "required": false
+      }
+    ],
+    "recommended_assets": [
+      "references/turnaround.png",
+      "references/expressions.png",
+      "references/poses.png",
+      "references/materials.png"
+    ],
+    "asset_provenance_schema": [
+      "asset_path",
+      "source_type",
+      "source_url_or_generation_id",
+      "license_or_terms",
+      "created_at",
+      "approved_by"
+    ]
+  },
+  "architecture": {
+    "source_document": "ARQUITETURA_INSTAPOST.md",
+    "tech_stack": "Node.js ES modules (.mjs), npm, FFmpeg portable, existing edge-tts, SQLite with better-sqlite3 after compatibility check",
+    "reuse_policy": "Antares is read-only reference; copy/adapt independently only if license permits; do not edit antares/",
+    "modules": [
+      "content planner",
+      "script engine",
+      "character consistency QA",
+      "image provider adapter",
+      "voice adapter",
+      "render adapter",
+      "preview approval",
+      "media library",
+      "publisher adapter (disabled for pilot)",
+      "metrics"
+    ],
+    "recommended_directories": [
+      "config/",
+      "core/",
+      "adapters/imagem/",
+      "adapters/render/",
+      "adapters/voz/",
+      "adapters/publicacao/",
+      "app/midia/",
+      "app/pacotes/",
+      "app/scripts/",
+      "templates/",
+      "tests/",
+      "references/"
+    ],
+    "provider_strategy": {
+      "image_generation": "provider adapter; no assumptions of free unlimited generation or identical faces",
+      "tts": "existing edge-tts adapter if usable",
+      "video_generation": "not required MVP; animate approved still images using FFmpeg; optional licensed footage",
+      "storage": "local first; published media may need accessible upload endpoint depending Meta publishing flow"
+    },
+    "security": [
+      "never save access tokens inside dossier",
+      "use secret storage or local .env ignored by git",
+      "redact sensitive values from logs",
+      "Meta API version/permission limits must be verified against current official docs",
+      "dry-run posting only until explicit approval",
+      "never modify antares original"
+    ]
+  },
+  "reels": [
+    {
+      "id": "R001",
+      "type": "reel",
+      "status": "planned",
+      "theme": "inteligencia_artificial",
+      "title": "A IA não vai construir seu futuro sozinha",
+      "hook": "A IA acelera. A direção continua sendo sua.",
+      "impact_phrase": "O futuro não pertence a quem espera. Pertence a quem aprende a construir.",
+      "message": "tecnologia como ferramenta + reflexão + atitude prática",
+      "narration_script_pt_br": "Muitos esperam que a inteligência artificial resolva tudo. Mas nenhuma ferramenta substitui a coragem de começar. Ela pode analisar, desenhar e programar ao seu lado. O que faz diferença é a pergunta que você faz, o problema que decide resolver e a responsabilidade pelo resultado. Use a IA como ferramenta. Não entregue a ela o volante da sua vida.",
+      "narration_style": {
+        "voice": "pt-BR masculine/warm conversational; accessible, not theatrical",
+        "rate": "calibrate to speech and re-time scenes; do not truncate",
+        "pause_ms_after_impact": 500
+      },
+      "duration_target_seconds": 35,
+      "duration_allowed_seconds": [
+        25,
+        45
+      ],
+      "scenes": [
+        {
+          "scene_id": "R001_S01",
+          "beat": "HOOK",
+          "start_seconds_estimate": 0,
+          "duration_seconds_estimate": 5,
+          "visual_story": "Uma cidade noturna vista pela janela; o mini Claude acende ao receber um comando humano.",
+          "character_behavior": "olha para a câmera e cria curiosidade",
+          "shot": "medium close-up with slight low angle",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from inteligencia_artificial: Uma cidade noturna vista pela janela; o mini Claude acende ao receber um comando humano.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow dolly-in",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "A IA acelera. A direção continua sendo sua.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R001_S02",
+          "beat": "CONTEXTO",
+          "start_seconds_estimate": 5,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Em bancada holográfica, Claude organiza ícones de dados, imagens, códigos e mapas.",
+          "character_behavior": "interage com objetos de forma clara",
+          "shot": "over-the-shoulder 3/4 view",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from inteligencia_artificial: Em bancada holográfica, Claude organiza ícones de dados, imagens, códigos e mapas.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "gentle pan right",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Muitos esperam que a inteligência artificial resolva tudo.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R001_S03",
+          "beat": "DEMONSTRACAO",
+          "start_seconds_estimate": 12,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Claude ajuda a testar um protótipo, enquanto a interface evidencia revisão humana.",
+          "character_behavior": "demonstra o problema sem mágica enganosa",
+          "shot": "cinematic wide angle establishing",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from inteligencia_artificial: Claude ajuda a testar um protótipo, enquanto a interface evidencia revisão humana.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "subtle layered parallax",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Mas nenhuma ferramenta substitui a coragem de começar.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R001_S04",
+          "beat": "VIRADA",
+          "start_seconds_estimate": 20,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Um humano revisa o projeto na tela; Claude aguarda, observando com curiosidade.",
+          "character_behavior": "mostra decisão e validação humana",
+          "shot": "side close-up / rack-focus",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from inteligencia_artificial: Um humano revisa o projeto na tela; Claude aguarda, observando com curiosidade.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "rack focus simulated",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "O futuro não pertence a quem espera. Pertence a quem aprende a construir.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R001_S05",
+          "beat": "CONCLUSAO",
+          "start_seconds_estimate": 28,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Claude aponta para uma estrada iluminada com uma pequena ferramenta holográfica na mão.",
+          "character_behavior": "encerra com gesto de convite",
+          "shot": "hero medium shot frontal",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from inteligencia_artificial: Claude aponta para uma estrada iluminada com uma pequena ferramenta holográfica na mão.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow pull-out",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Qual tarefa você gostaria de automatizar primeiro?",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        }
+      ],
+      "thumbnail": {
+        "headline": "A IA não vai construir seu futuro sozinha",
+        "subheadline": "O futuro não pertence a quem espera. Pertence a quem aprende a construir.",
+        "subject": "Nex em primeiro plano com contexto reconhecível da área",
+        "composition": "rosto e núcleo âmbar visíveis, contraste alto, texto curto colocado na pós",
+        "ratio": "9:16",
+        "export": "1080x1920 jpg; prever crop do grid"
+      },
+      "caption": "A IA acelera. A direção continua sendo sua.\n\nO futuro não pertence a quem espera. Pertence a quem aprende a construir.\n\nQual tarefa você gostaria de automatizar primeiro?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal #InteligenciaArtificial",
+      "cta": "Qual tarefa você gostaria de automatizar primeiro?",
+      "publishing": {
+        "needs_human_approval": true,
+        "publish_now": false
+      },
+      "deliverables": [
+        "script.json",
+        "scenes/S01.png...S05.png",
+        "voice.wav",
+        "subtitles.srt",
+        "cover.jpg",
+        "final.mp4",
+        "caption.txt",
+        "quality_report.json"
+      ]
+    },
+    {
+      "id": "R002",
+      "type": "reel",
+      "status": "planned",
+      "theme": "obras_engenharia",
+      "title": "Toda grande obra começa invisível",
+      "hook": "Toda obra começa antes do primeiro tijolo.",
+      "impact_phrase": "A execução impressiona. O planejamento sustenta.",
+      "message": "tecnologia como ferramenta + reflexão + atitude prática",
+      "narration_script_pt_br": "Antes do concreto, existe uma ideia. Antes do primeiro equipamento, existem decisões que quase ninguém vê. Um projeto bem pensado evita desperdícios, reduz retrabalho e transforma possibilidades em estruturas reais. O mini Claude acompanha cada etapa, mas não substitui a engenharia, a segurança ou a responsabilidade técnica. Grandes obras não nascem do improviso. Nascem de boas perguntas, planejamento e trabalho em equipe.",
+      "narration_style": {
+        "voice": "pt-BR masculine/warm conversational; accessible, not theatrical",
+        "rate": "calibrate to speech and re-time scenes; do not truncate",
+        "pause_ms_after_impact": 500
+      },
+      "duration_target_seconds": 35,
+      "duration_allowed_seconds": [
+        25,
+        45
+      ],
+      "scenes": [
+        {
+          "scene_id": "R002_S01",
+          "beat": "HOOK",
+          "start_seconds_estimate": 0,
+          "duration_seconds_estimate": 5,
+          "visual_story": "Claude examina um terreno ao amanhecer, com capacete e colete proporcionais.",
+          "character_behavior": "olha para a câmera e cria curiosidade",
+          "shot": "medium close-up with slight low angle",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from obras_engenharia: Claude examina um terreno ao amanhecer, com capacete e colete proporcionais.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow dolly-in",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Toda obra começa antes do primeiro tijolo.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R002_S02",
+          "beat": "CONTEXTO",
+          "start_seconds_estimate": 5,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Uma planta técnica flutua sobre a mesa de projeto, com medidas legíveis apenas quando reais.",
+          "character_behavior": "interage com objetos de forma clara",
+          "shot": "over-the-shoulder 3/4 view",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from obras_engenharia: Uma planta técnica flutua sobre a mesa de projeto, com medidas legíveis apenas quando reais.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "gentle pan right",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Antes do concreto, existe uma ideia.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R002_S03",
+          "beat": "DEMONSTRACAO",
+          "start_seconds_estimate": 12,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Maquete 3D do edifício surge em projeção translúcida.",
+          "character_behavior": "demonstra o problema sem mágica enganosa",
+          "shot": "cinematic wide angle establishing",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from obras_engenharia: Maquete 3D do edifício surge em projeção translúcida.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "subtle layered parallax",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Antes do primeiro equipamento, existem decisões que quase ninguém vê.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R002_S04",
+          "beat": "VIRADA",
+          "start_seconds_estimate": 20,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Canteiro realista e organizado, Claude observa de área segura; equipe usa EPIs.",
+          "character_behavior": "mostra decisão e validação humana",
+          "shot": "side close-up / rack-focus",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from obras_engenharia: Canteiro realista e organizado, Claude observa de área segura; equipe usa EPIs.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "rack focus simulated",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "A execução impressiona. O planejamento sustenta.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R002_S05",
+          "beat": "CONCLUSAO",
+          "start_seconds_estimate": 28,
+          "duration_seconds_estimate": 7,
+          "visual_story": "A construção concluída ganha luz quente; Claude olha para cima com admiração.",
+          "character_behavior": "encerra com gesto de convite",
+          "shot": "hero medium shot frontal",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from obras_engenharia: A construção concluída ganha luz quente; Claude olha para cima com admiração.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow pull-out",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Qual obra você gostaria de ver nascer do zero?",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        }
+      ],
+      "thumbnail": {
+        "headline": "Toda grande obra começa invisível",
+        "subheadline": "A execução impressiona. O planejamento sustenta.",
+        "subject": "Nex em primeiro plano com contexto reconhecível da área",
+        "composition": "rosto e núcleo âmbar visíveis, contraste alto, texto curto colocado na pós",
+        "ratio": "9:16",
+        "export": "1080x1920 jpg; prever crop do grid"
+      },
+      "caption": "Toda obra começa antes do primeiro tijolo.\n\nA execução impressiona. O planejamento sustenta.\n\nQual obra você gostaria de ver nascer do zero?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal #Engenharia",
+      "cta": "Qual obra você gostaria de ver nascer do zero?",
+      "publishing": {
+        "needs_human_approval": true,
+        "publish_now": false
+      },
+      "deliverables": [
+        "script.json",
+        "scenes/S01.png...S05.png",
+        "voice.wav",
+        "subtitles.srt",
+        "cover.jpg",
+        "final.mp4",
+        "caption.txt",
+        "quality_report.json"
+      ]
+    },
+    {
+      "id": "R003",
+      "type": "reel",
+      "status": "planned",
+      "theme": "projetos_bim",
+      "title": "Erros que o BIM pode revelar antes da obra",
+      "hook": "Descobrir no modelo é melhor que descobrir no canteiro.",
+      "impact_phrase": "Antecipar problemas também é construir.",
+      "message": "tecnologia como ferramenta + reflexão + atitude prática",
+      "narration_script_pt_br": "Imagine perceber que duas instalações disputam o mesmo espaço antes de qualquer material chegar à obra. É por isso que a coordenação de projetos e a modelagem BIM podem ajudar. Visualizar interferências, comparar disciplinas e revisar decisões mais cedo melhora a comunicação entre equipes. A tecnologia não elimina todos os erros: ela cria oportunidades de identificá-los antes. Um bom projeto não prevê o futuro. Prepara melhor o presente.",
+      "narration_style": {
+        "voice": "pt-BR masculine/warm conversational; accessible, not theatrical",
+        "rate": "calibrate to speech and re-time scenes; do not truncate",
+        "pause_ms_after_impact": 500
+      },
+      "duration_target_seconds": 35,
+      "duration_allowed_seconds": [
+        25,
+        45
+      ],
+      "scenes": [
+        {
+          "scene_id": "R003_S01",
+          "beat": "HOOK",
+          "start_seconds_estimate": 0,
+          "duration_seconds_estimate": 5,
+          "visual_story": "Claude abre um modelo BIM de edifício em um monitor grande.",
+          "character_behavior": "olha para a câmera e cria curiosidade",
+          "shot": "medium close-up with slight low angle",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from projetos_bim: Claude abre um modelo BIM de edifício em um monitor grande.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow dolly-in",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Descobrir no modelo é melhor que descobrir no canteiro.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R003_S02",
+          "beat": "CONTEXTO",
+          "start_seconds_estimate": 5,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Câmera mergulha em uma seção 3D com tubulações e estruturas.",
+          "character_behavior": "interage com objetos de forma clara",
+          "shot": "over-the-shoulder 3/4 view",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from projetos_bim: Câmera mergulha em uma seção 3D com tubulações e estruturas.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "gentle pan right",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Imagine perceber que duas instalações disputam o mesmo espaço antes de qualquer material c",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R003_S03",
+          "beat": "DEMONSTRACAO",
+          "start_seconds_estimate": 12,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Duas redes entram em interferência e recebem destaque âmbar discreto.",
+          "character_behavior": "demonstra o problema sem mágica enganosa",
+          "shot": "cinematic wide angle establishing",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from projetos_bim: Duas redes entram em interferência e recebem destaque âmbar discreto.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "subtle layered parallax",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "É por isso que a coordenação de projetos e a modelagem BIM podem ajudar.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R003_S04",
+          "beat": "VIRADA",
+          "start_seconds_estimate": 20,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Claude compara duas alternativas na tela e registra um alerta de revisão.",
+          "character_behavior": "mostra decisão e validação humana",
+          "shot": "side close-up / rack-focus",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from projetos_bim: Claude compara duas alternativas na tela e registra um alerta de revisão.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "rack focus simulated",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Antecipar problemas também é construir.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R003_S05",
+          "beat": "CONCLUSAO",
+          "start_seconds_estimate": 28,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Uma equipe revisa o modelo; Claude exibe uma marca de verificação após aprovação humana.",
+          "character_behavior": "encerra com gesto de convite",
+          "shot": "hero medium shot frontal",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from projetos_bim: Uma equipe revisa o modelo; Claude exibe uma marca de verificação após aprovação humana.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow pull-out",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Você já trabalhou com modelos BIM?",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        }
+      ],
+      "thumbnail": {
+        "headline": "Erros que o BIM pode revelar antes da obra",
+        "subheadline": "Antecipar problemas também é construir.",
+        "subject": "Nex em primeiro plano com contexto reconhecível da área",
+        "composition": "rosto e núcleo âmbar visíveis, contraste alto, texto curto colocado na pós",
+        "ratio": "9:16",
+        "export": "1080x1920 jpg; prever crop do grid"
+      },
+      "caption": "Descobrir no modelo é melhor que descobrir no canteiro.\n\nAntecipar problemas também é construir.\n\nVocê já trabalhou com modelos BIM?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal #BIM",
+      "cta": "Você já trabalhou com modelos BIM?",
+      "publishing": {
+        "needs_human_approval": true,
+        "publish_now": false
+      },
+      "deliverables": [
+        "script.json",
+        "scenes/S01.png...S05.png",
+        "voice.wav",
+        "subtitles.srt",
+        "cover.jpg",
+        "final.mp4",
+        "caption.txt",
+        "quality_report.json"
+      ]
+    },
+    {
+      "id": "R004",
+      "type": "reel",
+      "status": "planned",
+      "theme": "programacao",
+      "title": "Programar começa com um problema, não com código",
+      "hook": "Não comece pelo código. Comece pelo problema.",
+      "impact_phrase": "Pequenos programas resolvem grandes incômodos.",
+      "message": "tecnologia como ferramenta + reflexão + atitude prática",
+      "narration_script_pt_br": "Você não precisa decorar todas as linguagens para começar a programar. Primeiro, observe uma tarefa repetitiva. Depois, descreva o que precisa acontecer. Divida o problema em passos pequenos, teste um de cada vez e aprenda com os erros. O mini Claude pode sugerir caminhos, mas é você quem entende o contexto e verifica se a solução funciona. Código bom não é o mais complicado. É aquele que resolve o problema certo.",
+      "narration_style": {
+        "voice": "pt-BR masculine/warm conversational; accessible, not theatrical",
+        "rate": "calibrate to speech and re-time scenes; do not truncate",
+        "pause_ms_after_impact": 500
+      },
+      "duration_target_seconds": 35,
+      "duration_allowed_seconds": [
+        25,
+        45
+      ],
+      "scenes": [
+        {
+          "scene_id": "R004_S01",
+          "beat": "HOOK",
+          "start_seconds_estimate": 0,
+          "duration_seconds_estimate": 5,
+          "visual_story": "Claude encontra uma pilha de tarefas repetitivas numa mesa minimalista.",
+          "character_behavior": "olha para a câmera e cria curiosidade",
+          "shot": "medium close-up with slight low angle",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from programacao: Claude encontra uma pilha de tarefas repetitivas numa mesa minimalista.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow dolly-in",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Não comece pelo código. Comece pelo problema.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R004_S02",
+          "beat": "CONTEXTO",
+          "start_seconds_estimate": 5,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Claude organiza blocos visuais de entrada, processo e saída.",
+          "character_behavior": "interage com objetos de forma clara",
+          "shot": "over-the-shoulder 3/4 view",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from programacao: Claude organiza blocos visuais de entrada, processo e saída.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "gentle pan right",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Você não precisa decorar todas as linguagens para começar a programar.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R004_S03",
+          "beat": "DEMONSTRACAO",
+          "start_seconds_estimate": 12,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Tela de editor exibe código fictício não legível; destaque vai ao raciocínio, não à sintaxe.",
+          "character_behavior": "demonstra o problema sem mágica enganosa",
+          "shot": "cinematic wide angle establishing",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from programacao: Tela de editor exibe código fictício não legível; destaque vai ao raciocínio, não à sintaxe.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "subtle layered parallax",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Primeiro, observe uma tarefa repetitiva.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R004_S04",
+          "beat": "VIRADA",
+          "start_seconds_estimate": 20,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Um teste falha com indicação visual genérica; Claude ajusta uma peça modular.",
+          "character_behavior": "mostra decisão e validação humana",
+          "shot": "side close-up / rack-focus",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from programacao: Um teste falha com indicação visual genérica; Claude ajusta uma peça modular.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "rack focus simulated",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Pequenos programas resolvem grandes incômodos.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R004_S05",
+          "beat": "CONCLUSAO",
+          "start_seconds_estimate": 28,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Pequeno aplicativo funcional aparece em tela; Claude celebra discretamente.",
+          "character_behavior": "encerra com gesto de convite",
+          "shot": "hero medium shot frontal",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from programacao: Pequeno aplicativo funcional aparece em tela; Claude celebra discretamente.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow pull-out",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Que tarefa repetitiva você gostaria de transformar em código?",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        }
+      ],
+      "thumbnail": {
+        "headline": "Programar começa com um problema, não com código",
+        "subheadline": "Pequenos programas resolvem grandes incômodos.",
+        "subject": "Nex em primeiro plano com contexto reconhecível da área",
+        "composition": "rosto e núcleo âmbar visíveis, contraste alto, texto curto colocado na pós",
+        "ratio": "9:16",
+        "export": "1080x1920 jpg; prever crop do grid"
+      },
+      "caption": "Não comece pelo código. Comece pelo problema.\n\nPequenos programas resolvem grandes incômodos.\n\nQue tarefa repetitiva você gostaria de transformar em código?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal #Programacao",
+      "cta": "Que tarefa repetitiva você gostaria de transformar em código?",
+      "publishing": {
+        "needs_human_approval": true,
+        "publish_now": false
+      },
+      "deliverables": [
+        "script.json",
+        "scenes/S01.png...S05.png",
+        "voice.wav",
+        "subtitles.srt",
+        "cover.jpg",
+        "final.mp4",
+        "caption.txt",
+        "quality_report.json"
+      ]
+    },
+    {
+      "id": "R005",
+      "type": "reel",
+      "status": "planned",
+      "theme": "ciberseguranca",
+      "title": "Um clique pode abrir uma porta",
+      "hook": "Nem todo perigo digital parece perigoso.",
+      "impact_phrase": "Segurança digital começa antes do clique.",
+      "message": "tecnologia como ferramenta + reflexão + atitude prática",
+      "narration_script_pt_br": "Uma mensagem urgente. Um link aparentemente normal. Um pedido para confirmar sua senha. Muitos ataques exploram a pressa, não apenas falhas de sistemas. Antes de clicar, confira o remetente, o endereço e o contexto. Use autenticação multifator e senhas únicas, protegidas por um gerenciador confiável. O mini Claude ajuda a identificar sinais de risco, mas a última decisão é sua. Na dúvida, confirme por outro canal.",
+      "narration_style": {
+        "voice": "pt-BR masculine/warm conversational; accessible, not theatrical",
+        "rate": "calibrate to speech and re-time scenes; do not truncate",
+        "pause_ms_after_impact": 500
+      },
+      "duration_target_seconds": 35,
+      "duration_allowed_seconds": [
+        25,
+        45
+      ],
+      "scenes": [
+        {
+          "scene_id": "R005_S01",
+          "beat": "HOOK",
+          "start_seconds_estimate": 0,
+          "duration_seconds_estimate": 5,
+          "visual_story": "Claude recebe mensagem com link suspeito sem mostrar URL real.",
+          "character_behavior": "olha para a câmera e cria curiosidade",
+          "shot": "medium close-up with slight low angle",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from ciberseguranca: Claude recebe mensagem com link suspeito sem mostrar URL real.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow dolly-in",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Nem todo perigo digital parece perigoso.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R005_S02",
+          "beat": "CONTEXTO",
+          "start_seconds_estimate": 5,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Close no alerta genérico de urgência e remetente estranho.",
+          "character_behavior": "interage com objetos de forma clara",
+          "shot": "over-the-shoulder 3/4 view",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from ciberseguranca: Close no alerta genérico de urgência e remetente estranho.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "gentle pan right",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Uma mensagem urgente.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R005_S03",
+          "beat": "DEMONSTRACAO",
+          "start_seconds_estimate": 12,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Claude inspeciona um escudo digital e identifica três sinais de alerta.",
+          "character_behavior": "demonstra o problema sem mágica enganosa",
+          "shot": "cinematic wide angle establishing",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from ciberseguranca: Claude inspeciona um escudo digital e identifica três sinais de alerta.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "subtle layered parallax",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Um link aparentemente normal.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R005_S04",
+          "beat": "VIRADA",
+          "start_seconds_estimate": 20,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Interface abstrata mostra senhas únicas e autenticação multifator sem credenciais reais.",
+          "character_behavior": "mostra decisão e validação humana",
+          "shot": "side close-up / rack-focus",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from ciberseguranca: Interface abstrata mostra senhas únicas e autenticação multifator sem credenciais reais.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "rack focus simulated",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Segurança digital começa antes do clique.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        },
+        {
+          "scene_id": "R005_S05",
+          "beat": "CONCLUSAO",
+          "start_seconds_estimate": 28,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Claude fecha uma porta holográfica vermelha e ativa uma proteção ciano.",
+          "character_behavior": "encerra com gesto de convite",
+          "shot": "hero medium shot frontal",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from ciberseguranca: Claude fecha uma porta holográfica vermelha e ativa uma proteção ciano.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow pull-out",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Você já recebeu uma mensagem suspeita?",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": [
+            "mesmo rosto/corpo do personagem",
+            "nenhum texto gerado dentro da imagem",
+            "informação técnica correta",
+            "EPIs e conduta segura quando houver obra"
+          ]
+        }
+      ],
+      "thumbnail": {
+        "headline": "Um clique pode abrir uma porta",
+        "subheadline": "Segurança digital começa antes do clique.",
+        "subject": "Nex em primeiro plano com contexto reconhecível da área",
+        "composition": "rosto e núcleo âmbar visíveis, contraste alto, texto curto colocado na pós",
+        "ratio": "9:16",
+        "export": "1080x1920 jpg; prever crop do grid"
+      },
+      "caption": "Nem todo perigo digital parece perigoso.\n\nSegurança digital começa antes do clique.\n\nVocê já recebeu uma mensagem suspeita?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal #Ciberseguranca",
+      "cta": "Você já recebeu uma mensagem suspeita?",
+      "publishing": {
+        "needs_human_approval": true,
+        "publish_now": false
+      },
+      "deliverables": [
+        "script.json",
+        "scenes/S01.png...S05.png",
+        "voice.wav",
+        "subtitles.srt",
+        "cover.jpg",
+        "final.mp4",
+        "caption.txt",
+        "quality_report.json"
+      ]
+    },
+    {
+      "id": "R006",
+      "type": "reel",
+      "status": "planned",
+      "theme": "suica",
+      "title": "O que a Suíça pode te ensinar sobre construir bem",
+      "hook": "Um país pequeno, decisões grandes.",
+      "impact_phrase": "Precisão não é dom. É prática repetida.",
+      "message": "curiosidade cultural + motivação + atitude prática, tema adicional ao piloto, local: Suíça",
+      "narration_script_pt_br": "A Suíça não é um país grande. Mas é um dos lugares mais precisos do mundo. Aqui um relógio não atrasa, uma construção não sai do prumo e pouca decisão é tomada sem cuidado. Essa precisão não nasce de sorte. Nasce de hábito e respeito pelo detalhe. Seja construindo uma obra, escrevendo um código ou planejando um projeto, a lição é a mesma: o que parece perfeito de longe foi ajustado de perto, várias vezes. Precisão não é dom. É prática repetida.",
+      "narration_style": {
+        "voice": "pt-BR masculine/warm conversational; accessible, not theatrical",
+        "rate": "calibrate to speech and re-time scenes; do not truncate",
+        "pause_ms_after_impact": 500
+      },
+      "duration_target_seconds": 35,
+      "duration_allowed_seconds": [25, 45],
+      "scenes": [
+        {
+          "scene_id": "R006_S01",
+          "beat": "HOOK",
+          "start_seconds_estimate": 0,
+          "duration_seconds_estimate": 5,
+          "visual_story": "Nex em um vilarejo suíço nos Alpes ao amanhecer, montanhas nevadas ao fundo.",
+          "character_behavior": "olha para a câmera e cria curiosidade",
+          "shot": "medium close-up with slight low angle",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from suica: Nex em um vilarejo suíço nos Alpes ao amanhecer, montanhas nevadas ao fundo.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow dolly-in",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Um país pequeno, decisões grandes.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": ["mesmo rosto/corpo do personagem", "nenhum texto gerado dentro da imagem", "informação técnica correta", "EPIs e conduta segura quando houver obra"]
+        },
+        {
+          "scene_id": "R006_S02",
+          "beat": "CONTEXTO",
+          "start_seconds_estimate": 5,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Nex observa uma vila suíça tradicional, casas de madeira organizadas, relógio de torre ao fundo.",
+          "character_behavior": "interage com objetos de forma clara",
+          "shot": "over-the-shoulder 3/4 view",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from suica: Nex observa uma vila suíça tradicional, casas de madeira organizadas, relógio de torre ao fundo.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "gentle pan right",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Aqui um relógio não atrasa, uma construção não sai do prumo.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": ["mesmo rosto/corpo do personagem", "nenhum texto gerado dentro da imagem", "informação técnica correta", "EPIs e conduta segura quando houver obra"]
+        },
+        {
+          "scene_id": "R006_S03",
+          "beat": "DEMONSTRACAO",
+          "start_seconds_estimate": 12,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Nex examina engrenagens de relógio suíço em projeção holográfica, simbolizando precisão mecânica.",
+          "character_behavior": "demonstra o problema sem mágica enganosa",
+          "shot": "cinematic wide angle establishing",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from suica: Nex examina engrenagens de relógio suíço em projeção holográfica, simbolizando precisão mecânica.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "subtle layered parallax",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Essa precisão não nasce de sorte.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": ["mesmo rosto/corpo do personagem", "nenhum texto gerado dentro da imagem", "informação técnica correta", "EPIs e conduta segura quando houver obra"]
+        },
+        {
+          "scene_id": "R006_S04",
+          "beat": "VIRADA",
+          "start_seconds_estimate": 20,
+          "duration_seconds_estimate": 8,
+          "visual_story": "Nex caminha por uma rua suíça limpa e organizada, contraste entre arquitetura tradicional e um painel tecnológico discreto.",
+          "character_behavior": "mostra decisão e validação humana",
+          "shot": "side close-up / rack-focus",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from suica: Nex caminha por uma rua suíça limpa e organizada, contraste entre arquitetura tradicional e um painel tecnológico discreto.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "rack focus simulated",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "Nasce de hábito e respeito pelo detalhe.",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": ["mesmo rosto/corpo do personagem", "nenhum texto gerado dentro da imagem", "informação técnica correta", "EPIs e conduta segura quando houver obra"]
+        },
+        {
+          "scene_id": "R006_S05",
+          "beat": "CONCLUSAO",
+          "start_seconds_estimate": 28,
+          "duration_seconds_estimate": 7,
+          "visual_story": "Nex no topo de uma colina com vista para os Alpes ao pôr do sol, gesto de convite.",
+          "character_behavior": "encerra com gesto de convite",
+          "shot": "hero medium shot frontal",
+          "camera": {
+            "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+            "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+            "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+            "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+            "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+          },
+          "image_prompt_suffix": "Scene from suica: Nex no topo de uma colina com vista para os Alpes ao pôr do sol, gesto de convite.. Nex EXACTLY as reference sheet. Technically credible surroundings, cinematic light, no logos or text.",
+          "animation": {
+            "method": "FFmpeg parallax or licensed short video segment",
+            "movement": "slow pull-out",
+            "transition_out": "short dissolve or clean cut",
+            "avoid": "face morphing, pulsating limbs, excessive zoom"
+          },
+          "on_screen_text": "O que você poderia fazer com mais precisão esta semana?",
+          "caption_style": "Inter semibold, ivory, selective cyan/amber emphasis; max two lines; not baked into source image",
+          "sound_design": "quiet ambient tech sound, subtle swoosh on edit; voice always intelligible",
+          "quality_checks": ["mesmo rosto/corpo do personagem", "nenhum texto gerado dentro da imagem", "informação técnica correta", "EPIs e conduta segura quando houver obra"]
+        }
+      ],
+      "thumbnail": {
+        "headline": "O que a Suíça pode te ensinar sobre construir bem",
+        "subheadline": "Precisão não é dom. É prática repetida.",
+        "subject": "Nex em primeiro plano com paisagem suíça reconhecível",
+        "composition": "rosto e núcleo âmbar visíveis, contraste alto, texto curto colocado na pós",
+        "ratio": "9:16",
+        "export": "1080x1920 jpg; prever crop do grid"
+      },
+      "caption": "Um país pequeno, decisões grandes.\n\nPrecisão não é dom. É prática repetida.\n\nO que você poderia fazer com mais precisão esta semana?\n\n#Tecnologia #Motivacao #Suica #DesenvolvimentoPessoal",
+      "cta": "O que você poderia fazer com mais precisão esta semana?",
+      "publishing": {
+        "needs_human_approval": true,
+        "publish_now": false
+      },
+      "deliverables": ["script.json", "scenes/S01.png...S05.png", "voice.wav", "subtitles.srt", "cover.jpg", "final.mp4", "caption.txt", "quality_report.json"]
+    }
+  ],
+  "images": [
+    {
+      "id": "I001",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "IA",
+      "title": "O futuro começa com uma pergunta",
+      "main_quote": "A tecnologia responde melhor quando você pergunta melhor.",
+      "caption": "O futuro começa com uma pergunta.\n\nA tecnologia responde melhor quando você pergunta melhor.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude olhando para uma interface de perguntas abstratas; fundo azul-noturno",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude olhando para uma interface de perguntas abstratas; fundo azul-noturno; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "O futuro começa com uma pergunta",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I002",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "IA",
+      "title": "Automatizar não é deixar de pensar",
+      "main_quote": "Automatize o repetitivo. Preserve o julgamento.",
+      "caption": "Automatizar não é deixar de pensar.\n\nAutomatize o repetitivo. Preserve o julgamento.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude ao lado de engrenagens holograficas e checklist humano",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude ao lado de engrenagens holograficas e checklist humano; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Automatizar não é deixar de pensar",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I003",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "IA",
+      "title": "Aprender IA é um processo",
+      "main_quote": "Experimentar, testar e revisar: esse é o ciclo.",
+      "caption": "Aprender IA é um processo.\n\nExperimentar, testar e revisar: esse é o ciclo.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude estudando pequeno robo assistente sobre bancada",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude estudando pequeno robo assistente sobre bancada; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Aprender IA é um processo",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I004",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Obras",
+      "title": "O invisível sustenta a obra",
+      "main_quote": "Planejamento é trabalho, mesmo quando ninguém vê.",
+      "caption": "O invisível sustenta a obra.\n\nPlanejamento é trabalho, mesmo quando ninguém vê.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #Engenharia",
+      "scene": {
+        "visual_story": "claude com planta arquitetonica e obra ao fundo",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude com planta arquitetonica e obra ao fundo; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "O invisível sustenta a obra",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I005",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Obras",
+      "title": "Precisão economiza retrabalho",
+      "main_quote": "Medir duas vezes pode evitar refazer uma vez.",
+      "caption": "Precisão economiza retrabalho.\n\nMedir duas vezes pode evitar refazer uma vez.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #Engenharia",
+      "scene": {
+        "visual_story": "claude engenheiro de obra com trena digital e capacete",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude engenheiro de obra com trena digital e capacete; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Precisão economiza retrabalho",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I006",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Obras",
+      "title": "Da ideia à estrutura",
+      "main_quote": "Sonhos se tornam reais por meio de etapas concretas.",
+      "caption": "Da ideia à estrutura.\n\nSonhos se tornam reais por meio de etapas concretas.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #Engenharia",
+      "scene": {
+        "visual_story": "claude observando edifício em construção ao por do sol",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude observando edifício em construção ao por do sol; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Da ideia à estrutura",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I007",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Projetos",
+      "title": "BIM é colaboração",
+      "main_quote": "Modelos melhores exigem conversas melhores.",
+      "caption": "BIM é colaboração.\n\nModelos melhores exigem conversas melhores.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude comparando disciplinas em maquete digital BIM",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude comparando disciplinas em maquete digital BIM; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "BIM é colaboração",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I008",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Projetos",
+      "title": "Detecte cedo, corrija melhor",
+      "main_quote": "Um conflito percebido no projeto custa menos atenção na obra.",
+      "caption": "Detecte cedo, corrija melhor.\n\nUm conflito percebido no projeto custa menos atenção na obra.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude identificando interferência de tubulacao em modelo 3D",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude identificando interferência de tubulacao em modelo 3D; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Detecte cedo, corrija melhor",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I009",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Projetos",
+      "title": "Revisar é evoluir",
+      "main_quote": "O primeiro modelo não precisa ser o último.",
+      "caption": "Revisar é evoluir.\n\nO primeiro modelo não precisa ser o último.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude diante de revisões de desenho em mesa luminosa",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude diante de revisões de desenho em mesa luminosa; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Revisar é evoluir",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I010",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Programação",
+      "title": "Comece pequeno",
+      "main_quote": "Um script simples pode devolver horas ao seu dia.",
+      "caption": "Comece pequeno.\n\nUm script simples pode devolver horas ao seu dia.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude segurando pequeno bloco de codigo luminoso",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude segurando pequeno bloco de codigo luminoso; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Comece pequeno",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I011",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Programação",
+      "title": "Erro também informa",
+      "main_quote": "Depurar é investigar, não fracassar.",
+      "caption": "Erro também informa.\n\nDepurar é investigar, não fracassar.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude com lupa diante de blocos abstratos de log",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude com lupa diante de blocos abstratos de log; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Erro também informa",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I012",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Programação",
+      "title": "Construa, teste, aprenda",
+      "main_quote": "Progresso em tecnologia é iterativo.",
+      "caption": "Construa, teste, aprenda.\n\nProgresso em tecnologia é iterativo.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude montando prototipo de aplicativo no computador",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude montando prototipo de aplicativo no computador; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Construa, teste, aprenda",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I013",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Cibersegurança",
+      "title": "Pense antes de clicar",
+      "main_quote": "Urgência é uma tática comum de golpes digitais.",
+      "caption": "Pense antes de clicar.\n\nUrgência é uma tática comum de golpes digitais.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude apontando para alerta de phishing abstrato",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude apontando para alerta de phishing abstrato; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Pense antes de clicar",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I014",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Cibersegurança",
+      "title": "A segunda camada importa",
+      "main_quote": "Ative autenticação multifator nas contas importantes.",
+      "caption": "A segunda camada importa.\n\nAtive autenticação multifator nas contas importantes.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude com escudo ciano e dois aneis de seguranca",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude com escudo ciano e dois aneis de seguranca; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "A segunda camada importa",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    },
+    {
+      "id": "I015",
+      "type": "static_image",
+      "status": "planned",
+      "theme": "Cibersegurança",
+      "title": "Confiança exige verificação",
+      "main_quote": "Segurança não depende de uma única ferramenta.",
+      "caption": "Confiança exige verificação.\n\nSegurança não depende de uma única ferramenta.\n\nQual experiência sua combina com essa reflexão?\n\n#Tecnologia #Inovacao #DesenvolvimentoPessoal",
+      "scene": {
+        "visual_story": "claude protegendo dados pessoais numa sala de servidores",
+        "character": "Nex, identidade fixa da ficha mestre",
+        "shot": "3/4 medium shot or wideshot as appropriate",
+        "photography": {
+          "composition": "protagonista e ponto de interesse em terços, texto adicionado na pós-produção",
+          "lens_reference": "35mm para meio-corpo, 50mm para retratos, 24mm para cenários de obra",
+          "lighting": "key suave ciano, contraluz âmbar, sombras azul-noite, reflexos PBR plausíveis",
+          "motion": "slow push-in / pan suave / parallax a partir de still; sem tremores exagerados",
+          "safe_zones": "manter rosto e textos importantes longe de barras de interface; confirmar guias atuais antes do render"
+        },
+        "image_prompt_suffix": "claude protegendo dados pessoais numa sala de servidores; high-quality photoreal environment, consistent original chibi robot, no lettering, balanced negative space for editorial headline",
+        "effects": "realistic volumetric light, subtle cyan and amber highlights; no cheap HUD overload"
+      },
+      "layout": {
+        "format": "portrait_feed",
+        "size_px": [
+          1080,
+          1350
+        ],
+        "grid_crop_preview": true,
+        "headline_font": "Inter or licensed equivalent",
+        "headline_color": "#F1F4F7",
+        "headline_placement": "top or side on clean dark gradient",
+        "max_words_in_art": 12,
+        "do_not_bake_text_into_ai_image": true
+      },
+      "thumbnail": {
+        "title": "Confiança exige verificação",
+        "visual_anchor": "rosto e núcleo do Nex"
+      },
+      "export": [
+        "art.png",
+        "art.jpg",
+        "caption.txt",
+        "source.json"
+      ],
+      "approval_required": true
+    }
+  ],
+  "publication_strategy": {
+    "mode": "draft_only",
+    "sequence": "review all -> publish manually or via approved API workflow",
+    "suggested_cadence": "3 reels + 2 images per week as experiment, adjust by metrics",
+    "metrics": [
+      "reach",
+      "plays",
+      "average_watch_time_if_available",
+      "retention_if_available",
+      "saves",
+      "shares",
+      "profile_visits",
+      "follows"
+    ],
+    "hypotheses": [
+      "high visual consistency improves recognition",
+      "technical examples increase saves",
+      "personal reflections improve shares"
+    ],
+    "note": "reach/engagement depend on content and distribution; results not guaranteed"
+  },
+  "implementation_brief_for_claude_code": {
+    "priority_0": "inspect existing workspace and current project files, check exact dependencies and licensing; report changes before executing",
+    "priority_1": "ingest this JSON, create brand configs and asset schemas; do not modify Antares",
+    "priority_2": "generate and approve turnaround, expressions and poses sheets using master reference",
+    "priority_3": "produce R001 end-to-end with local render and narration, without publication",
+    "priority_4": "after R001 approval, produce R002-R005 and I001-I015",
+    "priority_5": "build library/panel and publication dry-run, only later enable real Meta connection after explicit consent",
+    "acceptance_test": [
+      "20 unique planned media with stable IDs",
+      "five reels rendered as MP4, 25-45 seconds each or logged reason if adjusted",
+      "fifteen 1080x1350 images exported individually",
+      "five covers and five caption files",
+      "reference character manually consistent across outputs",
+      "no unapproved external publishing",
+      "deliver production report with files, provider costs, runtime and failed steps"
+    ],
+    "reporting_requirements": [
+      "what was generated vs only planned",
+      "which provider and real costs",
+      "pending approvals",
+      "source licenses",
+      "exact file paths",
+      "test pass/fail"
+    ]
+  },
+  "assumptions_and_limits": [
+    "The 20 items consist of 5 finished Reels and 15 single-image posts; each Reel additionally needs scene images and a cover, which are production assets not counted as extra feed media.",
+    "The provided master reference is a composite styleboard, not individual turnarounds; consistency must be reviewed.",
+    "Availability and pricing of providers cannot be guaranteed by this JSON.",
+    "Brand or character names can be changed without changing system IDs."
+  ]
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1080,height=1920">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <style>
+    :root{--ink:#f7f4ed;--accent:#a9e8ff;--deep:#08131c}
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{width:1080px;height:1920px;overflow:hidden;background:var(--deep)}
+    #root{position:relative;width:100%;height:100%;overflow:hidden;background:var(--deep);font-family:Arial,sans-serif}
+    .scene{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;opacity:0}
+    .scene img{width:100%;height:100%;object-fit:cover;transform-origin:50% 50%;will-change:transform}
+    .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,10,15,.16) 0%,rgba(3,10,15,0) 35%,rgba(3,10,15,.45) 100%);pointer-events:none}
+    .eyebrow{position:absolute;left:80px;top:116px;z-index:10;color:var(--accent);font-size:30px;letter-spacing:.22em;font-weight:700;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+    .dot{position:absolute;right:84px;top:118px;z-index:10;width:22px;height:22px;border-radius:50%;background:var(--accent);box-shadow:0 0 28px var(--accent)}
+    .caption{position:absolute;left:88px;bottom:150px;width:904px;padding:20px 28px;border-radius:18px;background:rgba(3,10,15,.80);color:#fff;font-size:34px;line-height:1.22;text-align:center;z-index:20;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+    .caption .w{display:inline-block;opacity:0}
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-start="0" data-duration="25.536" data-width="1080" data-height="1920">
+    <div class="scene clip" id="scene-1" data-start="0" data-duration="4.008"><img src="R001_S01.png" alt="Cena 1"></div>
+    <div class="scene clip" id="scene-2" data-start="3.648" data-duration="5.467"><img src="R001_S02.png" alt="Cena 2"></div>
+    <div class="scene clip" id="scene-3" data-start="8.755" data-duration="6.197"><img src="R001_S03.png" alt="Cena 3"></div>
+    <div class="scene clip" id="scene-4" data-start="14.592" data-duration="6.197"><img src="R001_S04.png" alt="Cena 4"></div>
+    <div class="scene clip" id="scene-5" data-start="20.429" data-duration="5.107"><img src="R001_S05.png" alt="Cena 5"></div>
+    <div class="eyebrow clip" data-start="0" data-duration="25.536">INSTAPOST / 001</div>
+    <div class="dot clip" data-start="0" data-duration="25.536"></div>
+    <div id="cap-1" class="caption clip" data-start="0.0" data-duration="4.060"><span class="w" id="w1">Muitos</span> <span class="w" id="w2">esperam</span> <span class="w" id="w3">que</span> <span class="w" id="w4">a</span> <span class="w" id="w5">inteligência</span> <span class="w" id="w6">artificial</span> <span class="w" id="w7">resolva</span> <span class="w" id="w8">tudo,</span></div>
+    <div id="cap-2" class="caption clip" data-start="4.06" data-duration="4.000"><span class="w" id="w9">mas</span> <span class="w" id="w10">nenhuma</span> <span class="w" id="w11">ferramenta</span> <span class="w" id="w12">substitui</span> <span class="w" id="w13">a</span> <span class="w" id="w14">coragem</span> <span class="w" id="w15">de</span> <span class="w" id="w16">começar.</span></div>
+    <div id="cap-3" class="caption clip" data-start="8.06" data-duration="1.360"><span class="w" id="w17">Ela</span> <span class="w" id="w18">pode</span> <span class="w" id="w19">analisar,</span></div>
+    <div id="cap-4" class="caption clip" data-start="9.42" data-duration="2.540"><span class="w" id="w20">desenhar</span> <span class="w" id="w21">e</span> <span class="w" id="w22">programar</span> <span class="w" id="w23">ao</span> <span class="w" id="w24">seu</span> <span class="w" id="w25">lado.</span></div>
+    <div id="cap-5" class="caption clip" data-start="11.96" data-duration="2.760"><span class="w" id="w26">O</span> <span class="w" id="w27">que</span> <span class="w" id="w28">faz</span> <span class="w" id="w29">diferença</span> <span class="w" id="w30">é</span> <span class="w" id="w31">a</span> <span class="w" id="w32">pergunta</span> <span class="w" id="w33">que</span> <span class="w" id="w34">você</span> <span class="w" id="w35">faz,</span></div>
+    <div id="cap-6" class="caption clip" data-start="14.72" data-duration="4.460"><span class="w" id="w36">o</span> <span class="w" id="w37">problema</span> <span class="w" id="w38">que</span> <span class="w" id="w39">decide</span> <span class="w" id="w40">resolver</span> <span class="w" id="w41">e</span> <span class="w" id="w42">a</span> <span class="w" id="w43">responsabilidade</span> <span class="w" id="w44">pelo</span> <span class="w" id="w45">resultado.</span></div>
+    <div id="cap-7" class="caption clip" data-start="19.18" data-duration="3.300"><span class="w" id="w46">Use</span> <span class="w" id="w47">a</span> <span class="w" id="w48">inteligência</span> <span class="w" id="w49">artificial</span> <span class="w" id="w50">como</span> <span class="w" id="w51">ferramenta.</span></div>
+    <div id="cap-8" class="caption clip" data-start="22.48" data-duration="3.056"><span class="w" id="w52">Não</span> <span class="w" id="w53">entregue</span> <span class="w" id="w54">a</span> <span class="w" id="w55">ela</span> <span class="w" id="w56">o</span> <span class="w" id="w57">volante</span> <span class="w" id="w58">da</span> <span class="w" id="w59">sua</span> <span class="w" id="w60">vida.</span></div>
+    <audio id="voiceover" class="clip" src="voice.mp3" preload="auto" data-start="0" data-duration="25.536" data-has-audio="true"></audio>
+  </div>
+  <script>
+    window.__timelines=window.__timelines||{};
+    const tl=gsap.timeline({paused:true});
+    // Each image gets a distinct, continuous Ken Burns move.
+    tl.set('#scene-1',{opacity:1},0);
+    tl.fromTo('#scene-1 img',{scale:1.03,x:-18,y:0},{scale:1.12,x:18,y:-10,duration:4.008,ease:'none'},0);
+    tl.fromTo('#scene-2',{opacity:0},{opacity:1,duration:.36,ease:'power1.inOut'},3.648);
+    tl.to('#scene-1',{opacity:0,duration:.36,ease:'power1.inOut'},3.648);
+    tl.fromTo('#scene-2 img',{scale:1.12,x:22,y:8},{scale:1.04,x:-20,y:-8,duration:5.467,ease:'none'},3.648);
+    tl.fromTo('#scene-3',{opacity:0},{opacity:1,duration:.36,ease:'power1.inOut'},8.755);
+    tl.to('#scene-2',{opacity:0,duration:.36,ease:'power1.inOut'},8.755);
+    tl.fromTo('#scene-3 img',{scale:1.04,x:-16,y:10},{scale:1.13,x:16,y:-12,duration:6.197,ease:'none'},8.755);
+    tl.fromTo('#scene-4',{opacity:0},{opacity:1,duration:.36,ease:'power1.inOut'},14.592);
+    tl.to('#scene-3',{opacity:0,duration:.36,ease:'power1.inOut'},14.592);
+    tl.fromTo('#scene-4 img',{scale:1.13,x:18,y:-8},{scale:1.04,x:-18,y:8,duration:6.197,ease:'none'},14.592);
+    tl.fromTo('#scene-5',{opacity:0},{opacity:1,duration:.36,ease:'power1.inOut'},20.429);
+    tl.to('#scene-4',{opacity:0,duration:.36,ease:'power1.inOut'},20.429);
+    tl.fromTo('#scene-5 img',{scale:1.04,x:-20,y:0},{scale:1.14,x:14,y:-8,duration:5.107,ease:'none'},20.429);
+    // Word-by-word reveal, timed to the real narration transcript (typewriter-style captions).
+    tl.fromTo('#w1',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},0.0);
+    tl.fromTo('#w2',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},0.54);
+    tl.fromTo('#w3',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},0.96);
+    tl.fromTo('#w4',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},1.08);
+    tl.fromTo('#w5',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},1.16);
+    tl.fromTo('#w6',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},1.66);
+    tl.fromTo('#w7',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},2.3);
+    tl.fromTo('#w8',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},2.82);
+    tl.fromTo('#w9',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},4.06);
+    tl.fromTo('#w10',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},4.32);
+    tl.fromTo('#w11',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},4.64);
+    tl.fromTo('#w12',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},5.3);
+    tl.fromTo('#w13',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},6.0);
+    tl.fromTo('#w14',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},6.08);
+    tl.fromTo('#w15',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},6.5);
+    tl.fromTo('#w16',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},6.64);
+    tl.fromTo('#w17',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},8.06);
+    tl.fromTo('#w18',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},8.28);
+    tl.fromTo('#w19',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},8.58);
+    tl.fromTo('#w20',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},9.42);
+    tl.fromTo('#w21',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},9.84);
+    tl.fromTo('#w22',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},9.96);
+    tl.fromTo('#w23',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},10.42);
+    tl.fromTo('#w24',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},10.56);
+    tl.fromTo('#w25',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},10.7);
+    tl.fromTo('#w26',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},11.96);
+    tl.fromTo('#w27',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},12.1);
+    tl.fromTo('#w28',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},12.22);
+    tl.fromTo('#w29',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},12.42);
+    tl.fromTo('#w30',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},12.84);
+    tl.fromTo('#w31',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},13.12);
+    tl.fromTo('#w32',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},13.16);
+    tl.fromTo('#w33',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},13.48);
+    tl.fromTo('#w34',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},13.74);
+    tl.fromTo('#w35',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},13.98);
+    tl.fromTo('#w36',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},14.72);
+    tl.fromTo('#w37',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},14.78);
+    tl.fromTo('#w38',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},15.14);
+    tl.fromTo('#w39',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},15.4);
+    tl.fromTo('#w40',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},15.72);
+    tl.fromTo('#w41',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},16.18);
+    tl.fromTo('#w42',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},16.44);
+    tl.fromTo('#w43',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},16.5);
+    tl.fromTo('#w44',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},17.38);
+    tl.fromTo('#w45',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},17.6);
+    tl.fromTo('#w46',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},19.18);
+    tl.fromTo('#w47',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},19.42);
+    tl.fromTo('#w48',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},19.56);
+    tl.fromTo('#w49',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},20.02);
+    tl.fromTo('#w50',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},20.66);
+    tl.fromTo('#w51',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},20.92);
+    tl.fromTo('#w52',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},22.48);
+    tl.fromTo('#w53',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},22.7);
+    tl.fromTo('#w54',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.2);
+    tl.fromTo('#w55',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.28);
+    tl.fromTo('#w56',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.38);
+    tl.fromTo('#w57',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.5);
+    tl.fromTo('#w58',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},23.88);
+    tl.fromTo('#w59',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},24.04);
+    tl.fromTo('#w60',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power1.out'},24.28);
+    tl.fromTo('.dot',{scale:.72,opacity:.72},{scale:1.12,opacity:1,duration:.8,yoyo:true,repeat:-1,ease:'sine.inOut'},0);
+    window.__timelines.main=tl;
+    tl.seek(0);
+  </script>
+</body>
+</html>

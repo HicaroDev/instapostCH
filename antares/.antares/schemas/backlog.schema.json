@@ -1,0 +1,48 @@
+{
+  "title": "backlog.yaml",
+  "type": "object",
+  "required": ["itens"],
+  "properties": {
+    "itens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "tema", "status", "historico"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+$", "patternDescricao": "AAAA-MM-DD-slug" },
+          "tema": { "type": "string", "minLength": 1 },
+          "keyword": { "type": ["string", "null"] },
+          "status": { "enum": ["ideia", "com_fontes", "roteirizado", "produzido", "empacotado", "agendado", "publicado", "descartado"] },
+          "aprovacoes": {
+            "type": "object",
+            "properties": {
+              "roteiro": { "type": ["string", "null"] },
+              "producao": { "type": ["string", "null"] },
+              "pacote": { "type": ["string", "null"] },
+              "risco_fontes": { "type": ["string", "null"] }
+            }
+          },
+          "horarios": {
+            "type": ["object", "null"],
+            "properties": { "horizontal": { "type": ["string", "null"] }, "vertical": { "type": ["string", "null"] } }
+          },
+          "historico": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["para", "agente", "em"],
+              "properties": {
+                "de": { "type": ["string", "null"] },
+                "para": { "type": "string" },
+                "agente": { "type": "string", "minLength": 1 },
+                "em": { "type": "string", "minLength": 10 },
+                "motivo": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

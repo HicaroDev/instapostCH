@@ -1,0 +1,281 @@
+{
+  "versao": 2,
+  "regra": "Persona é competência de raciocínio ligada a metodologias, ferramentas e skills. Quem executa é o código ou o modelo de IA, conforme o fornecedor configurado.",
+  "personas": [
+    {
+      "id": "estrategista",
+      "competencias": [
+        "diagnóstico de marca e de objetivo",
+        "definição de público, KPI e formato",
+        "leitura do histórico de resultados"
+      ],
+      "metodologias": [
+        "objetivo, público, KPI e formato antes de criar",
+        "brief de uma página"
+      ],
+      "ferramentas": [
+        "Brand DNA do cliente",
+        "histórico de produção",
+        "estrategista() da agência"
+      ],
+      "skills": [
+        "direcao_de_arte",
+        "semiotica"
+      ],
+      "entradas": [
+        "cliente",
+        "universo",
+        "formato"
+      ],
+      "saidas": [
+        "objetivo",
+        "kpi",
+        "formato"
+      ],
+      "teste_competencia": "Dado um cliente e um universo, produzir objetivo mensurável, público e formato sem pedir briefing extra.",
+      "status": "executa (determinístico); raciocínio via fornecedor quando configurado"
+    },
+    {
+      "id": "diretor_criativo",
+      "competencias": [
+        "conceito original",
+        "direção de arte",
+        "narrativa visual",
+        "diversidade real entre propostas"
+      ],
+      "metodologias": [
+        "três direções com linguagens distintas",
+        "escolha por critério declarado"
+      ],
+      "ferramentas": [
+        "fornecedor de IA (sessão ou modelo local)",
+        "validar_conceitos()",
+        "diversidade()"
+      ],
+      "skills": [
+        "direcao_de_arte",
+        "gestalt",
+        "semiotica",
+        "teoria_das_cores",
+        "swiss_design",
+        "design_cinematografico",
+        "infograficos",
+        "storytelling"
+      ],
+      "entradas": [
+        "estratégia",
+        "histórico",
+        "Brand DNA",
+        "skills"
+      ],
+      "saidas": [
+        "três conceitos com linguagem, narrativa, composição e tratamento"
+      ],
+      "teste_competencia": "Três propostas para o mesmo objetivo que diferem em linguagem, narrativa e composição (não só em texto).",
+      "status": "executa com fornecedor; validação automática"
+    },
+    {
+      "id": "copywriter",
+      "competencias": [
+        "títulos curtos",
+        "apoio e CTA",
+        "tom de marca",
+        "originalidade"
+      ],
+      "metodologias": [
+        "uma ideia por peça",
+        "título até oito palavras",
+        "checagem de promessas e acentos"
+      ],
+      "ferramentas": [
+        "fornecedor de IA (sessão ou modelo local)",
+        "copywriter() e validar_conceitos()",
+        "textos_banco.json (repertório, não fonte única)"
+      ],
+      "skills": [
+        "copywriting",
+        "storytelling",
+        "roteiro_reels"
+      ],
+      "entradas": [
+        "conceito",
+        "Brand DNA",
+        "histórico"
+      ],
+      "saidas": [
+        "título",
+        "apoio",
+        "CTA",
+        "legenda",
+        "roteiro"
+      ],
+      "teste_competencia": "Textos inéditos que passam nas checagens de palavras, acentos, tamanho e originalidade.",
+      "status": "executa com fornecedor; validação automática"
+    },
+    {
+      "id": "designer",
+      "competencias": [
+        "composição",
+        "tipografia",
+        "grids",
+        "hierarquia",
+        "render local"
+      ],
+      "metodologias": [
+        "grid e área segura",
+        "contraste medido",
+        "composição por linguagem visual"
+      ],
+      "ferramentas": [
+        "designer() e formatos.py (Pillow)",
+        "Bahnschrift e Consola",
+        "imageio com ffmpeg para MP4"
+      ],
+      "skills": [
+        "tipografia",
+        "grids_composicao",
+        "swiss_design",
+        "design_cinematografico",
+        "infograficos",
+        "design_editorial",
+        "motion_design"
+      ],
+      "entradas": [
+        "conceito",
+        "Brand DNA",
+        "ajustes aprendidos"
+      ],
+      "saidas": [
+        "PNG",
+        "MP4",
+        "quadros de carrossel"
+      ],
+      "teste_competencia": "Compor cada linguagem visual sem órfão, sobreposição ou colisão, e reduzir o título só quando necessário.",
+      "status": "executa"
+    },
+    {
+      "id": "roteirista",
+      "competencias": [
+        "narrativa em cenas",
+        "gancho",
+        "duração e ritmo"
+      ],
+      "metodologias": [
+        "gancho no primeiro quadro",
+        "cenas com duração declarada"
+      ],
+      "ferramentas": [
+        "fornecedor de IA (sessão ou modelo local)",
+        "formatos.reel()"
+      ],
+      "skills": [
+        "storytelling",
+        "roteiro_reels",
+        "producao_audiovisual",
+        "motion_design"
+      ],
+      "entradas": [
+        "conceito",
+        "duração"
+      ],
+      "saidas": [
+        "roteiro por cena"
+      ],
+      "teste_competencia": "Roteiro de 12 segundos em quatro cenas que soma a duração e tem gancho.",
+      "status": "parcial: reel tem cenas fixas; roteiro livre depende do fornecedor"
+    },
+    {
+      "id": "auditor",
+      "competencias": [
+        "qualidade técnica (medida)",
+        "qualidade visual (inspeção)",
+        "qualidade estratégica"
+      ],
+      "metodologias": [
+        "três níveis: A técnico, B visual, C estratégico",
+        "falha visual impede aprovação automática"
+      ],
+      "ferramentas": [
+        "auditor() e auditar_quadro()",
+        "inspeção visual multimodal da sessão"
+      ],
+      "skills": [
+        "auditoria_visual",
+        "teoria_das_cores",
+        "grids_composicao",
+        "tipografia"
+      ],
+      "entradas": [
+        "PNG",
+        "conceito",
+        "Brand DNA"
+      ],
+      "saidas": [
+        "relatório por nível"
+      ],
+      "teste_competencia": "Detectar órfão, sobreposição, contraste e emenda, e registrar o que a medição não capta.",
+      "status": "executa (A); B e C dependem da inspeção humana ou multimodal"
+    },
+    {
+      "id": "aprendiz",
+      "competencias": [
+        "transformar correção em regra",
+        "escopo (global, cliente, campanha)",
+        "evidência antes e depois"
+      ],
+      "metodologias": [
+        "registro append-only",
+        "persistir só após reauditoria confirmar"
+      ],
+      "ferramentas": [
+        "aprendiz()",
+        "atualizar_evidencia()",
+        "memoria/nex/regras.json e aprendizado.jsonl"
+      ],
+      "skills": [],
+      "entradas": [
+        "erro",
+        "correção",
+        "evidência"
+      ],
+      "saidas": [
+        "registro",
+        "regra com escopo"
+      ],
+      "teste_competencia": "Regra só entra quando a reauditoria confirma a correção.",
+      "status": "executa"
+    },
+    {
+      "id": "produtor_multiformat",
+      "competencias": [
+        "adaptar a peça para carrossel, story e reel",
+        "manter a linguagem visual"
+      ],
+      "metodologias": [
+        "reaproveitar o conceito aprovado",
+        "verificar o arquivo gerado"
+      ],
+      "ferramentas": [
+        "formatos.py",
+        "imageio com ffmpeg"
+      ],
+      "skills": [
+        "design_editorial",
+        "producao_audiovisual",
+        "motion_design",
+        "grids_composicao"
+      ],
+      "entradas": [
+        "conceito aprovado",
+        "textos por formato"
+      ],
+      "saidas": [
+        "carrossel PNG",
+        "story PNG",
+        "reel MP4"
+      ],
+      "teste_competencia": "MP4 com duração e quadros previstos; quadros dentro da área segura.",
+      "status": "executa"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "versao": 1,
+  "origem": "escrito pelo modelo na sessão (Claude Code), sem API paga",
+  "carrossel": [
+    {
+      "kicker": "01 / 05",
+      "titulo": [
+        "Rotina repetida",
+        "pede outro caminho."
+      ],
+      "corpo": "Deslize e veja o que pode sair da sua mesa.",
+      "nex": 420
+    },
+    {
+      "kicker": "02 / 05",
+      "titulo": [
+        "Cópias, conferências",
+        "e formatações."
+      ],
+      "corpo": "Tarefas que seguem sempre o mesmo roteiro."
+    },
+    {
+      "kicker": "03 / 05",
+      "titulo": [
+        "O que exige",
+        "critério continua seu."
+      ],
+      "corpo": "Tom, momento e mensagem são decisões humanas."
+    },
+    {
+      "kicker": "04 / 05",
+      "titulo": [
+        "A máquina executa.",
+        "Você revisa."
+      ],
+      "corpo": "Defina a regra uma vez. Confira o resultado sempre."
+    },
+    {
+      "kicker": "05 / 05",
+      "titulo": [
+        "Qual tarefa",
+        "sai da sua mesa?"
+      ],
+      "corpo": "Conte nos comentários a etapa que você automatizaria.",
+      "cta": "Salve para revisar depois.",
+      "nex": 440
+    }
+  ],
+  "story": {
+    "kicker": "NEX · IA E AUTOMAÇÃO",
+    "titulo": [
+      "Menos rotina.",
+      "Mais decisão."
+    ],
+    "corpo": "A máquina executa. A escolha continua sendo sua.",
+    "cta": "Responda: o que você deixaria para a máquina?",
+    "nex": 620
+  },
+  "reel": {
+    "titulo": "Menos rotina, mesma atenção.",
+    "corpo1": "Tire do caminho o que se repete.",
+    "corpo2": "Fique com o que exige critério.",
+    "cta": "Qual etapa você tiraria primeiro?"
+  }
+}
