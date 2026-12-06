@@ -165,14 +165,16 @@ PECAS = {'A': peca_a, 'B': peca_b, 'C': peca_c}
 def auditar(fundo, caixas):
     """Medição técnica: contraste texto x fundo real de cada caixa, área segura e sobreposição."""
     minimo = 99.0
+    largura_img, altura_img = fundo.size
     for c in caixas:
         x0, y0, x1, y1, cor = c
-        box = (max(0, int(x0)), max(0, int(y0)), min(W, int(x1)), min(H, int(y1)))
+        box = (max(0, int(x0)), max(0, int(y0)), min(largura_img, int(x1)), min(altura_img, int(y1)))
         if box[2] <= box[0] or box[3] <= box[1]:
             continue
         mediana = tuple(ImageStat.Stat(fundo.crop(box)).median)
         minimo = min(minimo, contraste(cor, mediana))
-    fora = [c for c in caixas if c[0] < SEG['esq'] - 2 or c[2] > W - SEG['dir'] + 2 or c[1] < 60 or c[3] > H - 60]
+    largura, altura = fundo.size
+    fora = [c for c in caixas if c[0] < SEG['esq'] - 2 or c[2] > largura - SEG['dir'] + 2 or c[1] < 60 or c[3] > altura - 60]
     sobrepostas = 0
     for i in range(len(caixas)):
         for j in range(i + 1, len(caixas)):
