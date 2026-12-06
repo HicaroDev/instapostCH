@@ -18,7 +18,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 LEDGER = RAIZ / 'app' / 'agencia' / 'memoria' / 'nex' / 'custos_visuais.jsonl'
-TETO_BENCHMARK_USD = 2.00
+TETO_BENCHMARK_USD = 5.00  # autorizado por Hícaro (Telegram 7212)
 USD_POR_NEURONIO = 0.011 / 1000
 NEURONIOS_TILE_SAIDA = 26.05
 NEURONIOS_TILE_ENTRADA = 5.37
@@ -145,6 +145,12 @@ def gerar_cloudflare(prompt, refs, largura, altura, saida, rotulo, transporte=No
 # Gemini (Google). Preço não confirmado na página oficial: reserva conservadora de US$ 0,134 por imagem
 # (valor citado por fontes secundárias para 1K/2K). Chave em cabeçalho, nunca na URL.
 RESERVA_GEMINI_USD = 0.134
+# Reserva por modelo: valores de pior caso (4K) até confirmar a tabela no painel de preços.
+RESERVA_POR_MODELO = {
+    "gemini-3-pro-image-preview": 0.24,
+    "gemini-3.1-flash-image-preview": 0.151,
+    "gemini-2.5-flash-image": 0.039,
+}
 GEMINI_MODELO_PADRAO = 'gemini-2.5-flash-image'
 
 
@@ -168,10 +174,11 @@ def gerar_gemini(prompt, refs, saida, rotulo, modelo=GEMINI_MODELO_PADRAO, trans
     import base64 as b64
     refs = [Path(r) for r in refs]
     realizado = gasto_realizado(ledger)
+    reserva = RESERVA_POR_MODELO.get(modelo, RESERVA_GEMINI_USD)
     base = {'quando': datetime.now().isoformat(timespec='seconds'), 'rotulo': rotulo, 'fornecedor': 'gemini',
-            'modelo': modelo, 'refs': [r.name for r in refs], 'estimado_usd': RESERVA_GEMINI_USD,
+            'modelo': modelo, 'refs': [r.name for r in refs], 'estimado_usd': reserva,
             'gasto_antes_usd': realizado, 'teto_usd': TETO_BENCHMARK_USD}
-    if realizado + RESERVA_GEMINI_USD > TETO_BENCHMARK_USD:
+    if realizado + reserva > TETO_BENCHMARK_USD:
         _registrar({**base, 'status': 'recusado_teto', 'custo_usd': 0.0, 'contabiliza': False}, ledger)
         return {'status': 'recusado_teto'}
     partes = [{'inlineData': {'mimeType': 'image/png', 'data': b64.b64encode(r.read_bytes()).decode('ascii')}}
@@ -189,7 +196,7 @@ def gerar_gemini(prompt, refs, saida, rotulo, modelo=GEMINI_MODELO_PADRAO, trans
     try:
         http, resp = enviar(url, chave, corpo)
     except Exception as erro:
-        _registrar({**base, 'status': 'erro_transporte', 'erro': str(erro)[:200], 'custo_usd': RESERVA_GEMINI_USD,
+        _registrar({**base, 'status': 'erro_transporte', 'erro': str(erro)[:200], 'custo_usd': reserva,
                     'contabiliza': True}, ledger)
         return {'status': 'erro_transporte'}
     if http >= 400:
@@ -203,14 +210,14 @@ def gerar_gemini(prompt, refs, saida, rotulo, modelo=GEMINI_MODELO_PADRAO, trans
             if p.get('inlineData', {}).get('data'):
                 imagem = p['inlineData']['data']
     if not imagem:
-        _registrar({**base, 'status': 'sem_imagem', 'custo_usd': RESERVA_GEMINI_USD, 'contabiliza': True}, ledger)
+        _registrar({**base, 'status': 'sem_imagem', 'custo_usd': reserva, 'contabiliza': True}, ledger)
         return {'status': 'sem_imagem'}
     saida = Path(saida)
     saida.parent.mkdir(parents=True, exist_ok=True)
     saida.write_bytes(b64.b64decode(imagem))
-    _registrar({**base, 'status': 'ok', 'custo_usd': RESERVA_GEMINI_USD, 'contabiliza': True,
+    _registrar({**base, 'status': 'ok', 'custo_usd': reserva, 'contabiliza': True,
                 'arquivo': str(saida), 'nota': 'custo reservado (conservador), não confirmado na fatura'}, ledger)
-    return {'status': 'ok', 'arquivo': str(saida), 'custo_usd': RESERVA_GEMINI_USD}
+    return {'status': 'ok', 'arquivo': str(saida), 'custo_usd': reserva}
 
 
 def _chave_gemini():

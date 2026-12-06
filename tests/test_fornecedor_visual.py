@@ -52,8 +52,8 @@ class Orcamento(unittest.TestCase):
             chamadas.append(1)
             return self._ok()
 
-        # Gasto anterior que, somado à estimativa, passa do teto de US$ 2.
-        self.ledger.write_text(json.dumps({'contabiliza': True, 'custo_usd': 1.999}) + '\n', encoding='utf-8')
+        # Gasto anterior que, somado à estimativa, passa do teto atual (TETO_BENCHMARK_USD).
+        self.ledger.write_text(json.dumps({'contabiliza': True, 'custo_usd': fv.TETO_BENCHMARK_USD - 0.001}) + '\n', encoding='utf-8')
         r = fv.gerar_cloudflare('teste', [], 1080, 1920, self.tmp / 'y.png', 'estouro',
                                 transporte=espiao, ledger=self.ledger)
         self.assertEqual(r['status'], 'recusado_teto')
@@ -99,7 +99,7 @@ class Gemini(unittest.TestCase):
         r = fv.gerar_gemini('teste', [], self.tmp / 'ok.png', 'gok', transporte=ok, ledger=self.ledger)
         self.assertEqual(r['status'], 'ok')
         self.assertTrue((self.tmp / 'ok.png').exists())
-        self.assertAlmostEqual(fv.gasto_realizado(self.ledger), fv.RESERVA_GEMINI_USD, places=6)
+        self.assertAlmostEqual(fv.gasto_realizado(self.ledger), fv.RESERVA_POR_MODELO[fv.GEMINI_MODELO_PADRAO], places=6)
 
     def test_chave_nao_aparece_na_url(self):
         capturado = {}
