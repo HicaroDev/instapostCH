@@ -14,6 +14,10 @@ sys.path.insert(0, str(RAIZ / 'app' / 'agencia'))
 class Benchmark003(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        ativo = RAIZ / 'app' / 'pacotes' / 'imagens' / 'I006' / 'art_raw.png'
+        if not ativo.exists():
+            # Não executado (não aprovado): o benchmark usa o ativo real I006, que não está no repositório.
+            raise unittest.SkipTest('não executado: ativo essencial I006/art_raw.png ausente (ver ativos/verificar.py)')
         import benchmark_003 as bm
         cls.bm = bm
         cls.saida = Path(tempfile.mkdtemp(prefix='bench003-'))
@@ -36,6 +40,11 @@ class Benchmark003(unittest.TestCase):
     def test_familias_criativas_referenciadas_existem(self):
         for letra, peca in self.relatorio['pecas'].items():
             self.assertTrue(peca['medicao']['familias_criativas_validas'], letra)
+
+
+
+class Briefing003(unittest.TestCase):
+    """Não depende de ativo real: roda em qualquer clone."""
 
     def test_briefing_nao_usa_i001_como_base_obrigatoria(self):
         briefing = json.loads((RAIZ / 'app' / 'agencia' / 'briefing_003.json').read_text(encoding='utf-8'))
