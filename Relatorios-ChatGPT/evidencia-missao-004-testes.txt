@@ -1,0 +1,105 @@
+test_branco_sobre_azul_marinho_passa_limite (test_agencia.Contraste.test_branco_sobre_azul_marinho_passa_limite) ... ok
+test_cores_iguais_reprovam (test_agencia.Contraste.test_cores_iguais_reprovam) ... ok
+test_falta_de_acento_e_detectada (test_agencia.Copywriter.test_falta_de_acento_e_detectada) ... ok
+test_promessa_proibida_e_reprovada (test_agencia.Copywriter.test_promessa_proibida_e_reprovada) ... ok
+test_nao_repete_texto_do_historico (test_agencia.Diretor.test_nao_repete_texto_do_historico) ... ok
+test_asset_aprovado_existe_e_tem_proporcao_original (test_agencia.Identidade.test_asset_aprovado_existe_e_tem_proporcao_original) ... ok
+test_personagem_fica_dentro_do_quadro (test_agencia.Planejamento.test_personagem_fica_dentro_do_quadro) ... ok
+test_regra_aprendida_evita_reincidencia_da_colisao (test_agencia.Planejamento.test_regra_aprendida_evita_reincidencia_da_colisao)
+Controle: sem a regra aprendida, o layout lateral reincide na colisão (ver aprendizado.jsonl). ... ok
+test_texto_respeitando_personagem_nao_colide (test_agencia.Planejamento.test_texto_respeitando_personagem_nao_colide) ... ok
+test_propostas_da_sessao_sao_validas_e_diversas (test_agencia.ValidacaoConceitos.test_propostas_da_sessao_sao_validas_e_diversas) ... ok
+test_sobreposicao_de_textos_e_detectada (test_agencia.ValidacaoConceitos.test_sobreposicao_de_textos_e_detectada) ... ok
+test_tratamento_fora_da_marca_reprova (test_agencia.ValidacaoConceitos.test_tratamento_fora_da_marca_reprova) ... ok
+test_referencias_somam_custo (test_fornecedor_visual.Estimativa.test_referencias_somam_custo) ... ok
+test_saida_1080x1920_tem_12_tiles (test_fornecedor_visual.Estimativa.test_saida_1080x1920_tem_12_tiles) ... ok
+test_402_nao_cobra_e_nao_gera_arquivo (test_fornecedor_visual.Gemini.test_402_nao_cobra_e_nao_gera_arquivo) ... ok
+test_chave_nao_aparece_na_url (test_fornecedor_visual.Gemini.test_chave_nao_aparece_na_url) ... ok
+test_sucesso_grava_imagem_e_reserva_o_valor_conservador (test_fornecedor_visual.Gemini.test_sucesso_grava_imagem_e_reserva_o_valor_conservador) ... ok
+test_chamada_simulada_grava_arquivo_e_registra_custo (test_fornecedor_visual.Orcamento.test_chamada_simulada_grava_arquivo_e_registra_custo) ... ok
+test_erro_de_rede_reserva_a_estimativa (test_fornecedor_visual.Orcamento.test_erro_de_rede_reserva_a_estimativa) ... ok
+test_falha_http_nao_conta_como_gasto (test_fornecedor_visual.Orcamento.test_falha_http_nao_conta_como_gasto) ... ok
+test_teto_recusa_antes_de_chamar (test_fornecedor_visual.Orcamento.test_teto_recusa_antes_de_chamar) ... ok
+test_niveis_apontam_para_arquivos_existentes (test_missao02.Conhecimento.test_niveis_apontam_para_arquivos_existentes) ... ok
+test_personas_referenciam_skills_existentes (test_missao02.Conhecimento.test_personas_referenciam_skills_existentes) ... ok
+test_skills_tem_todos_os_campos_obrigatorios (test_missao02.Conhecimento.test_skills_tem_todos_os_campos_obrigatorios) ... ok
+test_todas_as_skills_pedidas_existem (test_missao02.Conhecimento.test_todas_as_skills_pedidas_existem) ... ok
+test_infografico_exige_diagrama (test_missao02.Estilos.test_infografico_exige_diagrama) ... ok
+test_lote_de_direcoes_do_piloto_e_valido (test_missao02.Estilos.test_lote_de_direcoes_do_piloto_e_valido) ... ok
+test_tratamento_precisa_bater_com_layout (test_missao02.Estilos.test_tratamento_precisa_bater_com_layout) ... ok
+test_carrossel_tem_cinco_quadros_dentro_da_area_segura (test_missao02.Formatos.test_carrossel_tem_cinco_quadros_dentro_da_area_segura) ... ok
+test_reel_tem_288_quadros_e_12_segundos (test_missao02.Formatos.test_reel_tem_288_quadros_e_12_segundos) ... ok
+test_api_paga_bloqueada_sem_autorizacao (test_missao02.Fornecedor.test_api_paga_bloqueada_sem_autorizacao) ... ok
+test_api_paga_nao_responde_mesmo_se_chamada_direta (test_missao02.Fornecedor.test_api_paga_nao_responde_mesmo_se_chamada_direta) ... ok
+test_ollama_indisponivel_nao_quebra (test_missao02.Fornecedor.test_ollama_indisponivel_nao_quebra) ... ok
+test_sessao_le_lote_salvo (test_missao02.Fornecedor.test_sessao_le_lote_salvo) ... ok
+test_ligar_orfaos_prende_particulas_e_ultimas_palavras (test_missao02.LinhaSolta.test_ligar_orfaos_prende_particulas_e_ultimas_palavras) ... ok
+test_linha_solta_no_meio_do_titulo_e_detectada (test_missao02.LinhaSolta.test_linha_solta_no_meio_do_titulo_e_detectada) ... ok
+test_quebra_nao_quebra_unidade_maior_que_a_largura (test_missao02.LinhaSolta.test_quebra_nao_quebra_unidade_maior_que_a_largura) ... ok
+test_titulo_de_duas_linhas_com_palavras_inteiras_passa (test_missao02.LinhaSolta.test_titulo_de_duas_linhas_com_palavras_inteiras_passa) ... ok
+test_contraste_minimo_wcag_aa (test_missao03.Benchmark003.test_contraste_minimo_wcag_aa) ... ok
+test_familias_criativas_referenciadas_existem (test_missao03.Benchmark003.test_familias_criativas_referenciadas_existem) ... ok
+test_sem_sobreposicao_e_dentro_da_area_segura (test_missao03.Benchmark003.test_sem_sobreposicao_e_dentro_da_area_segura) ... ok
+test_tres_pecas_feed_1080x1350 (test_missao03.Benchmark003.test_tres_pecas_feed_1080x1350) ... ok
+test_briefing_nao_usa_i001_como_base_obrigatoria (test_missao03.Briefing003.test_briefing_nao_usa_i001_como_base_obrigatoria) ... ok
+test_finalidade_desconhecida_e_recusada (test_missao03.Briefing003.test_finalidade_desconhecida_e_recusada) ... ok
+test_referencias_por_finalidade_vem_do_manifesto (test_missao03.Briefing003.test_referencias_por_finalidade_vem_do_manifesto) ... ok
+test_alterar_arquivo_depois_de_aprovado_bloqueia_publicacao (test_missao_004.TestAprovacaoEAlteracao.test_alterar_arquivo_depois_de_aprovado_bloqueia_publicacao) ... ok
+test_lote_aprovado_nao_cobre_arquivo_novo (test_missao_004.TestAprovacaoEAlteracao.test_lote_aprovado_nao_cobre_arquivo_novo) ... ok
+test_alterar_intervalo_reajusta_pendentes_mantendo_ordem (test_missao_004.TestComandos.test_alterar_intervalo_reajusta_pendentes_mantendo_ordem) ... ok
+test_cancelar_proxima (test_missao_004.TestComandos.test_cancelar_proxima) ... ok
+test_comando_desconhecido (test_missao_004.TestComandos.test_comando_desconhecido) ... ok
+test_mostrar_pendentes_e_publicados (test_missao_004.TestComandos.test_mostrar_pendentes_e_publicados) ... ok
+test_nao_agenda_duas_vezes_se_mandar_de_novo (test_missao_004.TestComandos.test_nao_agenda_duas_vezes_se_mandar_de_novo) ... ok
+test_pausar_impede_envio_e_continuar_libera (test_missao_004.TestComandos.test_pausar_impede_envio_e_continuar_libera) ... ok
+test_sem_lote_nao_aprova (test_missao_004.TestComandos.test_sem_lote_nao_aprova) ... ok
+test_500_persistente_marca_falha_sem_publicar (test_missao_004.TestExecutor.test_500_persistente_marca_falha_sem_publicar) ... ok
+test_atrasados_alem_da_janela_nao_publicam_sozinhos (test_missao_004.TestExecutor.test_atrasados_alem_da_janela_nao_publicam_sozinhos) ... ok
+test_dentro_da_janela_publica_mesmo_atrasado (test_missao_004.TestExecutor.test_dentro_da_janela_publica_mesmo_atrasado) ... ok
+test_erro_permanente_nao_reenvia (test_missao_004.TestExecutor.test_erro_permanente_nao_reenvia) ... ok
+test_erro_temporario_antes_do_container_reenvia_e_publica (test_missao_004.TestExecutor.test_erro_temporario_antes_do_container_reenvia_e_publica) ... ok
+test_execucoes_simultaneas_sao_bloqueadas (test_missao_004.TestExecutor.test_execucoes_simultaneas_sao_bloqueadas) ... ok
+test_lock_abandonado_expira (test_missao_004.TestExecutor.test_lock_abandonado_expira) ... ok
+test_sem_publicacao_duplicada_em_repeticao (test_missao_004.TestExecutor.test_sem_publicacao_duplicada_em_repeticao) ... ok
+test_mensagem_de_resposta_informa_lote_e_horarios (test_missao_004.TestFluxoCompletoOitoMidias.test_mensagem_de_resposta_informa_lote_e_horarios) ... ok
+test_sequencia_completa_pelo_telegram_na_ordem_correta (test_missao_004.TestFluxoCompletoOitoMidias.test_sequencia_completa_pelo_telegram_na_ordem_correta) ... ok
+test_lote_por_janela_de_tempo_sem_album (test_missao_004.TestRecebimento.test_lote_por_janela_de_tempo_sem_album) ... ok
+test_mensagem_fora_da_janela_abre_lote_novo (test_missao_004.TestRecebimento.test_mensagem_fora_da_janela_abre_lote_novo) ... ok
+test_mesma_midia_duas_vezes_nao_duplica (test_missao_004.TestRecebimento.test_mesma_midia_duas_vezes_nao_duplica) ... ok
+test_usuario_nao_autorizado_nao_comanda (test_missao_004.TestRecebimento.test_usuario_nao_autorizado_nao_comanda) ... ok
+test_usuario_nao_autorizado_nao_registra_midia (test_missao_004.TestRecebimento.test_usuario_nao_autorizado_nao_registra_midia) ... ok
+test_arquivo_de_fila_nao_fica_corrompido_por_escrita_parcial (test_missao_004.TestRecuperacaoEReconciliacao.test_arquivo_de_fila_nao_fica_corrompido_por_escrita_parcial) ... ok
+test_estado_persiste_entre_processos (test_missao_004.TestRecuperacaoEReconciliacao.test_estado_persiste_entre_processos) ... ok
+test_reinicio_no_meio_do_envio_vira_incerto_e_nao_reenvia_sem_checar (test_missao_004.TestRecuperacaoEReconciliacao.test_reinicio_no_meio_do_envio_vira_incerto_e_nao_reenvia_sem_checar) ... ok
+test_reinicio_sem_publicacao_na_conta_libera_novo_envio (test_missao_004.TestRecuperacaoEReconciliacao.test_reinicio_sem_publicacao_na_conta_libera_novo_envio) ... ok
+test_fluxo_antigo_com_data_fixa_esta_desativado (test_missao_004.TestSeguranca.test_fluxo_antigo_com_data_fixa_esta_desativado) ... ok
+test_fuso_e_zurique (test_missao_004.TestSeguranca.test_fuso_e_zurique) ... ok
+test_horario_relativo_e_intervalo (test_publicacao_fluxo.TestAgendamento.test_horario_relativo_e_intervalo) ... ok
+test_sequencia_na_ordem_com_intervalo_e_sem_reagendar (test_publicacao_fluxo.TestAgendamento.test_sequencia_na_ordem_com_intervalo_e_sem_reagendar) ... ok
+test_tipo_invalido_recusado (test_publicacao_fluxo.TestAgendamento.test_tipo_invalido_recusado) ... ok
+test_alterar_arquivo_invalida_aprovacao (test_publicacao_fluxo.TestAprovacao.test_alterar_arquivo_invalida_aprovacao) ... ok
+test_aprovacao_vale_so_para_o_hash_aprovado (test_publicacao_fluxo.TestAprovacao.test_aprovacao_vale_so_para_o_hash_aprovado) ... ok
+test_lote_nao_se_estende_a_arquivo_novo (test_publicacao_fluxo.TestAprovacao.test_lote_nao_se_estende_a_arquivo_novo) ... ok
+test_ordem_de_chegada_preservada_e_sem_duplicata (test_publicacao_fluxo.TestMidias.test_ordem_de_chegada_preservada_e_sem_duplicata) ... ok
+test_500_persistente_falha_sem_criar_nada (test_publicacao_fluxo.TestPublicacao.test_500_persistente_falha_sem_criar_nada) ... ok
+test_erro_5xx_antes_do_container_e_reenviado (test_publicacao_fluxo.TestPublicacao.test_erro_5xx_antes_do_container_e_reenviado) ... ok
+test_erro_definitivo_nao_reenvia (test_publicacao_fluxo.TestPublicacao.test_erro_definitivo_nao_reenvia) ... ok
+test_erro_depois_do_container_vira_incerto_sem_reenviar (test_publicacao_fluxo.TestPublicacao.test_erro_depois_do_container_vira_incerto_sem_reenviar) ... ok
+test_fluxo_feliz_publica_uma_vez (test_publicacao_fluxo.TestPublicacao.test_fluxo_feliz_publica_uma_vez) ... ok
+test_interrompido_vira_incerto_ao_reiniciar (test_publicacao_fluxo.TestPublicacao.test_interrompido_vira_incerto_ao_reiniciar) ... ok
+test_sem_aprovacao_nao_envia (test_publicacao_fluxo.TestPublicacao.test_sem_aprovacao_nao_envia) ... ok
+test_aprovacao_incompleta_bloqueia (test_publicacao_gate.GateStory.test_aprovacao_incompleta_bloqueia) ... ok
+test_aprovacao_valida_libera (test_publicacao_gate.GateStory.test_aprovacao_valida_libera) ... ok
+test_arquivo_alterado_invalida_aprovacao (test_publicacao_gate.GateStory.test_arquivo_alterado_invalida_aprovacao) ... ok
+test_main_bloqueado_nao_chama_rede (test_publicacao_gate.GateStory.test_main_bloqueado_nao_chama_rede) ... 2026-12-08 08:29:22 Fluxo antigo desativado (data fixa). Use app/agencia/publicacao/executor.py.
+ok
+test_sem_aprovacao_bloqueia (test_publicacao_gate.GateStory.test_sem_aprovacao_bloqueia) ... ok
+test_token_vai_no_header_e_nao_na_url (test_publicacao_gate.GateStory.test_token_vai_no_header_e_nao_na_url) ... ok
+test_sem_aprovacao_bloqueia_e_nao_chama_rede (test_publicacao_gate.GateVideo.test_sem_aprovacao_bloqueia_e_nao_chama_rede) ... 2026-12-08 08:29:22 [video] BLOQUEADO: sem aprovação registrada para V01.mp4. Nada publicado.
+ok
+test_token_no_header (test_publicacao_gate.GateVideo.test_token_no_header) ... ok
+
+----------------------------------------------------------------------
+Ran 97 tests in 23.377s
+
+OK

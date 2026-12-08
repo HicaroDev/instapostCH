@@ -99,8 +99,15 @@ def verificar_aprovacao(arquivo, id_):
     return True, 'aprovação válida'
 
 
+FLUXO_DESATIVADO = True  # Fluxo antigo com data fixa (01/12). Preservado para auditoria.
+# Substituído por app/agencia/publicacao (fila persistente, executor e reconciliação).
+
+
 def main():
     global IG_ID, TOKEN
+    if FLUXO_DESATIVADO:
+        log('Fluxo antigo desativado (data fixa). Use app/agencia/publicacao/executor.py.')
+        return 2  # mesmo código de 'bloqueado' usado pelo gate: nada publicado
     env = carregar_env()
     TOKEN = env['INSTAGRAM_ACCESS_TOKEN']
     IG_ID = env['INSTAGRAM_BUSINESS_ID']
